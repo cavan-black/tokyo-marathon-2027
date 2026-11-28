@@ -68014,13 +68014,30 @@
       "session": "Easy 10 km + strides — RACE SHOE DEBUT, arrival day. Run the 10 km in trainers, change into the Metaspeeds for the strides only, walk home in them. ~1 km in the racer: enough to find hotspots and check the heel collar against the achilles, at a pace where a plated shoe actually works. If they turn up too late in the day, do the strides in trainers and take the first ~1 km in them inside Tuesday's warm-up instead — do NOT let the first wear be the 9 km of MP on Thursday  +M1/M2 mobility (2x daily) +R1 isometrics",
       "target_km": 10,
       "actual_km": 0,
-      "status": "Missed",
+      "status": "Substituted",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
       "max_hr": null,
       "activities": [],
-      "cross_activities": []
+      "cross_activities": [
+        {
+          "id": "manual-cav-2026-11-28-6",
+          "date": "2026-11-28",
+          "name": "Football match",
+          "activity_type": "Soccer",
+          "distance_km": 0.0,
+          "estimated_km": 9.0,
+          "moving_time_s": 5400,
+          "pace_min_km": null,
+          "avg_hr": null,
+          "max_hr": null,
+          "elev_gain_m": null,
+          "route": [],
+          "counts_as_substitute": true,
+          "manual": true
+        }
+      ]
     },
     "2026-11-29": {
       "week": 19,
@@ -69799,14 +69816,14 @@
     },
     "19": {
       "planned_km": 74,
-      "planned_km_due": 44,
+      "planned_km_due": 54,
       "actual_km": 43.8,
-      "substituted_km": 0,
+      "substituted_km": 10,
       "replaced_km": 0,
-      "done": 4,
+      "done": 5,
       "partial": 0,
-      "missed": 1,
-      "substituted": 0,
+      "missed": 0,
+      "substituted": 1,
       "replaced": 0,
       "quality_hit": 2,
       "quality_planned": 2,
@@ -70038,7 +70055,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-11-28T15:14:51+00:00",
+  "last_sync": "2026-11-28T20:04:37+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",

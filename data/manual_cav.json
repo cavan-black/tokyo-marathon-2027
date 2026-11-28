@@ -42,5 +42,13 @@
     "moving_time_s": 5400,
     "note": "match, no device. He reckons ~5 km covered, and rated it worth about 7 km of running. Stands in for the easy 8 km + 6x20s strides. Second Saturday match in a row after 14 Nov.",
     "estimated_km": 5.0
+  },
+  {
+    "date": "2026-11-28",
+    "activity_type": "Soccer",
+    "name": "Football match",
+    "moving_time_s": 5400,
+    "estimated_km": 9.0,
+    "note": "match, no device. He reckons 8-10 km covered - logged at the midpoint, 9.0, because the range is his and splitting it is the only honest thing to do with it. Third Saturday match in a row after 14 and 21 Nov, and the biggest of the three by his own estimate. Stands in for the easy 10 km + strides, which was also the race-shoe debut - see the plan note, the debut moves to Tuesday's warm-up."
   }
 ]

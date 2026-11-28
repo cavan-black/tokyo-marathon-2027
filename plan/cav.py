@@ -381,14 +381,14 @@ DAY_OVERRIDE = {
                              "Judge the MP block on effort, not the watch: if 3:59/km is "
                              "costing more than it did on Tuesday's reps, run the 3 km at "
                              "4:10 and take the win", "quality", 13),
-                     "Sat": ("Easy 10 km + strides — RACE SHOE DEBUT, arrival day. Run the "
-                             "10 km in trainers, change into the Metaspeeds for the strides "
-                             "only, walk home in them. ~1 km in the racer: enough to find "
-                             "hotspots and check the heel collar against the achilles, at a "
-                             "pace where a plated shoe actually works. If they turn up too "
-                             "late in the day, do the strides in trainers and take the first "
-                             "~1 km in them inside Tuesday's warm-up instead — do NOT let the "
-                             "first wear be the 9 km of MP on Thursday", "easy", 10),
+                     # FOOTBALL instead, 28 Nov - third Saturday in a row. Substituted, so
+                     # the 10 km leaves the week's runnable total rather than reading as
+                     # missed. It also took the racer debut with it, which was the day's
+                     # other job: the first wear moves to wk 20 Tue, per the fallback this
+                     # text already carried. The shoes arrived the same day either way.
+                     "Sat": ("Easy 10 km + strides — REPLACED BY A FOOTBALL MATCH, 8-10 km "
+                             "by his own estimate. The race-shoe debut it was carrying moves "
+                             "to Tuesday's warm-up", "easy", 10),
                      "Sun": ("Long 20 km easy", "long", 20)},
                 # Week 20 was the single riskiest week in the plan: Thursday asked for
                 # 3x4 km @ MP, i.e. 12 km of marathon-pace running, MORE than the 10 km
@@ -402,14 +402,23 @@ DAY_OVERRIDE = {
                 # argument intact.
                 20: {"Mon": ("Rest from running · BJJ drills/technical, no live rounds  "
                              "+GYM G1-G6  +R1", "rest", 0),
-                     "Tue": ("VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps", "quality", 13),
+                     "Tue": ("VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps. "
+                             "RACE SHOE DEBUT, moved from Saturday: 6×20s strides in the "
+                             "Metaspeeds at the end of the warm-up, then change back into "
+                             "trainers for the reps. ~1 km in them, which is all the first "
+                             "wear should be — enough to find a hotspot or a heel collar "
+                             "catching the achilles, at a pace where a plated shoe actually "
+                             "does something, and with a clear day before Thursday to react "
+                             "if it does. The reps stay in trainers: 3:26/km is faster than "
+                             "anything the shoe will race at and not what it is being bedded "
+                             "in for", "quality", 13),
                      "Wed": ("Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6", "recovery", 8),
                      "Thu": ("MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. "
                              "9 km of MP, still under the 10 km block that caused the injury. "
                              "RACE SHOE: the 9 km of reps only, warm-up, floats and cool-down "
                              "in trainers. First real test of the Metaspeeds at speed, and at "
                              "3:59 it is the exact pace they will run at Sevilla and Tokyo — "
-                             "only if Saturday's strides were clean", "quality", 14.3),
+                             "only if TUESDAY's strides were clean", "quality", 14.3),
                      "Fri": ("Easy 9.7 km  +BJJ (drills only — no live rounds)  +GYM G1-G6  +R1", "easy", 9.7),
                      "Sat": ("Easy 7 km + strides", "easy", 7),
                      "Sun": ("28 km easy — steady week, race is next Sunday", "long", 28)},
@@ -1797,7 +1806,10 @@ EVOSL_LAST_WEEK = 21
 # left 15 days between arrival and Sevilla to bed in a plated racer he intends to
 # race a half in. Rebuilt onto the three days in that window that are actually worth
 # spending the shoe on:
-#   wk 19 Sat (28 Nov) - arrival day, strides only, ~1 km. The hotspot check.
+#   wk 20 Tue (1 Dec)  - strides only, ~1 km, at the end of the VO2 warm-up. The
+#                        hotspot check. MOVED from wk 19 Sat (28 Nov), arrival day,
+#                        which he played football on instead - third Saturday in a
+#                        row. Tuesday was already written in as that day's fallback.
 #   wk 20 Thu (3 Dec)  - the MP tempo, reps only, 9 km at 3:59. This is a BETTER
 #                        first speed outing than the threshold reps it replaces:
 #                        3:59/km is the pace the shoe will actually run at Sevilla
@@ -1810,10 +1822,10 @@ EVOSL_LAST_WEEK = 21
 # after Sevilla anyway, so the km land where they cost least.
 # Wk 29 rather than 30 before Tokyo: 29 is the dress rehearsal (35 km with 12 km @ MP)
 # and 30 is an easy run, so 29 is the one that actually rehearses race pace.
-RACE_SHOE_DAYS = {(19,"Sat"), (20,"Thu"), (21,"Tue"), (21,"Sun"), (29,"Sun"), (33,"Sun")}
+RACE_SHOE_DAYS = {(20,"Tue"), (20,"Thu"), (21,"Tue"), (21,"Sun"), (29,"Sun"), (33,"Sun")}
 # Days where only PART of the session is run in the racer. Counting the whole day
 # against a 250-300 km shoe would overstate its wear by ~16 km across the two.
-RACE_SHOE_PARTIAL = {(19,"Sat"): 1, (20,"Thu"): 9, (21,"Tue"): 4}
+RACE_SHOE_PARTIAL = {(20,"Tue"): 1, (20,"Thu"): 9, (21,"Tue"): 4}
 # The Clifton is already on 447 km, so it is the pair that runs out first: it takes
 # half the easy running through the rebuild and hands over to the second new trainer
 # at wk 20, by which point it is near 600 km and done.
