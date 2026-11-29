@@ -68046,7 +68046,7 @@
       "session": "Long 20 km easy  +M1/M2 mobility (2x daily) +R1 isometrics",
       "target_km": 20,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -69822,7 +69822,7 @@
       "replaced_km": 0,
       "done": 5,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 1,
       "replaced": 0,
       "quality_hit": 2,
@@ -70055,7 +70055,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-11-28T20:05:52+00:00",
+  "last_sync": "2026-11-29T01:55:09+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
