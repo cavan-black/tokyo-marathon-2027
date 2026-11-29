@@ -40,5 +40,17 @@
     "weigh_method": "nude both ends",
     "clothing": "warm long-sleeved Uniqlo tee - heat-trapping, wrong garment for MP effort",
     "air": "16 C / 69% RH, dew point 10.3 C, index 111 F"
+  },
+  {
+    "date": "2026-11-29",
+    "pre_kg": 69.6,
+    "post_kg": null,
+    "activity_id": null,
+    "run_min": null,
+    "fluid_ml": 500,
+    "note": "Pre-run only, awaiting the post figure. Wk 19 long run, 20 km planned at 5:20-5:30. CARRYING 500 ml with two heaped spoons of sugar and some salt - the amount is deliberate, not short: the standing plan is to start topped up and accept ~2% down rather than chase replacement and provoke the gut. THIS IS THE COOL-CONDITIONS EASY-EFFORT NUMBER the file has been missing since 18 Oct - every measurement so far is warm, hard, or both. Record temp and RH or it is only half a data point. Weight trend: 70.6 (18-20 Oct) -> 70.1 (21-22 Oct) -> 69.6, i.e. -1.0 kg over 5.5 weeks = 0.18 kg/wk, inside the 0.3 kg/wk stop rule but pointing the wrong way with 74 -> 80 -> 96 km weeks coming and appetite as the known limiter.",
+    "weigh_method": "unrecorded - ask",
+    "clothing": "unrecorded",
+    "air": "unrecorded - ask for temp AND humidity"
   }
 ]
