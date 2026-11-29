@@ -27347,7 +27347,22 @@
       "avg_hr": null,
       "max_hr": null,
       "activities": [],
-      "cross_activities": []
+      "cross_activities": [
+        {
+          "id": 21160827867,
+          "date": "2026-11-28",
+          "name": "Morning Weight Training",
+          "activity_type": "WeightTraining",
+          "distance_km": 0.0,
+          "moving_time_s": 3600,
+          "pace_min_km": null,
+          "avg_hr": 69.8,
+          "max_hr": 115.0,
+          "elev_gain_m": 0,
+          "route": [],
+          "counts_as_substitute": false
+        }
+      ]
     },
     "2026-11-29": {
       "week": 19,
@@ -29365,7 +29380,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-11-29T01:55:12+00:00",
+  "last_sync": "2026-11-29T10:05:44+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-17",

@@ -44,13 +44,16 @@
   {
     "date": "2026-11-29",
     "pre_kg": 69.6,
-    "post_kg": null,
-    "activity_id": null,
-    "run_min": null,
+    "post_kg": 68.3,
+    "activity_id": 21162691947,
+    "run_min": 107,
     "fluid_ml": 500,
-    "note": "Pre-run only, awaiting the post figure. Wk 19 long run, 20 km planned at 5:20-5:30. CARRYING 500 ml with two heaped spoons of sugar and some salt - the amount is deliberate, not short: the standing plan is to start topped up and accept ~2% down rather than chase replacement and provoke the gut. THIS IS THE COOL-CONDITIONS EASY-EFFORT NUMBER the file has been missing since 18 Oct - every measurement so far is warm, hard, or both. Record temp and RH or it is only half a data point. Weight trend: 70.6 (18-20 Oct) -> 70.1 (21-22 Oct) -> 69.6, i.e. -1.0 kg over 5.5 weeks = 0.18 kg/wk, inside the 0.3 kg/wk stop rule but pointing the wrong way with 74 -> 80 -> 96 km weeks coming and appetite as the known limiter.",
+    "note": "20.11 km @ 5:10, 08:42 start, 104 min moving / 107 elapsed, 117 m gain. Pre 69.6 -> post 68.3 = 1.30 kg, carrying 500 ml of sugar+salt (assume all drunk - CONFIRM). He also reported a small poo and a very small pee en route, so roughly 0.2 kg of the 1.30 is excreta, not sweat, and another ~0.25 kg is metabolic: exhaled carbon plus respiratory water over 1.8 h. SO THE NUMBER IS A RANGE, NOT A POINT: uncorrected 1.80 L / 1.785 h = 1.01 L/h; corrected for excreta and metabolic mass, 1.35 L = 0.76 L/h. Central estimate ~0.85 L/h. THIS IS ABOUT HALF HIS WARM-WEATHER RATE (1.48 L/h on 18 Oct easy, 1.48-1.68 hard), and it overturns the standing conclusion in the sweat-rate memory that cool air does not lower his sweat rate. That conclusion rested on 20 Oct (17 C) reading the same as 18 Oct (22 C) - but BOTH were humid, 86% and 76% RH. Neither was a dry-air test. The variable that actually tracks his sweat rate is DEW POINT, not temperature, which is physiologically the right answer: evaporative cooling works in dry air, so less sweat dumps the same heat. CONDITIONS STILL UNRECORDED FOR THIS RUN - without temp AND RH the inference above is unconfirmed, so ask before it is written into the memory. First long run of the block to finish inside the 2% line: 1.87% raw, ~1.58% once the excreta come out, against 1.84% on 18 Oct and 2.62% on 20 Oct. Ran the day after a football match (8-10 km est.), which is the likely cause of the +12 bpm at matched pace against 22 Nov - see the day record.",
     "weigh_method": "unrecorded - ask",
     "clothing": "unrecorded",
-    "air": "unrecorded - ask for temp AND humidity"
+    "air": "UNRECORDED - ask for temp AND humidity; the whole inference turns on dew point",
+    "loss_kg": 1.3,
+    "loss_pct": 1.87,
+    "sweat_rate_lph": 0.85
   }
 ]
