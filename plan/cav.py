@@ -418,7 +418,14 @@ DAY_OVERRIDE = {
                              "RACE SHOE: the 9 km of reps only, warm-up, floats and cool-down "
                              "in trainers. First real test of the Metaspeeds at speed, and at "
                              "3:59 it is the exact pace they will run at Sevilla and Tokyo — "
-                             "only if TUESDAY's strides were clean", "quality", 14.3),
+                             "only if TUESDAY's strides were clean. FULL RACE KIT TOO: "
+                             "singlet, Asics arm sleeves, half tights. Not a detail — the "
+                             "sleeves and the singlet are both new, and without this they "
+                             "would debut at Sevilla alongside the shoes. 9 km at MP is long "
+                             "enough to find a seam, and ten days is long enough to fix one. "
+                             "Check three places afterwards: the sleeve hem against the "
+                             "bicep, the gap where the singlet armhole meets the sleeve, and "
+                             "the inner seam of the tights", "quality", 14.3),
                      "Fri": ("Easy 9.7 km  +BJJ (drills only — no live rounds)  +GYM G1-G6  +R1", "easy", 9.7),
                      "Sat": ("Easy 7 km + strides", "easy", 7),
                      "Sun": ("28 km easy — steady week, race is next Sunday", "long", 28)},
