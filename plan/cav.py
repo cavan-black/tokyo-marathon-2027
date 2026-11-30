@@ -403,22 +403,24 @@ DAY_OVERRIDE = {
                 20: {"Mon": ("Rest from running · BJJ drills/technical, no live rounds  "
                              "+GYM G1-G6  +R1", "rest", 0),
                      "Tue": ("VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps. "
-                             "RACE SHOE DEBUT, moved from Saturday: 6×20s strides in the "
-                             "Metaspeeds at the end of the warm-up, then change back into "
-                             "trainers for the reps. ~1 km in them, which is all the first "
-                             "wear should be — enough to find a hotspot or a heel collar "
-                             "catching the achilles, at a pace where a plated shoe actually "
-                             "does something, and with a clear day before Thursday to react "
-                             "if it does. The reps stay in trainers: 3:26/km is faster than "
-                             "anything the shoe will race at and not what it is being bedded "
-                             "in for", "quality", 13),
-                     "Wed": ("Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6", "recovery", 8),
+                             "Mach X3, no racer: his call, 30 Nov", "quality", 13),
+                     "Wed": ("Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6. "
+                             "ADD 4-6×20s strides in the Metaspeeds at the end IF they are to "
+                             "race Sevilla: with Tuesday's strides dropped this is the last "
+                             "slot for a ~1 km hotspot check that still leaves a day to react "
+                             "before Thursday's 9 km of MP in them. Recovery pace itself is "
+                             "the wrong pace for a plated shoe, which is why it is the strides "
+                             "and not the run", "recovery", 8),
                      "Thu": ("MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. "
                              "9 km of MP, still under the 10 km block that caused the injury. "
                              "RACE SHOE: the 9 km of reps only, warm-up, floats and cool-down "
                              "in trainers. First real test of the Metaspeeds at speed, and at "
                              "3:59 it is the exact pace they will run at Sevilla and Tokyo — "
-                             "only if TUESDAY's strides were clean. FULL RACE KIT TOO: "
+                             "only if WEDNESDAY's strides were clean — and if they did not "
+                             "happen, do NOT let this be the shoe's first wear: run the reps "
+                             "in the Mach X3 and move the racer's speed debut to the 8 Dec "
+                             "sharpener, 4 km, which leaves two outings before Sevilla instead "
+                             "of three. FULL RACE KIT TOO: "
                              "singlet, Asics arm sleeves, half tights. Not a detail — the "
                              "sleeves and the singlet are both new, and without this they "
                              "would debut at Sevilla alongside the shoes. 9 km at MP is long "
@@ -1813,10 +1815,16 @@ EVOSL_LAST_WEEK = 21
 # left 15 days between arrival and Sevilla to bed in a plated racer he intends to
 # race a half in. Rebuilt onto the three days in that window that are actually worth
 # spending the shoe on:
-#   wk 20 Tue (1 Dec)  - strides only, ~1 km, at the end of the VO2 warm-up. The
-#                        hotspot check. MOVED from wk 19 Sat (28 Nov), arrival day,
-#                        which he played football on instead - third Saturday in a
-#                        row. Tuesday was already written in as that day's fallback.
+#   wk 20 Wed (2 Dec)  - strides only, ~1 km, at the end of the recovery run. The
+#                        hotspot check, and now OPTIONAL. It has been moved twice:
+#                        off wk 19 Sat (28 Nov), arrival day, which he played
+#                        football on instead - third Saturday in a row - onto wk 20
+#                        Tue, then off that too (his call, 30 Nov: he does not want
+#                        to run in them tomorrow). Wednesday is the last slot that
+#                        still leaves a day to react before Thursday. If it is
+#                        skipped as well, Thursday's reps go back in the Mach X3 and
+#                        the racer's speed debut becomes the 8 Dec sharpener - two
+#                        outings before Sevilla, not three, which is the floor.
 #   wk 20 Thu (3 Dec)  - the MP tempo, reps only, 9 km at 3:59. This is a BETTER
 #                        first speed outing than the threshold reps it replaces:
 #                        3:59/km is the pace the shoe will actually run at Sevilla
@@ -1829,10 +1837,10 @@ EVOSL_LAST_WEEK = 21
 # after Sevilla anyway, so the km land where they cost least.
 # Wk 29 rather than 30 before Tokyo: 29 is the dress rehearsal (35 km with 12 km @ MP)
 # and 30 is an easy run, so 29 is the one that actually rehearses race pace.
-RACE_SHOE_DAYS = {(20,"Tue"), (20,"Thu"), (21,"Tue"), (21,"Sun"), (29,"Sun"), (33,"Sun")}
+RACE_SHOE_DAYS = {(20,"Thu"), (21,"Tue"), (21,"Sun"), (29,"Sun"), (33,"Sun")}
 # Days where only PART of the session is run in the racer. Counting the whole day
 # against a 250-300 km shoe would overstate its wear by ~16 km across the two.
-RACE_SHOE_PARTIAL = {(20,"Tue"): 1, (20,"Thu"): 9, (21,"Tue"): 4}
+RACE_SHOE_PARTIAL = {(20,"Thu"): 9, (21,"Tue"): 4}
 # The Clifton is already on 447 km, so it is the pair that runs out first: it takes
 # half the easy running through the rebuild and hands over to the second new trainer
 # at wk 20, by which point it is near 600 km and done.
