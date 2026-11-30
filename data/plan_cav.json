@@ -1278,7 +1278,7 @@
           "date": "2026-12-02",
           "dow": "Wed",
           "type": "recovery",
-          "session": "Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6. ADD 4-6×20s strides in the Metaspeeds at the end IF they are to race Sevilla: with Tuesday's strides dropped this is the last slot for a ~1 km hotspot check that still leaves a day to react before Thursday's 9 km of MP in them. Recovery pace itself is the wrong pace for a plated shoe, which is why it is the strides and not the run  +BAR pull  +M1/M2 mobility (2x daily) +R1 isometrics",
+          "session": "Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6  +BAR pull  +M1/M2 mobility (2x daily) +R1 isometrics",
           "target_km": 8,
           "shoe": "Daily trainer #2"
         },
@@ -1286,7 +1286,7 @@
           "date": "2026-12-03",
           "dow": "Thu",
           "type": "quality",
-          "session": "MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. 9 km of MP, still under the 10 km block that caused the injury. RACE SHOE: the 9 km of reps only, warm-up, floats and cool-down in trainers. First real test of the Metaspeeds at speed, and at 3:59 it is the exact pace they will run at Sevilla and Tokyo — only if WEDNESDAY's strides were clean — and if they did not happen, do NOT let this be the shoe's first wear: run the reps in the Mach X3 and move the racer's speed debut to the 8 Dec sharpener, 4 km, which leaves two outings before Sevilla instead of three. FULL RACE KIT TOO: singlet, Asics arm sleeves, half tights. Not a detail — the sleeves and the singlet are both new, and without this they would debut at Sevilla alongside the shoes. 9 km at MP is long enough to find a seam, and ten days is long enough to fix one. Check three places afterwards: the sleeve hem against the bicep, the gap where the singlet armhole meets the sleeve, and the inner seam of the tights · w/u 3 km · jogs 1.3 km · c/d 1 km  +BAR maintenance  +M1/M2 mobility (2x daily) +R1 isometrics",
+          "session": "MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. 9 km of MP, still under the 10 km block that caused the injury. RACE SHOE: the 9 km of reps only, warm-up, floats and cool-down in trainers. First real test of the Metaspeeds at speed, and at 3:59 it is the exact pace they will run at Sevilla and Tokyo — FIRST EVER WEAR OF THE RACER — his call, 30 Nov, after the bed-in strides came off both Tuesday and Wednesday. So carry the Mach X3 and change back at the first hint of a hotspot or the heel collar catching the achilles: one abandoned rep ten days out costs nothing, a raw achilles on 13 Dec costs the half. Reps AND floats in the racer, not reps only as first written — five shoe changes inside a 2-minute float was never going to happen, and it puts wear at ~10.2 km rather than 9. FULL RACE KIT TOO: singlet, Asics arm sleeves, half tights. Not a detail — the sleeves and the singlet are both new, and without this they would debut at Sevilla alongside the shoes. 9 km at MP is long enough to find a seam, and ten days is long enough to fix one. Check three places afterwards: the sleeve hem against the bicep, the gap where the singlet armhole meets the sleeve, and the inner seam of the tights. AND ONE GEL, around 25 min, i.e. just before rep 2. The session is only ~70 min so it needs no fuel — the point is that carbs you handle at easy pace come back up at MP, and this is the first MP running of the block with anything in the stomach · w/u 3 km · jogs 1.3 km · c/d 1 km  +BAR maintenance  +M1/M2 mobility (2x daily) +R1 isometrics",
           "target_km": 14.3,
           "shoe": "Metaspeed Sky Tokyo"
         },
@@ -1310,7 +1310,7 @@
           "date": "2026-12-06",
           "dow": "Sun",
           "type": "long",
-          "session": "28 km easy — steady week, race is next Sunday  +M1/M2 mobility (2x daily) +R1 isometrics",
+          "session": "28 km easy — steady week, race is next Sunday. FULL FUELLING REHEARSAL, and the longest run of the block so far: ~2:25, which is the first session long enough to test rate rather than tolerance. Target 60 g carb/hr — a feed every 25 min from 40 min, four or five in total — and use whichever gel Thursday settled best. Write down what went in and when; if it comes back up, that IS the result, and it is worth far more here than at Sevilla  +M1/M2 mobility (2x daily) +R1 isometrics",
           "target_km": 28,
           "shoe": "Max-cushion (long-run)"
         }
@@ -2986,32 +2986,48 @@
           ],
           "rows": [
             [
-              "Cav's measured rate: 1.48 L/hr",
-              "THE PLANNING NUMBER, and it is measured three times, not estimated. 18 Oct 2026, 19 km easy at 22°C/76%: 70.6 -> 69.3 kg having drunk 1.0 L = 2.3 L in 1.56 h. 20 Oct 2026, VO2 session at 17°C/86%, drank nothing: 70.6 -> 68.75 kg in 1.25 h. Both land on 1.48 L/hr. Use it for everything bar full sun."
+              "It is not one number — it is two",
+              "1.48 L/hr in humid air, ~0.85 L/hr in cool dry air. Both measured. Which applies depends on DEW POINT, not temperature, so read the next two rows together and pick by the air you are actually going out in."
+            ],
+            [
+              "Humid: 1.48 L/hr",
+              "THE WARM-WEATHER PLANNING NUMBER, measured three times, not estimated. 18 Oct 2026, 19 km easy at 22°C/76%: 70.6 -> 69.3 kg having drunk 1.0 L = 2.3 L in 1.56 h. 20 Oct 2026, VO2 session at 17°C/86%, drank nothing: 70.6 -> 68.75 kg in 1.25 h. Both land on 1.48 L/hr. Use it for everything bar full sun."
             ],
             [
               "1.9 L/hr is the hot-sun ceiling",
               "11 Oct 2026, 22 km at ~25°C in direct sun: 3.4 L in 1.77 h. Not the default any more — it is one end of the range. Reach for it only when a long run is in open sun above ~24°C."
             ],
             [
-              "Intensity drives it as hard as heat",
-              "The finding that matters, and it is counter-intuitive: 18 Oct was heat index 135F at EASY pace, 20 Oct was 121F at HARD pace, and both gave 1.48 L/hr. Cooler air did not lower the rate. So do not assume cool weather solves this — plan Tokyo at 8-12°C around 1.2-1.4 L/hr at marathon effort, not the 0.8 L/hr a temperature table would hand you."
+              "Cool and dry: ~0.85 L/hr",
+              "29 Nov 2026, 20 km easy at 8°C/68% RH — dew point 2.5°C, index 83F, the first genuinely dry air he has ever been measured in. 69.6 -> 68.3 kg having drunk 500 ml; less ~0.2 kg of excreta and ~0.25 kg of metabolic mass that gives 0.76-1.01 L/hr. ROUGHLY HALF the humid figure, and the first long run of the block to finish inside the 2% line."
+            ],
+            [
+              "What that corrected",
+              "This page used to say cooler air did not lower his rate, because 17°C read the same as 22°C. But those sat at 86% and 76% RH — dew points 14.6 and 17.6°C. Neither was ever a dry-air test; they were mild wet air against warm wet air, which is why they matched. Caveat worth keeping: temperature and dew point move together across all four measurements, so which of the two drives it cannot be separated from his data."
+            ],
+            [
+              "Tokyo, restated",
+              "Early March is ~8-12°C at dew points near 0-4°C — almost exactly the 29 Nov air, so treat that run as the hydration rehearsal. Scaling easy to marathon effort by his own humid-air ratio (1.48 easy against 1.66 hard) gives ~0.9-1.1 L/hr, i.e. 2.5-3.1 L across 2:48. At a tolerable 500-600 ml/hr he finishes 1.6-2.0% down. The old plan was built on 1.4 L/hr, which would have put him 3.3% down."
             ],
             [
               "Knock ~10% off all three",
               "Roughly 0.2 kg of a 75-min hard session is metabolic mass — exhaled carbon, not water. True sweat is ~10% below these figures. It applies equally to every measurement, so the comparison between them still holds."
             ],
             [
-              "Still missing: the long cool one",
-              "The only gap left, and it is the one that sets the race-day plan: easy/steady effort under 15°C for 2 h+. Sevilla week (Dec) or any cold Sunday long run. Sweat loss (L) = kg lost + litres drunk."
+              "Still missing: cool, dry AND hard",
+              "The last gap. 29 Nov gave cool and dry at EASY effort; every hard measurement is from humid air. Sevilla (13 Dec) is a partial read and the wk 29 dress rehearsal — 35 km with the last 12 at MP — is the real one. Sweat loss (L) = kg lost + litres drunk, and weigh naked at both ends."
             ],
             [
               "Carry enough to matter",
               "At 1.48 L/hr a 500 ml handheld is 20 minutes of fluid. Past 90 min in warmth you need a 1.5-2 L vest or a route that loops past a stash. Target 700-900 ml/hr: you will not match the loss, but ~50% replacement keeps you inside the 2% line."
             ],
             [
-              "You cannot drink your way even",
-              "On 18 Oct he drank 640 ml/hr and still replaced only ~43% of the loss, finishing 1.84% down. On 20 Oct he drank nothing and finished 2.62% down. The race plan follows from that: start topped up and accept ~2%, rather than chase replacement and wreck a gut that already has a GI-trouble history."
+              "In humid air you cannot drink your way even",
+              "On 18 Oct he drank 640 ml/hr and still replaced only ~43% of the loss, finishing 1.84% down; on 20 Oct he drank nothing and finished 2.62% down. So for any warm or humid run: start topped up, accept ~2%, and do not chase replacement with a gut that has a GI-trouble history."
+            ],
+            [
+              "In cool dry air you nearly can",
+              "The 29 Nov number changes the race plan, not the training. At ~0.9-1.1 L/hr, 500-600 ml/hr covers over half the loss instead of a third, and Tokyo becomes a race he can drink sensibly through. Sevilla confirms it. One guard: at 8°C the failure mode moves from the air to the clothing — the warm long-sleeve on 22 Oct measurably raised sweat production, so dress for km 10, not the start line."
             ],
             [
               "Cool, 15–18°C",

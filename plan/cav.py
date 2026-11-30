@@ -404,33 +404,41 @@ DAY_OVERRIDE = {
                              "+GYM G1-G6  +R1", "rest", 0),
                      "Tue": ("VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps. "
                              "Mach X3, no racer: his call, 30 Nov", "quality", 13),
-                     "Wed": ("Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6. "
-                             "ADD 4-6×20s strides in the Metaspeeds at the end IF they are to "
-                             "race Sevilla: with Tuesday's strides dropped this is the last "
-                             "slot for a ~1 km hotspot check that still leaves a day to react "
-                             "before Thursday's 9 km of MP in them. Recovery pace itself is "
-                             "the wrong pace for a plated shoe, which is why it is the strides "
-                             "and not the run", "recovery", 8),
+                     "Wed": ("Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6", "recovery", 8),
                      "Thu": ("MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. "
                              "9 km of MP, still under the 10 km block that caused the injury. "
                              "RACE SHOE: the 9 km of reps only, warm-up, floats and cool-down "
                              "in trainers. First real test of the Metaspeeds at speed, and at "
                              "3:59 it is the exact pace they will run at Sevilla and Tokyo — "
-                             "only if WEDNESDAY's strides were clean — and if they did not "
-                             "happen, do NOT let this be the shoe's first wear: run the reps "
-                             "in the Mach X3 and move the racer's speed debut to the 8 Dec "
-                             "sharpener, 4 km, which leaves two outings before Sevilla instead "
-                             "of three. FULL RACE KIT TOO: "
+                             "FIRST EVER WEAR OF THE RACER — his call, 30 Nov, after the "
+                             "bed-in strides came off both Tuesday and Wednesday. So carry the "
+                             "Mach X3 and change back at the first hint of a hotspot or the "
+                             "heel collar catching the achilles: one abandoned rep ten days "
+                             "out costs nothing, a raw achilles on 13 Dec costs the half. Reps "
+                             "AND floats in the racer, not reps only as first written — five "
+                             "shoe changes inside a 2-minute float was never going to happen, "
+                             "and it puts wear at ~10.2 km rather than 9. FULL RACE KIT TOO: "
                              "singlet, Asics arm sleeves, half tights. Not a detail — the "
                              "sleeves and the singlet are both new, and without this they "
                              "would debut at Sevilla alongside the shoes. 9 km at MP is long "
                              "enough to find a seam, and ten days is long enough to fix one. "
                              "Check three places afterwards: the sleeve hem against the "
                              "bicep, the gap where the singlet armhole meets the sleeve, and "
-                             "the inner seam of the tights", "quality", 14.3),
+                             "the inner seam of the tights. AND "
+                             "ONE GEL, around 25 min, i.e. just before rep 2. The session is "
+                             "only ~70 min so it needs no fuel — the point is that carbs you "
+                             "handle at easy pace come back up at MP, and this is the first MP "
+                             "running of the block with anything in the stomach", "quality", 14.3),
                      "Fri": ("Easy 9.7 km  +BJJ (drills only — no live rounds)  +GYM G1-G6  +R1", "easy", 9.7),
                      "Sat": ("Easy 7 km + strides", "easy", 7),
-                     "Sun": ("28 km easy — steady week, race is next Sunday", "long", 28)},
+                     "Sun": ("28 km easy — steady week, race is next Sunday. FULL FUELLING "
+                             "REHEARSAL, and the longest run of the block so far: ~2:25, which "
+                             "is the first session long enough to test rate rather than "
+                             "tolerance. Target 60 g carb/hr — a feed every 25 min from 40 "
+                             "min, four or five in total — and use whichever gel Thursday "
+                             "settled best. Write down what went in and when; if it comes back "
+                             "up, that IS the result, and it is worth far more here than at "
+                             "Sevilla", "long", 28)},
                 26: {"Wed": ("Easy 20.3 km — no strides, 24 h after quality  (double: split AM/PM). The one week Wednesday is NOT the recovery day: Thursday carries the long run so Sunday's race is run fresh, which leaves nowhere else for this volume", "easy", 20.3),
                      "Thu": ("Medium-long 26 km easy — the week's long run, moved off the "
                              "weekend so Sunday's race is run on fresh legs", "long", 26),
