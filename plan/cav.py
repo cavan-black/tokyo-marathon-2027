@@ -402,19 +402,28 @@ DAY_OVERRIDE = {
                 # argument intact.
                 20: {"Mon": ("Rest from running · BJJ drills/technical, no live rounds  "
                              "+GYM G1-G6  +R1", "rest", 0),
-                     "Tue": ("VO2: 5×1000 m @ 3:33/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps "
-                             "AND FROM 3:26, his instinct and the data agreeing, 1 Dec. The "
-                             "fastest running since 20 Oct is 3:45/km, so 3:26 was a 19 s/km "
-                             "jump with no step in between — the strides meant to bridge it "
-                             "went to the bereavement week and two football Saturdays. 3:26 is "
-                             "also I-pace for VDOT 58, the fitness 2:48 needs; his measured "
-                             "54.8 gives 3:34. ADD 4×20s strides at the end of the warm-up: "
-                             "six weeks without a fast step means rep 1 should not be the "
-                             "first one. RUN IT AS A BUILD — rep 1 at 3:35, settle at 3:32-33, "
-                             "and only go under 3:30 on rep 5 if it is genuinely there. The "
-                             "session is a pass if the LAST rep is the fastest; 20 Oct failed "
-                             "by opening at 3:24 and fading to 3:33. Mach X3, no racer: his "
-                             "call, 30 Nov", "quality", 13),
+                     # 3:26 was cut to 3:33 on 1 Dec and RESTORED the same morning at his
+                     # request - "I'll try and if i miss we'll see". The cut is kept here
+                     # because the reasoning still stands and will be needed either way:
+                     # the fastest running in the data since 20 Oct is 3:45/km, so 3:26 is a
+                     # 19 s/km jump with no step in between - the strides meant to bridge it
+                     # went to the bereavement week and the football Saturdays of 21 and 28
+                     # Nov. 3:26 is also I-pace for VDOT 58, the fitness 2:48 requires, while
+                     # his measured 54.8 gives 3:34. On 20 Oct, off 76 km and WITH fast
+                     # running in his legs, he was given 3:28, ran 3:24/3:29/3:29/3:33/3:30
+                     # and reported maximal RPE. So this session now tests the prescription
+                     # as much as the runner, and a miss is data about the former.
+                     "Tue": ("VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps. "
+                             "3:26 RESTORED at his request, 1 Dec, after I cut it to 3:33: he "
+                             "wants to attempt it. Two things stand regardless. ADD 4×20s "
+                             "strides at the end of the warm-up — six weeks without a fast "
+                             "step means rep 1 should not be the first one, and that is about "
+                             "the tendon, not the pace. And STOP AT THREE REPS if rep 3 comes "
+                             "in slower than rep 2 or the ankle says anything at all: three "
+                             "good reps six weeks after the injury is a result, four plus a "
+                             "limp is not. Pace discipline on rep 1 — opening at 3:22 to bank "
+                             "time is how 20 Oct ended up fading. Mach X3, no racer: his call, "
+                             "30 Nov", "quality", 13),
                      "Wed": ("Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6", "recovery", 8),
                      "Thu": ("MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. "
                              "9 km of MP, still under the 10 km block that caused the injury. "
