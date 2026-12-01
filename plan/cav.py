@@ -402,8 +402,19 @@ DAY_OVERRIDE = {
                 # argument intact.
                 20: {"Mon": ("Rest from running · BJJ drills/technical, no live rounds  "
                              "+GYM G1-G6  +R1", "rest", 0),
-                     "Tue": ("VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps. "
-                             "Mach X3, no racer: his call, 30 Nov", "quality", 13),
+                     "Tue": ("VO2: 5×1000 m @ 3:33/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps "
+                             "AND FROM 3:26, his instinct and the data agreeing, 1 Dec. The "
+                             "fastest running since 20 Oct is 3:45/km, so 3:26 was a 19 s/km "
+                             "jump with no step in between — the strides meant to bridge it "
+                             "went to the bereavement week and two football Saturdays. 3:26 is "
+                             "also I-pace for VDOT 58, the fitness 2:48 needs; his measured "
+                             "54.8 gives 3:34. ADD 4×20s strides at the end of the warm-up: "
+                             "six weeks without a fast step means rep 1 should not be the "
+                             "first one. RUN IT AS A BUILD — rep 1 at 3:35, settle at 3:32-33, "
+                             "and only go under 3:30 on rep 5 if it is genuinely there. The "
+                             "session is a pass if the LAST rep is the fastest; 20 Oct failed "
+                             "by opening at 3:24 and fading to 3:33. Mach X3, no racer: his "
+                             "call, 30 Nov", "quality", 13),
                      "Wed": ("Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6", "recovery", 8),
                      "Thu": ("MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. "
                              "9 km of MP, still under the 10 km block that caused the injury. "
