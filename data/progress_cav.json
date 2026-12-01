@@ -69148,10 +69148,10 @@
       "week": 20,
       "dow": "Tue",
       "type": "quality",
-      "session": "VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps. RACE SHOE DEBUT, moved from Saturday: 6×20s strides in the Metaspeeds at the end of the warm-up, then change back into trainers for the reps. ~1 km in them, which is all the first wear should be — enough to find a hotspot or a heel collar catching the achilles, at a pace where a plated shoe actually does something, and with a clear day before Thursday to react if it does. The reps stay in trainers: 3:26/km is faster than anything the shoe will race at and not what it is being bedded in for · w/u 4.5 km · jogs 2.1 km · c/d 1.4 km  +BAR light  +M1/M2 mobility (2x daily) +R1 isometrics",
+      "session": "VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps. Mach X3, no racer: his call, 30 Nov · w/u 4.5 km · jogs 2.1 km · c/d 1.4 km  +BAR light  +M1/M2 mobility (2x daily) +R1 isometrics",
       "target_km": 13,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -69178,7 +69178,7 @@
       "week": 20,
       "dow": "Thu",
       "type": "quality",
-      "session": "MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. 9 km of MP, still under the 10 km block that caused the injury. RACE SHOE: the 9 km of reps only, warm-up, floats and cool-down in trainers. First real test of the Metaspeeds at speed, and at 3:59 it is the exact pace they will run at Sevilla and Tokyo — only if TUESDAY's strides were clean. FULL RACE KIT TOO: singlet, Asics arm sleeves, half tights. Not a detail — the sleeves and the singlet are both new, and without this they would debut at Sevilla alongside the shoes. 9 km at MP is long enough to find a seam, and ten days is long enough to fix one. Check three places afterwards: the sleeve hem against the bicep, the gap where the singlet armhole meets the sleeve, and the inner seam of the tights · w/u 3 km · jogs 1.3 km · c/d 1 km  +BAR maintenance  +M1/M2 mobility (2x daily) +R1 isometrics",
+      "session": "MP tempo: 3×3 km @ MP, 2 min float @ 4:28/km — CUT FROM 3×4 km. 9 km of MP, still under the 10 km block that caused the injury. RACE SHOE: the 9 km of reps only, warm-up, floats and cool-down in trainers. First real test of the Metaspeeds at speed, and at 3:59 it is the exact pace they will run at Sevilla and Tokyo — FIRST EVER WEAR OF THE RACER — his call, 30 Nov, after the bed-in strides came off both Tuesday and Wednesday. So carry the Mach X3 and change back at the first hint of a hotspot or the heel collar catching the achilles: one abandoned rep ten days out costs nothing, a raw achilles on 13 Dec costs the half. Reps AND floats in the racer, not reps only as first written — five shoe changes inside a 2-minute float was never going to happen, and it puts wear at ~10.2 km rather than 9. FULL RACE KIT TOO: singlet, Asics arm sleeves, half tights. Not a detail — the sleeves and the singlet are both new, and without this they would debut at Sevilla alongside the shoes. 9 km at MP is long enough to find a seam, and ten days is long enough to fix one. Check three places afterwards: the sleeve hem against the bicep, the gap where the singlet armhole meets the sleeve, and the inner seam of the tights. AND ONE GEL, around 25 min, i.e. just before rep 2. The session is only ~70 min so it needs no fuel — the point is that carbs you handle at easy pace come back up at MP, and this is the first MP running of the block with anything in the stomach · w/u 3 km · jogs 1.3 km · c/d 1 km  +BAR maintenance  +M1/M2 mobility (2x daily) +R1 isometrics",
       "target_km": 14.3,
       "actual_km": 0,
       "status": "Upcoming",
@@ -69223,7 +69223,7 @@
       "week": 20,
       "dow": "Sun",
       "type": "long",
-      "session": "28 km easy — steady week, race is next Sunday  +M1/M2 mobility (2x daily) +R1 isometrics",
+      "session": "28 km easy — steady week, race is next Sunday. FULL FUELLING REHEARSAL, and the longest run of the block so far: ~2:25, which is the first session long enough to test rate rather than tolerance. Target 60 g carb/hr — a feed every 25 min from 40 min, four or five in total — and use whichever gel Thursday settled best. Write down what went in and when; if it comes back up, that IS the result, and it is worth far more here than at Sevilla  +M1/M2 mobility (2x daily) +R1 isometrics",
       "target_km": 28,
       "actual_km": 0,
       "status": "Upcoming",
@@ -70913,11 +70913,11 @@
       "replaced_km": 0,
       "done": 0,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
-      "quality_planned": 0,
+      "quality_planned": 1,
       "long_done": false,
       "flag": "✓ On track"
     },
@@ -71130,7 +71130,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-11-30T18:43:10+00:00",
+  "last_sync": "2026-12-01T09:46:05+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
