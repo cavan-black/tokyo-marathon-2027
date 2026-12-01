@@ -413,6 +413,19 @@ DAY_OVERRIDE = {
                      # running in his legs, he was given 3:28, ran 3:24/3:29/3:29/3:33/3:30
                      # and reported maximal RPE. So this session now tests the prescription
                      # as much as the runner, and a miss is data about the former.
+                     # RESULT, 1 Dec: he hit it, and not narrowly. 3:26 / 3:25 / 3:28 /
+                     # 3:27 / 3:27 - all five reps, 3 s of spread, no fade, against
+                     # 20 Oct's 3:24 / 3:29 / 3:29 / 3:33 / 3:30 which faded 9 s. HR per
+                     # rep 169.4 / 171.8 / 172.5 / 172.4 / 171.5, i.e. FLAT from rep 2,
+                     # 83% HRR average and maxima 178-183 that only brush Z5. So this was
+                     # not a maximal effort and my cut was simply wrong - the VDOT 54.8
+                     # anchor (3:34 I-pace) is stale, and the 'nothing faster than 3:45
+                     # since 20 Oct' argument measured the plan's gaps, not his legs. One
+                     # honest asterisk: the recovery jogs slid 5:49 -> 6:09 -> 6:38 ->
+                     # 6:58 -> 6:52 against a prescribed 6:00, so part of the even
+                     # splits was bought with longer recoveries. Right call, worth
+                     # knowing. Treat 3:26 as a real I-pace from here; the VO2 sessions
+                     # in wks 22 and 27 should be written off this, not off 54.8.
                      "Tue": ("VO2: 5×1000 m @ 3:26/km, 2:30 jog @ 6:00/km — CUT FROM 6 reps. "
                              "3:26 RESTORED at his request, 1 Dec, after I cut it to 3:33: he "
                              "wants to attempt it. Two things stand regardless. ADD 4×20s "
