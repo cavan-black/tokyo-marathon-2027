@@ -1280,7 +1280,7 @@
           "type": "recovery",
           "session": "Recovery 8 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6  +BAR pull  +M1/M2 mobility (2x daily) +R1 isometrics",
           "target_km": 8,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-03",
@@ -1312,7 +1312,7 @@
           "type": "long",
           "session": "28 km easy — steady week, race is next Sunday. FULL FUELLING REHEARSAL, and the longest run of the block so far: ~2:25, which is the first session long enough to test rate rather than tolerance. Target 60 g carb/hr — a feed every 25 min from 40 min, four or five in total — and use whichever gel Thursday settled best. Write down what went in and when; if it comes back up, that IS the result, and it is worth far more here than at Sevilla  +M1/M2 mobility (2x daily) +R1 isometrics",
           "target_km": 28,
-          "shoe": "Max-cushion (long-run)"
+          "shoe": "GT-2000 15"
         }
       ]
     },
@@ -1348,7 +1348,7 @@
           "type": "recovery",
           "session": "Recovery 6 km easy — 5:35-6:05/km, 24 h after the sharpener  +M1/M2 ankle mobility (daily)",
           "target_km": 6,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-10",
@@ -1356,7 +1356,7 @@
           "type": "easy",
           "session": "Easy 13 km — no medium-long this week, Sunday is the session  +BAR posture  +M1/M2 ankle mobility (daily)",
           "target_km": 13,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-11",
@@ -1364,7 +1364,7 @@
           "type": "easy",
           "session": "Easy 8 km — two days out, descending into the race  +light S&C (race week)  +M1/M2 ankle mobility (daily)",
           "target_km": 8,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-12",
@@ -1372,7 +1372,7 @@
           "type": "easy",
           "session": "Shakeout: easy 6 km + 4×100 m strides at race pace  +M1/M2 ankle mobility (daily)",
           "target_km": 6,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-13",
@@ -1413,7 +1413,7 @@
           "type": "recovery",
           "session": "Recovery 10 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
           "target_km": 10,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-17",
@@ -1445,7 +1445,7 @@
           "type": "long",
           "session": "30 km easy (post-race — keep it genuinely easy)  +M1/M2 ankle mobility (daily)",
           "target_km": 30,
-          "shoe": "Max-cushion (long-run)"
+          "shoe": "GT-2000 15"
         }
       ]
     },
@@ -1478,7 +1478,7 @@
           "type": "recovery",
           "session": "Recovery 7 km easy — 5:35-6:05/km, 24 h after quality  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
           "target_km": 7,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-24",
@@ -1494,7 +1494,7 @@
           "type": "easy",
           "session": "Easy 11 km  +BJJ (drills only — no live rounds)  +GYM G1-G6  +BAR posture  +M1/M2 ankle mobility (daily)",
           "target_km": 11,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-26",
@@ -1502,7 +1502,7 @@
           "type": "easy",
           "session": "Easy 8.3 km + strides  +M1/M2 ankle mobility (daily)",
           "target_km": 8.3,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-27",
@@ -1510,7 +1510,7 @@
           "type": "long",
           "session": "20 km easy — Christmas week, keep it light  +M1/M2 ankle mobility (daily)",
           "target_km": 20,
-          "shoe": "Max-cushion (long-run)"
+          "shoe": "Clifton 9"
         }
       ]
     },
@@ -1546,7 +1546,7 @@
           "type": "recovery",
           "session": "Recovery 7 km easy — 5:35-6:05/km, 24 h after quality  +BAR pull  +M1/M2 ankle mobility (daily)",
           "target_km": 7,
-          "shoe": "Daily trainer #2"
+          "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-31",
@@ -2214,37 +2214,37 @@
         [
           "GT-2000 15",
           "Easy + recovery, and the comeback runs",
-          "326",
-          "326",
+          "384",
+          "384",
           "Owned — new on 30 Oct, 0 km"
         ],
         [
           "Clifton 9",
           "Easy + recovery until it runs out",
-          "50",
-          "497",
-          "Owned — 447 km. Retire around 600."
+          "154",
+          "601 ⚠ 1 km past its limit",
+          "Owned — 487 km. Retire around 600, which lands in Wk 25."
         ],
         [
           "Daily trainer #2",
-          "Easy + recovery from Wk 20",
-          "363",
-          "363",
-          "Early Jan, as the Clifton runs out"
+          "Easy + recovery from Wk 25",
+          "279",
+          "279",
+          "BUY BY WK 25 (w/c 4 Jan) — as the Clifton crosses 600"
         ],
         [
           "Max-cushion (long-run)",
-          "Every long run from Wk 20",
-          "301",
-          "301",
-          "Before Wk 20 — soft and high-stack (Nimbus / Skyflow / Kiprun KS900)"
+          "Every long run from Wk 24",
+          "223",
+          "223",
+          "BUY BY WK 24 (w/c 28 Dec) — soft and high-stack (Nimbus / Skyflow / Kiprun KS900)"
         ],
         [
           "Mach X3",
           "Most quality sessions",
           "170",
           "415",
-          "Owned — 245 km"
+          "Owned — 281 km"
         ],
         [
           "EVO SL",
@@ -2255,10 +2255,10 @@
         ],
         [
           "Quality trainer #2",
-          "Quality, alternating, from Wk 22",
+          "Quality, alternating, from Wk 23",
           "88",
           "88",
-          "Early Dec — replaces the EVO SL (Mach X 3 again, or similar)"
+          "BUY BY WK 23 (w/c 21 Dec) — replaces the EVO SL, which retires after Sevilla (Mach X 3 again, or similar)"
         ],
         [
           "Metaspeed Sky Tokyo",

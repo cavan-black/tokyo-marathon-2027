@@ -1818,8 +1818,12 @@ SHOES = {
     "quality2": "Quality trainer #2",
     "race":    "Metaspeed Sky Tokyo",
 }
-# Odometer at 1 Nov 2026, from Strava gear. The GT-2000 arrived on 30 Oct for the
-# return from the ankle injury and is the only pair with life in it.
+# Odometer at 1 Nov 2026. The GT-2000 arrived on 30 Oct for the return from the ankle
+# injury and is the only pair with life in it. RECONSTRUCTED AGAIN 2 Dec from the
+# plan's own shoe assignment times the logged km: GT-2000 124, Clifton 487,
+# Mach X3 281, EVO SL 522. Derived, not read off Strava - the athlete endpoint
+# returns no registered gear for this token, which may be a missing scope rather
+# than an empty locker, so these are the plan's best count and not a device truth.
 SHOE_KM_NOW = {"gt2000": 0, "clifton": 447, "machx": 245, "evosl": 511, "daily2": 0,
                "long": 0, "race": 0, "quality2": 0}
 # A trainer is done around 600-800 km depending on the foam; the EVO SL's unplated
@@ -1882,13 +1886,22 @@ RACE_SHOE_DAYS = {(20,"Thu"), (21,"Tue"), (21,"Sun"), (29,"Sun"), (33,"Sun")}
 # Days where only PART of the session is run in the racer. Counting the whole day
 # against a 250-300 km shoe would overstate its wear by ~16 km across the two.
 RACE_SHOE_PARTIAL = {(20,"Thu"): 9, (21,"Tue"): 4}
-# The Clifton is already on 447 km, so it is the pair that runs out first: it takes
-# half the easy running through the rebuild and hands over to the second new trainer
-# at wk 20, by which point it is near 600 km and done.
-DAILY2_FROM = 20
+# The Clifton is the pair that runs out first: it takes half the easy running and
+# hands over to the second new trainer when it nears 600 km. MOVED 20 -> 25 on 2 Dec.
+# The wk-20 handover assumed the Clifton would be worn out by now; it is on 487 km,
+# because the ankle comeback sent nearly all the easy running to the new GT-2000
+# (124 km) instead and the Clifton took only 40 km in November. Projecting the
+# rotation forward it crosses 600 in wk 25, so that is the honest handover week -
+# and until then the dashboard was prescribing a shoe he does not own.
+DAILY2_FROM = 25
 # Long runs stay in the daily trainers while they are short. The max-cushion pair is
-# only worth buying once the long run is actually long, which is wk 20 onward.
-LONG_SHOE_FROM = 20
+# only worth buying once the long run is actually long. MOVED 20 -> 24 on 2 Dec: he
+# has not bought it, and wk 20 Sun is the wrong debut regardless - 28 km, the longest
+# run of the block so far and a full fuelling rehearsal, is not a day to add an
+# unknown shoe to. Wk 24 Sun is 24 km easy in the New Year dip: the shortest long run
+# of that stretch, no MP in it, and it beds the pair in before the 32 km w/ MP in
+# wk 25 and the 38 km in wk 27. Until then long runs fall to the daily rotation.
+LONG_SHOE_FROM = 24
 
 def shoe_for(w, dow, typ, sess):
     if typ == "rest":
@@ -1942,21 +1955,21 @@ def shoe_rows(from_week=16):
     use = {
         "gt2000":  "Easy + recovery, and the comeback runs",
         "clifton": "Easy + recovery until it runs out",
-        "daily2":  "Easy + recovery from Wk 20",
-        "long":    "Every long run from Wk 20",
+        "daily2":  "Easy + recovery from Wk 25",
+        "long":    "Every long run from Wk 24",
         "machx":   "Most quality sessions",
         "evosl":   "Quality every third week, until Sevilla",
-        "quality2": "Quality, alternating, from Wk 22",
+        "quality2": "Quality, alternating, from Wk 23",
         "race":    "Sevilla, Tokyo + 3 bed-in sessions",
     }
     buy = {
         "gt2000":  "Owned — new on 30 Oct, 0 km",
-        "clifton": "Owned — 447 km. Retire around 600.",
-        "daily2":  "Early Jan, as the Clifton runs out",
-        "long":    "Before Wk 20 — soft and high-stack (Nimbus / Skyflow / Kiprun KS900)",
-        "machx":   "Owned — 245 km",
+        "clifton": "Owned — 487 km. Retire around 600, which lands in Wk 25.",
+        "daily2":  "BUY BY WK 25 (w/c 4 Jan) — as the Clifton crosses 600",
+        "long":    "BUY BY WK 24 (w/c 28 Dec) — soft and high-stack (Nimbus / Skyflow / Kiprun KS900)",
+        "machx":   "Owned — 281 km",
         "evosl":   "Owned — 511 km. RETIRE AFTER SEVILLA, not Tokyo.",
-        "quality2": "Early Dec — replaces the EVO SL (Mach X 3 again, or similar)",
+        "quality2": "BUY BY WK 23 (w/c 21 Dec) — replaces the EVO SL, which retires after Sevilla (Mach X 3 again, or similar)",
         "race":    "OWNED — arriving Sat 28 Nov. Red/black/white, 42, EUR 191.99.",
     }
     rows = []
