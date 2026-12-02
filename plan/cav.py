@@ -1966,7 +1966,7 @@ def shoe_rows(from_week=16):
         "gt2000":  "Owned — new on 30 Oct, 0 km",
         "clifton": "Owned — 487 km. Retire around 600, which lands in Wk 25.",
         "daily2":  "BUY BY WK 25 (w/c 4 Jan) — as the Clifton crosses 600",
-        "long":    "BUY BY WK 24 (w/c 28 Dec) — soft and high-stack (Nimbus / Skyflow / Kiprun KS900)",
+        "long":    "BUY BY WK 24 (w/c 28 Dec) — Gel-Nimbus 27 or 28. Firm-tuned and stable for a max-cushion shoe, which is the point given the left post-tib: the softest, tallest options (Triumph 24 at 43 mm) are the wrong bet on that ankle. NOT the Kiprun KS900 as this note used to say - that is Decathlon's light/fast line, not a max-cushion shoe.",
         "machx":   "Owned — 281 km",
         "evosl":   "Owned — 511 km. RETIRE AFTER SEVILLA, not Tokyo.",
         "quality2": "BUY BY WK 23 (w/c 21 Dec) — replaces the EVO SL, which retires after Sevilla (Mach X 3 again, or similar)",
