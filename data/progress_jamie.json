@@ -27492,7 +27492,7 @@
       "session": "Easy 8 km",
       "target_km": 8,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -29218,19 +29218,19 @@
     },
     "20": {
       "planned_km": 50,
-      "planned_km_due": 9,
+      "planned_km_due": 16,
       "actual_km": 0,
       "substituted_km": 9,
       "replaced_km": 0,
       "done": 1,
       "partial": 0,
-      "missed": 1,
+      "missed": 2,
       "substituted": 1,
       "replaced": 0,
       "quality_hit": 1,
       "quality_planned": 1,
       "long_done": false,
-      "flag": "✓ On track"
+      "flag": "⚠ Under-target — consider holding volume / repeating the week"
     },
     "21": {
       "planned_km": 50.0,
@@ -29441,7 +29441,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-02T11:38:51+00:00",
+  "last_sync": "2026-12-03T15:42:20+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-17",
