@@ -468,10 +468,19 @@ DAY_OVERRIDE = {
                              "REHEARSAL, and the longest run of the block so far: ~2:25, which "
                              "is the first session long enough to test rate rather than "
                              "tolerance. Target 60 g carb/hr — a feed every 25 min from 40 "
-                             "min, four or five in total — and use whichever gel Thursday "
-                             "settled best. Write down what went in and when; if it comes back "
-                             "up, that IS the result, and it is worth far more here than at "
-                             "Sevilla", "long", 28)},
+                             "min, four or five in total. BUT THE FIRST GEL IS NOW ALSO THE "
+                             "TOLERANCE TEST — he skipped Thursday's, so nothing has been in "
+                             "his stomach while running this block. So do not open on the full "
+                             "schedule blind: take gel 1 at 40 min and give it 15 min. If it "
+                             "sits, carry on every 25 min as planned. If it does not, stop "
+                             "there - one gel that came back up is a finding worth having, and "
+                             "far better found here than at Tokyo. Write down what went in and "
+                             "when. Note what is now UNTESTED either way: a gel at MARATHON "
+                             "PACE. Easy pace is the forgiving case, and the two sessions that "
+                             "can still test the hard case before Tokyo are wk 25 Sun (32 km, "
+                             "last 10 at MP) and wk 29 Sun (35 km, last 12 at MP). Sevilla "
+                             "needs no gel at 82 min, so nothing is lost for the half",
+                             "long", 28)},
                 26: {"Wed": ("Easy 20.3 km — no strides, 24 h after quality  (double: split AM/PM). The one week Wednesday is NOT the recovery day: Thursday carries the long run so Sunday's race is run fresh, which leaves nowhere else for this volume", "easy", 20.3),
                      "Thu": ("Medium-long 26 km easy — the week's long run, moved off the "
                              "weekend so Sunday's race is run on fresh legs", "long", 26),
