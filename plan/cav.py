@@ -493,9 +493,22 @@ DAY_OVERRIDE = {
                              "organiser in November and tell me if it lands elsewhere", "race", 14)},
                 21: {"Tue": ("Pre-race sharpener: 4×1 km @ 3:50/km, 90s jog @ 6:00/km  +light S&C — "
                             "half the usual threshold volume, five days out. RACE SHOE: the 4 km "
-                            "of reps only. Third and last outing before Sevilla — if anything "
-                            "about them is still wrong, this is the morning to find out, while "
-                            "there is time to race the half in the EVO SL instead", "quality", 11),
+                            "of reps only. Third and last outing before Sevilla, and it now has "
+                            "a specific job. The 3 Dec first wear raised two UPPER problems, "
+                            "not tissue ones: a sore spot on the instep of BOTH feet - "
+                            "symmetrical, so lace pressure through a thin unpadded tongue, not "
+                            "biomechanics - and blistering on TOP of the left toes, which is a "
+                            "vertical rub, either the foot sliding forward or the upper pulled "
+                            "flat by over-tight lacing. Neither is the plate and neither is the "
+                            "left post-tib, so this is a fit job. Run this one RE-LACED: window "
+                            "lacing, i.e. skip the eyelet pair sitting over the sore spot and go "
+                            "straight across under and over it, and leave the midfoot a notch "
+                            "looser than instinct says - the plate does the propulsion, the "
+                            "lockdown of a daily trainer is not needed. Thin seamless socks, "
+                            "nails short, balm on the toe tops. If both are gone after the 4 km, "
+                            "race in them. If the instep is still sore, race the half in the EVO "
+                            "SL instead - it is on 522 km and retires after Sevilla anyway, and "
+                            "20-30 s of shoe is far cheaper than a hot spot at 15 km", "quality", 11),
                      "Wed": ("Recovery 6 km easy — 5:35-6:05/km, 24 h after the sharpener", "recovery", 6),
                      "Thu": ("Easy 13 km — no medium-long this week, Sunday is the session", "easy", 13),
                      "Fri": ("Easy 8 km — two days out, descending into the race  "
@@ -1295,7 +1308,7 @@ def sun(w):
     txt={16:"28 km, last 8 km @ MP",18:"32 km, last 10 km @ MP",
         19:"30 km easy (recovery weekend — no MP)",
         20:"28 km easy — steady week, race is next Sunday",
-        21:"TUNE-UP: Sevilla Half Marathon (all-out) · w/u 2 km · c/d 1 km",
+        21:"TUNE-UP: Sevilla Half Marathon (all-out) · w/u 3 km, last 800 m @ ~4:10, then 4×100 m strides · c/d 1 km — LENGTHENED from 2 km easy on 3 Dec evidence: rep 1 of that MP session opened at 141 bpm and climbed 27 beats to catch 3:59 pace. Off a short warm-up the first 3 km of the race will feel exactly like that, and the risk is not physiological - it is that it feels so bad he reads it as over-cooking and bails on a pace he can hold",
         22:"30 km easy (post-race — keep it genuinely easy)",
         23:"20 km easy — Christmas week, keep it light",
         24:"24 km easy — New Year week, ease back in",
