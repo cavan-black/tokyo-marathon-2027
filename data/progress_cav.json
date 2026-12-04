@@ -72053,7 +72053,7 @@
       "session": "Easy 9.7 km  +BJJ (drills only — no live rounds)  +GYM G1-G6  +BAR posture  +M1/M2 mobility (2x daily) +R1 isometrics",
       "target_km": 9.7,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -73770,7 +73770,7 @@
       "replaced_km": 0,
       "done": 3,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 2,
@@ -73987,7 +73987,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-03T21:08:10+00:00",
+  "last_sync": "2026-12-04T10:33:47+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",

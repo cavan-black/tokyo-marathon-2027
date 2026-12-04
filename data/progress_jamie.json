@@ -27507,7 +27507,7 @@
       "session": "Recovery 4 km easy  +S&C (easy-day session)",
       "target_km": 4,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -29218,13 +29218,13 @@
     },
     "20": {
       "planned_km": 50,
-      "planned_km_due": 16,
+      "planned_km_due": 24,
       "actual_km": 0,
       "substituted_km": 9,
       "replaced_km": 0,
       "done": 1,
       "partial": 0,
-      "missed": 2,
+      "missed": 3,
       "substituted": 1,
       "replaced": 0,
       "quality_hit": 1,
@@ -29441,7 +29441,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-03T21:08:12+00:00",
+  "last_sync": "2026-12-04T10:33:49+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-17",
