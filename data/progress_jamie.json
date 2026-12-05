@@ -27522,7 +27522,7 @@
       "session": "Easy 6 km + strides",
       "target_km": 6,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -29218,13 +29218,13 @@
     },
     "20": {
       "planned_km": 50,
-      "planned_km_due": 24,
+      "planned_km_due": 28,
       "actual_km": 0,
       "substituted_km": 9,
       "replaced_km": 0,
       "done": 1,
       "partial": 0,
-      "missed": 3,
+      "missed": 4,
       "substituted": 1,
       "replaced": 0,
       "quality_hit": 1,
@@ -29441,7 +29441,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-04T21:24:33+00:00",
+  "last_sync": "2026-12-05T15:21:35+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-17",
