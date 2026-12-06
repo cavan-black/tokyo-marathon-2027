@@ -27537,7 +27537,7 @@
       "session": "16 km easy — keep it genuinely easy (Sevilla Half next Sunday)",
       "target_km": 16,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -29218,13 +29218,13 @@
     },
     "20": {
       "planned_km": 50,
-      "planned_km_due": 28,
+      "planned_km_due": 34,
       "actual_km": 0,
       "substituted_km": 9,
       "replaced_km": 0,
       "done": 1,
       "partial": 0,
-      "missed": 4,
+      "missed": 5,
       "substituted": 1,
       "replaced": 0,
       "quality_hit": 1,
@@ -29441,7 +29441,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-05T15:21:35+00:00",
+  "last_sync": "2026-12-06T02:09:41+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-17",
