@@ -29218,7 +29218,7 @@
     },
     "20": {
       "planned_km": 50,
-      "planned_km_due": 34,
+      "planned_km_due": 50,
       "actual_km": 0,
       "substituted_km": 9,
       "replaced_km": 0,
@@ -29441,7 +29441,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-06T20:42:07+00:00",
+  "last_sync": "2026-12-07T02:19:53+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-17",
