@@ -74890,7 +74890,7 @@
       "session": "Pre-race sharpener: 4×1 km @ 3:50/km, 90s jog @ 6:00/km  +light S&C — half the usual threshold volume, five days out. RACE SHOE: the 4 km of reps only. Third and last outing before Sevilla, and it now has a specific job. The 3 Dec first wear raised two problems. CORRECTED 4 Dec after he clarified: the instep soreness is PLANTAR, not on top - the sidewall of the shoe digging up into the arch from underneath, on BOTH sides of BOTH feet. That is not lace pressure and lacing will not fix it; it is his foot spreading wider at midfoot than the Metaspeed platform, which is deliberately scooped narrow there to save weight, so the foam rim and the plate edge press up into the arch on both sides. Two things follow. First, it gets WORSE with duration, because feet swell over an hour of hard running - 55 min on 3 Dec is not evidence for 82 min plus a warm-up. Second, the MEDIAL rim sits over the navicular, which is where the post-tib inserts, so on the left foot this is not purely a comfort question. The one real intervention is to RAISE THE FOOT off the rim: swap the very thin stock sockliner for a slightly thicker flat insole, a few mm, plus a marginally thicker sock. Note this FIGHTS the second problem - blistering on TOP of the left toes, a vertical rub - because raising the foot pushes the toes further into the upper. If both cannot be solved at once the shoe does not fit, and that is the finding. DEFAULT IS NOW TO RACE IN SOMETHING ELSE, not to race in these: Tuesday has to EARN the Metaspeeds back over 4 km with the insole raised, rather than rule them out. Fallback is the MACH X 3 (281 km, plated, well broken in, plenty of life) ahead of the EVO SL (522 km and retiring after Sevilla, so its foam is at the end). Either costs 20-30 s over 21 km. A plantar hot spot over the post-tib insertion at 15 km costs more than that and can cost the next fortnight · w/u 4.5 km · jogs 1.0 km · c/d 1.5 km  +M1/M2 ankle mobility (daily)",
       "target_km": 11,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -76563,11 +76563,11 @@
       "replaced_km": 0,
       "done": 0,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
-      "quality_planned": 0,
+      "quality_planned": 1,
       "long_done": false,
       "flag": "✓ On track"
     },
@@ -76764,7 +76764,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-07T18:47:24+00:00",
+  "last_sync": "2026-12-08T07:00:16+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
