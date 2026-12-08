@@ -517,14 +517,17 @@ DAY_OVERRIDE = {
                             "with the insole raised, rather than rule them out. Fallback is the "
                             "MACH X 3 (281 km, plated, well broken in, plenty of life) ahead of "
                             "the EVO SL (522 km and retiring after Sevilla, so its foam is at "
-                            "the end). Either costs 20-30 s over 21 km. A plantar hot spot over "
+                            "the end). CORRECTED 8 Dec: I told him 20-30 s for that switch and it is "
+                            "really 49-74 s - a full carbon racer against a plated supertrainer "
+                            "is 1-1.5% of economy, which over 1:22:00 is most of a pacing band. "
+                            "A plantar hot spot over "
                             "the post-tib insertion at 15 km costs more than that and can cost "
-                            "the next fortnight. RESULT, 8 Dec: THREE reps not four, at 3:47 / 3:46 / 3:51 against a 3:50 target - faster than asked on a session meant to be half volume - and he was on the phone through the last one. (1) THE STRAP WORKED: mean delta-HR 0.769/s, 52.2% flat, MORE variable than 3 Dec's confirmed strap, so the Sevilla HR checkpoint is live again. But it failed outright two days earlier, so it is INTERMITTENT: new battery and wet electrodes before Saturday, and the RPE fallback stays in the race note. (2) HR FELL ACROSS THE REPS - ends 164.3 / 160.7 / 158.8, i.e. 77.4 / 74.9 / 73.7% HRR, the opposite of drift, at 11 s/km faster than 3 Dec. Do not over-read it: 230 s reps do not equilibrate. The honest like-for-like is the first 230 s of 3 Dec rep 3 at 163.3 (3:59) against 154.9 today (3:51) - 8 s/km faster for 8 bpm less, which is real, but is also taper, a rest day and rehydration after Sunday's 3.2% deficit. (3) Rep 1 opened at 144.4 and rose +19.9 AGAIN, off a 4.5 km warm-up at 4:53 - the third session running with that signature, so the lengthened race warm-up is right and wants running with intent, not jogging. (4) SHOE: not cleared, see SHOE_DAY_OVERRIDE", "quality", 11),
+                            "the next fortnight. RESULT, 8 Dec: THREE reps not four, at 3:47 / 3:46 / 3:51 against a 3:50 target - faster than asked on a session meant to be half volume - and he was on the phone through the last one. (1) THE STRAP WORKED: mean delta-HR 0.769/s, 52.2% flat, MORE variable than 3 Dec's confirmed strap, so the Sevilla HR checkpoint is live again. But it failed outright two days earlier, so it is INTERMITTENT: new battery and wet electrodes before Saturday, and the RPE fallback stays in the race note. (2) HR FELL ACROSS THE REPS - ends 164.3 / 160.7 / 158.8, i.e. 77.4 / 74.9 / 73.7% HRR, the opposite of drift, at 11 s/km faster than 3 Dec. Do not over-read it: 230 s reps do not equilibrate. The honest like-for-like is the first 230 s of 3 Dec rep 3 at 163.3 (3:59) against 154.9 today (3:51) - 8 s/km faster for 8 bpm less, which is real, but is also taper, a rest day and rehydration after Sunday's 3.2% deficit. (3) Rep 1 opened at 144.4 and rose +19.9 AGAIN, off a 4.5 km warm-up at 4:53 - the third session running with that signature, so the lengthened race warm-up is right and wants running with intent, not jogging. (4) SHOE: HE IS RACING IN THEM - this paragraph's earlier default was reversed later the same day. No residual soreness whatsoever after the reps, where 3 Dec left a sore spot the following day, and that contrast is what separates compression from tissue damage. The race-day note carries the reasoning and the abort rule", "quality", 11),
                      "Wed": ("Recovery 6 km easy — 5:35-6:05/km, 24 h after the sharpener", "recovery", 6),
                      "Thu": ("Easy 13 km — no medium-long this week, Sunday is the session", "easy", 13),
                      "Fri": ("Easy 8 km — two days out, descending into the race  "
                              "+light S&C (race week)", "easy", 8),
-                     "Sat": ("Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton - the strides are the last chance to feel the shoe he is now racing in, and race day should not be its first outing in nine days", "easy", 6)},
+                     "Sat": ("Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed by Saturday. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing", "easy", 6)},
                 30: {"Tue": ("Easy 15 km + 6×20s strides — Thursday's test is the week's "
                             "priority; arriving at it with 9 km of threshold in the legs "
                             "would measure your Tuesday, not your fitness", "easy", 15)},
@@ -1927,7 +1930,7 @@ RACE_SHOE_DAYS = {(20,"Thu"), (21,"Tue"), (21,"Sun"), (29,"Sun"), (33,"Sun")}
 # six times Tuesday's exposure, and the medial rim sits over the navicular where the
 # post-tib inserts. The rule set on 4 Dec was that Tuesday had to EARN the shoe back;
 # "still there, but I was in them for a quarter as long" does not, and a good session
-# is not a reason to move the goalposts. Mach X3 costs 20-30 s over 21 km.
+# is not a reason to move the goalposts. (That 20-30 s was wrong: see below.)
 # REVERSED 8 Dec, later the same day, on two pieces of information I did not have.
 # (1) NO RESIDUAL SORENESS after the reps. That is not merely an absence - 3 Dec DID
 #     leave a sore spot the following day, so "nothing at all" after speed work is a
