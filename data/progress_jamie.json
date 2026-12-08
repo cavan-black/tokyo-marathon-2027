@@ -27573,7 +27573,22 @@
       "avg_hr": null,
       "max_hr": null,
       "activities": [],
-      "cross_activities": []
+      "cross_activities": [
+        {
+          "id": 21272109060,
+          "date": "2026-12-08",
+          "name": "Evening Workout",
+          "activity_type": "Workout",
+          "distance_km": 0.0,
+          "moving_time_s": 1930,
+          "pace_min_km": null,
+          "avg_hr": 145.6,
+          "max_hr": 170.0,
+          "elev_gain_m": 0,
+          "route": [],
+          "counts_as_substitute": false
+        }
+      ]
     },
     "2026-12-09": {
       "week": 21,
@@ -29441,7 +29456,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-08T07:00:20+00:00",
+  "last_sync": "2026-12-08T20:32:18+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-17",
