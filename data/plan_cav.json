@@ -1354,16 +1354,16 @@
           "date": "2026-12-10",
           "dow": "Thu",
           "type": "easy",
-          "session": "Easy 13 km — no medium-long this week, Sunday is the session  +BAR posture  +M1/M2 ankle mobility (daily)",
-          "target_km": 13,
+          "session": "Easy 15 km — no medium-long this week, Sunday is the session. LENGTHENED from 13 km on 10 Dec to recover part of the missed Wednesday recovery run. The 2 km is only free if the pace is genuinely easy: his prescribed band is 5:35-6:05 and he has been running long runs at 5:13 because 5:13 feels easy. Four days out, 15 km at 4:55 costs more than the missed 6 km ever could  +BAR posture  +M1/M2 ankle mobility (daily)",
+          "target_km": 15,
           "shoe": "Clifton 9"
         },
         {
           "date": "2026-12-11",
           "dow": "Fri",
           "type": "easy",
-          "session": "Easy 8 km — two days out, descending into the race  +light S&C (race week)  +M1/M2 ankle mobility (daily)",
-          "target_km": 8,
+          "session": "Easy 9 km — two days out, descending into the race  +light S&C (race week)  +M1/M2 ankle mobility (daily)",
+          "target_km": 9,
           "shoe": "Clifton 9"
         },
         {
@@ -1378,7 +1378,7 @@
           "date": "2026-12-13",
           "dow": "Sun",
           "type": "race",
-          "session": "TUNE-UP: Sevilla Half Marathon (all-out) · w/u 3 km, last 800 m @ ~4:10, then 4×100 m strides · c/d 1 km — LENGTHENED from 2 km easy on 3 Dec evidence: rep 1 of that MP session opened at 141 bpm and climbed 27 beats to catch 3:59 pace. Off a short warm-up the first 3 km of the race will feel exactly like that, and the risk is not physiological - it is that it feels so bad he reads it as over-cooking and bails on a pace he can hold  +M1/M2 ankle mobility (daily)",
+          "session": "TUNE-UP: Sevilla Half Marathon (all-out) · w/u 3 km, last 800 m @ ~4:10, then 4×100 m strides · c/d 3 km (itself lengthened from 1 km on 10 Dec to recover part of the missed Wednesday - post-race jogging is the one place volume in race week is genuinely free, and wk 22 Sunday is 30 km, so it doubles as flush) — THE WARM-UP was LENGTHENED from 2 km easy on 3 Dec evidence: rep 1 of that MP session opened at 141 bpm and climbed 27 beats to catch 3:59 pace. Off a short warm-up the first 3 km of the race will feel exactly like that, and the risk is not physiological - it is that it feels so bad he reads it as over-cooking and bails on a pace he can hold  +M1/M2 ankle mobility (daily)",
           "target_km": 24,
           "shoe": "Metaspeed Sky Tokyo"
         }
@@ -2221,8 +2221,8 @@
         [
           "Clifton 9",
           "Easy + recovery until it runs out",
-          "148",
-          "595",
+          "151",
+          "598",
           "Owned — 487 km. Retire around 600, which lands in Wk 25."
         ],
         [
