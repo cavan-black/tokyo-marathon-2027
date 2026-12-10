@@ -75587,7 +75587,7 @@
       "session": "Easy 13 km — no medium-long this week, Sunday is the session  +BAR posture  +M1/M2 ankle mobility (daily)",
       "target_km": 13,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -77224,19 +77224,19 @@
     },
     "21": {
       "planned_km": 68,
-      "planned_km_due": 11,
+      "planned_km_due": 17,
       "actual_km": 9.3,
       "substituted_km": 0,
       "replaced_km": 0,
       "done": 1,
       "partial": 0,
-      "missed": 1,
+      "missed": 2,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 1,
       "quality_planned": 1,
       "long_done": false,
-      "flag": "✓ On track"
+      "flag": "⚠ Under-target — consider holding volume / repeating the week"
     },
     "22": {
       "planned_km": 96.0,
@@ -77431,7 +77431,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-09T20:14:02+00:00",
+  "last_sync": "2026-12-10T09:15:53+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
