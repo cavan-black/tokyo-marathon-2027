@@ -75617,7 +75617,7 @@
       "session": "Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed by Saturday. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing  +M1/M2 ankle mobility (daily)",
       "target_km": 6,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -77224,13 +77224,13 @@
     },
     "21": {
       "planned_km": 71,
-      "planned_km_due": 32,
+      "planned_km_due": 41,
       "actual_km": 9.3,
       "substituted_km": 0,
       "replaced_km": 0,
       "done": 1,
       "partial": 0,
-      "missed": 3,
+      "missed": 4,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 1,
@@ -77431,7 +77431,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-11T06:27:15+00:00",
+  "last_sync": "2026-12-12T06:24:39+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
