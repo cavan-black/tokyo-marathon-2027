@@ -535,7 +535,13 @@ DAY_OVERRIDE = {
                      "Thu": ("Easy 15 km — no medium-long this week, Sunday is the session. LENGTHENED from 13 km on 10 Dec to recover part of the missed Wednesday recovery run. The 2 km is only free if the pace is genuinely easy: his prescribed band is 5:35-6:05 and he has been running long runs at 5:13 because 5:13 feels easy. Four days out, 15 km at 4:55 costs more than the missed 6 km ever could", "easy", 15),
                      "Fri": ("Easy 9 km — two days out, descending into the race  "
                              "+light S&C (race week)", "easy", 9),
-                     "Sat": ("Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed by Saturday. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing", "easy", 6)},
+                     "Sat": ("Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed by Saturday. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing", "easy", 6),
+                     "Sun": ("Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Metaspeeds. MOVED FROM SATURDAY, 13 Dec - Saturday's shakeout did not happen and neither did Sunday morning's half, so today takes the shakeout and the time trial moves to Monday 14 Dec. Structurally that is better rather than worse: the shakeout now sits ~18 h out instead of 24. Strides finish and he stops - 400 m of fast running, about 90 seconds, no sixth one because the fourth felt good. The Metaspeeds stay in the box until tomorrow; they have had their three outings and a fourth easy one teaches nothing", "easy", 6)},
+                22: {"Mon": ("MOCK HALF MARATHON, SOLO, ON THE PASEO - replaces Sevilla, which was not run, and lands on what this week had as a rest day. 21.1 km all-out at 3:53/km; w/u 3 km with the last 800 m at ~4:10 then 4×100 m strides, c/d 3 km. The long warm-up is not optional: rep 1 has opened 20-27 bpm below where it settles in three consecutive sessions, so the first 3 km will feel awful and the risk is that he reads that as over-cooking and bails on a pace he can hold. WATER CREW: one person at 7 km, who on an out-and-back gets passed twice (7.0 km at 27:11 and 14.1 km at 54:45), and one at the turn at 10.55 km (40:58). Squeeze bottles, caps off, arm extended, pre-measured so the volume drunk is known. SOLO COSTS 1-2% - no field, nobody to tow him through 12-16 km, no start-line adrenaline - so 1:23:30 on the watch is ~1:22:00 raced, and the conversion has to happen before the number is judged. The solo failure mode is NOT going out hot, it is the quiet drift from 8-15 km with nobody to sit behind; that is the stretch to defend. FUEL, settled 13 Dec: TWO gels, pre-start and 41 min, not three. His gels turn out to be 40 g carb and 100 mg caffeine each, not the 22 g isotonic ones this plan assumed all block, so two is 80 g at ~57 g/hr plus 200 mg caffeine - already inside the 60-90 g/hr band Tokyo needs. Three would be 120 g at 86 g/hr and 300 mg of caffeine, both at the ceiling of useful and neither ever tested on him: two new variables on the one run that is supposed to produce an interpretable number. Save 86 g/hr for Sunday's 30 km, where a bad outcome costs nothing. THE HR CHECKPOINT MOVES UP 3 BEATS - 176 or under means wind to 3:51-3:52 from 10 km, 177-179 hold, 180 or over ease to 3:58 - because 100 mg of caffeine lifts HR 3-7 bpm at a given effort and the pre-start gel peaks right around 5 km. Uncorrected he could read 178 while genuinely at 173 and throttle back for no reason, which is the one error that wastes the whole run. The shift is an estimate stacked on a strap that failed outright on 6 Dec, so today breathing is the primary cue and HR is the tiebreaker. WEIGH NAKED BOTH ENDS, log the exact volume drunk and write temperature and humidity down by hand: this is the first hard effort of the entire block in cool air, which is the one empty cell in the sweat table, and with a crew handing him measured bottles it is the first time intake will be known exactly", "race", 27.5),
+                     "Tue": ("Recovery 6 km easy - 5:35-6:05/km, 24 h after the mock half. THIS WAS 5×1000 m at 3:26 (VO2) and it is deleted rather than moved. VO2 pace 24 h after an all-out half is poor-quality work, and relocating it to Thursday would compromise Sunday's 30 km, which is the more valuable of the two by a distance. The week now has NO quality at all: the half on Monday and the 30 km on Sunday are already two hard days, and the week after a tune-up is for absorbing it", "recovery", 6),
+                     "Wed": ("Easy 10 km - 48 h after the mock half, genuinely easy", "easy", 10),
+                     "Fri": ("Easy 10 km + 6×20s strides - cut from 15 km; the race added 27.5 km to a week that had budgeted a rest day", "easy", 10),
+                     "Sat": ("Easy 8 km - cut from 12.2 km to keep Sunday's 30 km intact", "easy", 8)},
                 30: {"Tue": ("Easy 15 km + 6×20s strides — Thursday's test is the week's "
                             "priority; arriving at it with 9 km of threshold in the legs "
                             "would measure your Tuesday, not your fitness", "easy", 15)},
@@ -607,7 +613,7 @@ LR_OVERRIDE = {8: 21.1}
 # Wks 18-20 restaged 9 Nov: the SPEED is cut, the mileage is not. The ramp runs
 # 35 -> 46 -> 60 -> 74 -> 80, against 35 -> 46 -> 60 -> 74 -> 85 originally. Only
 # wk 20 moves on volume, and only because 85 would be a 12% lifetime high.
-VOL_OVERRIDE = {9: 57, 11: 57, 12: 63, 13: 69, 16: 33, 20: 80, 21: 68, 26: 95}
+VOL_OVERRIDE = {9: 57, 11: 57, 12: 63, 13: 69, 16: 33, 20: 80, 21: 53, 22: 107.5, 26: 95}
 
 # Trip bookings that have a real deadline, pinned to the day you have to act. The
 # itinerary itself lives in plan/trip.py; these are only the things that are gone if you
@@ -1288,7 +1294,7 @@ def thu(w):
     if w == 22:
         # Four days after an all-out half — the rotation would otherwise land 10 km of
         # MP here. Sunday is already easy for the same reason.
-        return f"Medium-long {qkm(w,'thu')} km easy — 4 days post-Sevilla", "easy"
+        return f"Medium-long {qkm(w,'thu')} km easy — 3 days after the mock half. KEPT AT 16 KM at his request, 13 Dec, where I had proposed cutting it to 12; the days either side are easy enough to carry it", "easy"
     if w <= 23:
         # FLOAT PACE 4:28/km on the MP tempos. The float is recovery that never stops
         # working: the point of these sessions is one continuous aerobic stimulus, so the
@@ -1926,7 +1932,7 @@ EVOSL_LAST_WEEK = 21
 # after Sevilla anyway, so the km land where they cost least.
 # Wk 29 rather than 30 before Tokyo: 29 is the dress rehearsal (35 km with 12 km @ MP)
 # and 30 is an easy run, so 29 is the one that actually rehearses race pace.
-RACE_SHOE_DAYS = {(20,"Thu"), (21,"Tue"), (21,"Sun"), (29,"Sun"), (33,"Sun")}
+RACE_SHOE_DAYS = {(20,"Thu"), (21,"Tue"), (22,"Mon"), (29,"Sun"), (33,"Sun")}
 # Days where a named shoe beats the rotation. ADDED 8 Dec: Sevilla moves OUT of the
 # Metaspeeds and into the Mach X3, and Saturday's shakeout moves with it so the race
 # is not the pair's first outing in nine days. Why: the Metaspeed's narrow midfoot
@@ -1957,7 +1963,7 @@ RACE_SHOE_DAYS = {(20,"Thu"), (21,"Tue"), (21,"Sun"), (29,"Sun"), (33,"Sun")}
 # ease the pace rather than fight it, because a hot spot at 10 km is a torn blister by
 # 18 and that is what changes gait and reaches the post-tib. Saturday still runs the
 # Mach X3 so it stays a live option if Saturday feels wrong.
-SHOE_DAY_OVERRIDE = {(21,"Sat"): "machx"}
+SHOE_DAY_OVERRIDE = {(21,"Sat"): "machx", (21,"Sun"): "machx"}
 # Days where only PART of the session is run in the racer. Counting the whole day
 # against a 250-300 km shoe would overstate its wear by ~16 km across the two.
 RACE_SHOE_PARTIAL = {(20,"Thu"): 9, (21,"Tue"): 4}
