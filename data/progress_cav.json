@@ -76859,13 +76859,80 @@
       "type": "race",
       "session": "MOCK HALF MARATHON, SOLO, ON THE PASEO - replaces Sevilla, which was not run, and lands on what this week had as a rest day. 21.1 km all-out at 3:53/km; w/u 3 km with the last 800 m at ~4:10 then 4×100 m strides, c/d 3 km. The long warm-up is not optional: rep 1 has opened 20-27 bpm below where it settles in three consecutive sessions, so the first 3 km will feel awful and the risk is that he reads that as over-cooking and bails on a pace he can hold. WATER CREW: one person at 7 km, who on an out-and-back gets passed twice (7.0 km at 27:11 and 14.1 km at 54:45), and one at the turn at 10.55 km (40:58). Squeeze bottles, caps off, arm extended, pre-measured so the volume drunk is known. SOLO COSTS 1-2% - no field, nobody to tow him through 12-16 km, no start-line adrenaline - so 1:23:30 on the watch is ~1:22:00 raced, and the conversion has to happen before the number is judged. The solo failure mode is NOT going out hot, it is the quiet drift from 8-15 km with nobody to sit behind; that is the stretch to defend. FUEL, settled 13 Dec: TWO gels, pre-start and 41 min, not three. His gels turn out to be 40 g carb and 100 mg caffeine each, not the 22 g isotonic ones this plan assumed all block, so two is 80 g at ~57 g/hr plus 200 mg caffeine - already inside the 60-90 g/hr band Tokyo needs. Three would be 120 g at 86 g/hr and 300 mg of caffeine, both at the ceiling of useful and neither ever tested on him: two new variables on the one run that is supposed to produce an interpretable number. Save 86 g/hr for Sunday's 30 km, where a bad outcome costs nothing. THE HR CHECKPOINT MOVES UP 3 BEATS - 176 or under means wind to 3:51-3:52 from 10 km, 177-179 hold, 180 or over ease to 3:58 - because 100 mg of caffeine lifts HR 3-7 bpm at a given effort and the pre-start gel peaks right around 5 km. Uncorrected he could read 178 while genuinely at 173 and throttle back for no reason, which is the one error that wastes the whole run. The shift is an estimate stacked on a strap that failed outright on 6 Dec, so today breathing is the primary cue and HR is the tiebreaker. WEIGH NAKED BOTH ENDS, log the exact volume drunk and write temperature and humidity down by hand: this is the first hard effort of the entire block in cool air, which is the one empty cell in the sweat table, and with a crew handing him measured bottles it is the first time intake will be known exactly  +GYM G1-G6  +BAR push  +M1/M2 ankle mobility (daily)",
       "target_km": 27.5,
-      "actual_km": 0,
-      "status": "Upcoming",
-      "pace_min_km": null,
-      "pace_str": null,
-      "avg_hr": null,
-      "max_hr": null,
-      "activities": [],
+      "actual_km": 2.02,
+      "status": "Missed",
+      "pace_min_km": 4.573,
+      "pace_str": "4:34",
+      "avg_hr": 149.3,
+      "max_hr": 190.0,
+      "activities": [
+        {
+          "id": 21339204960,
+          "date": "2026-12-14",
+          "name": "Morning Run",
+          "activity_type": "Run",
+          "distance_km": 2.02,
+          "moving_time_s": 555,
+          "pace_min_km": 4.573,
+          "avg_hr": 149.3,
+          "max_hr": 190.0,
+          "elev_gain_m": 0.0,
+          "route": [
+            [
+              36.47784,
+              -4.97847
+            ],
+            [
+              36.47797,
+              -4.97823
+            ],
+            [
+              36.47802,
+              -4.97812
+            ],
+            [
+              36.47811,
+              -4.97781
+            ],
+            [
+              36.47825,
+              -4.97744
+            ],
+            [
+              36.4783,
+              -4.97719
+            ],
+            [
+              36.47818,
+              -4.97758
+            ],
+            [
+              36.47795,
+              -4.97818
+            ],
+            [
+              36.47683,
+              -4.98008
+            ],
+            [
+              36.47674,
+              -4.98028
+            ],
+            [
+              36.47648,
+              -4.98068
+            ],
+            [
+              36.47615,
+              -4.98113
+            ],
+            [
+              36.47582,
+              -4.98174
+            ]
+          ]
+        }
+      ],
       "cross_activities": []
     },
     "2026-12-15": {
@@ -78453,19 +78520,19 @@
     },
     "22": {
       "planned_km": 107.5,
-      "planned_km_due": 0,
-      "actual_km": 0,
+      "planned_km_due": 27.5,
+      "actual_km": 2.0,
       "substituted_km": 0,
       "replaced_km": 0,
       "done": 0,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
       "quality_planned": 0,
       "long_done": false,
-      "flag": "✓ On track"
+      "flag": "⚠ Under-target — consider holding volume / repeating the week"
     },
     "23": {
       "planned_km": 76.0,
@@ -78644,7 +78711,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-13T21:04:17+00:00",
+  "last_sync": "2026-12-14T09:15:10+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
