@@ -681,7 +681,13 @@ MAJORS_INTRO = (
     "within the previous two years, THERE IS NO RACE OF THE SIX YOU CANNOT BUY WITH A "
     "TIME. Not one of them has to be left to a lottery. What stands between you and the "
     "medal is 2:45 somewhere in the next two years, and the discipline to apply inside "
-    "each window — which is the part that has already cost you Chicago 2027.")
+    "each window — which is the part that has already cost you Chicago 2027. "
+    "CHECKED 15 DEC 2026: Sydney 2027 and Cape Town 2027 have both gone the same way. "
+    "Sydney balloted 29 Sep – 19 Oct 2026 and Cape Town 10–24 Jun 2026, so the first "
+    "available edition of each is 2028, and Cape Town has moved to MAY, eleven weeks "
+    "after Tokyo. One thing that find is worth: Sydney’s time door is sub-2:45 for "
+    "M18-34, the same number as Berlin’s, so the Valencia 2:45 buys two races rather "
+    "than one. Every window, dated, is in the first table below.")
 MAJORS_RACES = [
     ["Tokyo", "7 Mar 2027", "BALLOT — already in", "Ballot ran 14-28 Aug 2026",
      "✓ Star 1. Entered. Also the qualifying run for Chicago, Boston and London."],
@@ -710,6 +716,70 @@ MAJORS_RACES = [
      "comes too late for this one. GFA is capped at 6,000 split evenly by gender, so it is "
      "allocated rather than guaranteed — margin helps."],
 ]
+# ---- THE APPLICATION CALENDAR, asked for on 15 Dec 2026: "notifications for me to apply
+# for all the majors including ballots and the capetown and sydney". Every door into every
+# Major, dated, in the order the windows actually open.
+#
+# WHY THIS IS A TABLE AND NOT A SET OF DATED REMINDERS: the plan's last day is 7 Mar 2027
+# and REMINDERS only render on a plan day, so of the nine windows below exactly one (New
+# York, Feb 2027) can be fired by this dashboard. The other eight all open AFTER race day.
+# They therefore have to be transcribed into a real calendar, which is what the 3 Mar
+# reminder exists to make him do.
+#
+# SYDNEY AND CAPE TOWN, checked 15 Dec 2026 - BOTH 2027 EDITIONS ARE ALREADY GONE, the
+# same way Chicago 2027 and Berlin 2027 went:
+#   Sydney 2027 (29 Aug 2027)   ballot ran 29 Sep - 19 Oct 2026; HPP/GFA 14-18 Sep 2026.
+#   Cape Town 2027 (23 May 2027) ballot ran 10-24 Jun 2026, results 26 Jun 2026.
+# Note Cape Town has MOVED TO MAY, so it is 11 weeks after Tokyo, not an autumn race.
+# Neither counts toward Six Star - Abbott kept the medal at the original six - so they are
+# marked with a star and sit outside the two-a-year plan until 2029.
+#
+# THE FIND WORTH HAVING: Sydney's time door is sub-2:45 for M18-34, the SAME NUMBER as
+# Berlin's. The 2:45 that Valencia exists to produce therefore buys two races, not one.
+MAJORS_WINDOWS = [
+    ["~LATE APR 2027", "London 2028 (Apr)", "GFA sub-2:52 (M18-39) — Tokyo qualifies you",
+     "⚠ THE ONE THAT IS LOST BY NOT LOOKING. Entries open in the week of the 2027 race, "
+     "about seven weeks after Tokyo, and stay open roughly a week. There is no reminder "
+     "possible for this — the plan has ended. Diarise it on the flight home."],
+    ["~10–24 JUN 2027", "✦ Cape Town 2028 (~May 2028)", "BALLOT ONLY — no time standard published",
+     "Africa's first Major and the eighth overall. The 2027 ballot ran 10–24 Jun 2026 with "
+     "results on 26 Jun, so expect the same fortnight in 2027. Free to enter, so enter it "
+     "blind — but note a May date collides with London in Apr 2028, so if both come up, "
+     "defer this one."],
+    ["~2nd WEEK SEP 2027", "Boston 2028 (Apr)", "QUALIFIER ONLY — sub-3:00 then a cut-off",
+     "No ballot at all. Registration is one week in September and the real bar is the "
+     "cut-off, historically 5+ min under the standard, so 2:48 is comfortable. Register in "
+     "the first hours, not the last day."],
+    ["~14–18 SEP 2027", "✦ Sydney 2028 (~Aug 2028)", "TIME: sub-2:45 (M18-34) — the HPP",
+     "FIVE DAYS LONG AND IT CLOSES BEFORE THE BALLOT OPENS, which is the trap: apply here "
+     "first, because an unsuccessful HPP application is rolled into the ballot "
+     "automatically, and a ballot entry cannot be upgraded the other way. Same 2:45 as "
+     "Berlin. Standards moved hard for 2027 (M18-34 went 2:53 → 2:45), so re-read the "
+     "table before trusting this number."],
+    ["~29 SEP – 19 OCT 2027", "✦ Sydney 2028 ballot", "BALLOT — the fallback if the 2:45 is not in hand",
+     "Three weeks. Results by email ~2 weeks after closing. ~A$340 international, charged "
+     "only if drawn."],
+    ["~1 OCT – MID NOV 2027", "Berlin 2028 (Sep)", "QUALIFY sub-2:45 (men to 44), or the ballot",
+     "Both doors sit in the same autumn. Qualification is proof uploaded at registration "
+     "off a marathon run within the PREVIOUS TWO YEARS, so Valencia (~5 Dec 2027) lands "
+     "just too late for the 2028 ballot window and buys 2029 instead — unless the 2:45 "
+     "comes at Tokyo. Enter the ballot every October regardless; it is free."],
+    ["~OCT 2027, closes ~29 OCT", "Chicago 2028 (Oct)", "TIME: sub-2:50 (M16-34) = GUARANTEED",
+     "The cleanest entry in the whole project: a time, not a draw. 2027 was lost by "
+     "applying a week late — applications shut at 2 p.m. on 29 Oct 2026. The time must be "
+     "IN HAND when you apply, which Tokyo's will be. Apply the week it opens."],
+    ["~FEB–MAR 2028", "New York 2028 (Nov)", "TIME: sub-2:53, fastest-first — or the ballot",
+     "The qualifying window is the FULL CALENDAR YEAR BEFORE, so Tokyo (Mar 2027) counts "
+     "for 2028 and missed 2027 entirely. Fastest-first rather than guaranteed, so margin "
+     "matters. Enter the ballot in the same window as insurance."],
+    ["EVERY YEAR", "Re-read every standard before applying",
+     "Nothing in this table is safe three years out",
+     "Sydney just moved M18-34 by eight minutes in one cycle. Boston's cut-off moves "
+     "annually, London's GFA times changed recently, Cape Town has not published a time "
+     "door at all yet and may. CHECK THE ORGANISER'S OWN PAGE, never an aggregator — an "
+     "aggregator is what cost Chicago 2027."],
+]
+
 MAJORS_PLAN = [
     ["2027", "Tokyo (7 Mar) + Valencia (~5 Dec), non-Major", "Star 1, then the 2:45 "
      "attempt. Every other Major's 2027 window has already closed — Chicago on 29 Oct "
@@ -831,6 +901,9 @@ MAJORS_RULES = [
 ]
 
 REMINDERS = {
+    "2026-12-16": ["🏅 THE MAJORS APPLICATION CALENDAR IS NOW IN THE SIX STAR TAB, first table — every door into all eight Majors, dated, Sydney and Cape Town included. NOTHING OPENS TODAY and nothing is being missed, so this is a read, not a job. Two findings worth having now. SYDNEY 2027 AND CAPE TOWN 2027 ARE BOTH GONE: Sydney balloted 29 Sep – 19 Oct 2026, Cape Town 10–24 Jun 2026, both while you were mid-block. 2028 is the first available edition of either, and Cape Town has moved to MAY, which puts it eleven weeks after Tokyo and three weeks after London. And SYDNEY HAS A TIME DOOR AT SUB-2:45 FOR M18-34, the same number Berlin wants — so the 2:45 Valencia exists to produce buys two races, not one. Neither counts toward Six Star; they feed the future Nine Star.",
+                   "⚠ One structural thing you should hear rather than find out: the dashboard CANNOT remind you about most of these. Its last day is 7 Mar 2027 and eight of the nine windows open after it — London late Apr 2027, Cape Town Jun, Boston and Sydney Sep, Berlin and Chicago Oct, New York Feb 2028. They have to go into your phone calendar, and the reminder on 3 Mar is there to make you do exactly that."],
+    "2027-03-03": ["📱‼ FOUR DAYS OUT — THE ONE ADMIN JOB OF RACE WEEK, and it takes ten minutes. Open the Six Star tab, first table, and put all eight application windows into your phone calendar as all-day events with a week of lead time on each. After Sunday this dashboard stops, and with it every reminder in it. The order they come at you: LONDON ~late Apr 2027 (seven weeks from now, open about a week, and your Tokyo time is the qualifier — this is the one that gets lost); Cape Town ~10–24 Jun; Boston registration ~2nd week Sep; Sydney HPP 14–18 Sep, which CLOSES BEFORE the Sydney ballot opens on ~29 Sep; Berlin ~1 Oct; Chicago ~Oct, shutting ~29 Oct; New York ~Feb 2028. Set them against the organisers’ own pages, not an aggregator — that is what cost Chicago 2027."],
     # Six Star admin. Only two of the ballot windows fall inside this plan; the rest of
     # the calendar lives in the Majors section, because the plan stops on race day and
     # the real work of collecting these starts the week after it.
@@ -1810,6 +1883,9 @@ def content():
                    "races": {"headers": ["Race", "Next realistic", "How you get in",
                                          "Entry / qualifying window", "Where you stand"],
                              "rows": MAJORS_RACES},
+                   "windows": {"headers": ["Opens", "Race", "The door",
+                                           "What to do, and what goes wrong"],
+                               "rows": MAJORS_WINDOWS},
                    "plan": {"headers": ["Year", "Races", "Why this pairing"],
                             "rows": MAJORS_PLAN},
                    "backup": {"headers": ["Option", "Date", "Gap after Tokyo", "The read"],

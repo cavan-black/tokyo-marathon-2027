@@ -1204,7 +1204,8 @@ def majors_html(plan):
     if not m:
         return ""
     body = '<p class="sub" style="margin-bottom:14px">%s</p>' % esc(m.get("intro", ""))
-    for key, title in (("races", "The six, and how you get into each"),
+    for key, title in (("windows", "Every application window, in the order they open"),
+                       ("races", "The six, and how you get into each"),
                        ("plan", "Two a year — the running order"),
                        ("backup", "After Tokyo — banking the block, and the 2:45 attempt"),
                        ("rules", "The rules that keep it from costing you a season")):
