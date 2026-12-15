@@ -498,7 +498,18 @@ DAY_OVERRIDE = {
                              "~45 min away) · w/u 2 km · c/d 2 km. A real field is worth 20–40s "
                              "over a solo TT, which is why this replaces the time trial. "
                              "DATE UNCONFIRMED — the 2026 edition ran Sun 18 Jan; check the "
-                             "organiser in November and tell me if it lands elsewhere", "race", 14)},
+                             "organiser in November and tell me if it lands elsewhere. "
+                             "TWO JOBS BEYOND THE TIME, both added 15 Dec. (1) RACE IT, do not "
+                             "tempo it. Every all-out effort he owns closed with its fastest "
+                             "kilometre - the 5K on 3 Oct, the 10K on 17 Oct and the mock half "
+                             "on 14 Dec - so every conversion built off them is a floor. This "
+                             "is where he goes to the well once, and the last 2 km of a maximal "
+                             "10K in cool air on a strap also hands over a true HRmax for free, "
+                             "which retires the 195-or-197 question. (2) THE BREAKFAST TEST: "
+                             "eat exactly what Tokyo will get, at exactly the Tokyo gap of 3 h "
+                             "before the gun, not the 57 min of 14 Dec, with one caffeinated "
+                             "gel 15 min out and nothing during. The single measurement is "
+                             "whether the stomach is quiet at km 8", "race", 14)},
                 21: {"Tue": ("Pre-race sharpener: 4×1 km @ 3:50/km, 90s jog @ 6:00/km  +light S&C — "
                             "half the usual threshold volume, five days out. RACE SHOE: the 4 km "
                             "of reps only. Third and last outing before Sevilla, and it now has "
@@ -1330,6 +1341,66 @@ def thu(w):
         return lib[(w-24)%len(lib)], "quality"
     return {31:"Easy 8 km + 4×20s strides",32:"Easy 8 km + 6×20s strides",33:"Rest or easy 5 km"}[w], "easy"
 
+# ---------------------------------------------------------------------------
+# FUELLING PROGRESSION, written 15 Dec 2026 at his request ("I need sessions
+# where I measure exactly how much water etc i take on and carbs, gels, etc").
+#
+# Two separate ladders, and ONLY ONE OF THEM MOVES IN ANY GIVEN SESSION. Raise
+# the carb rate or the fluid rate, never both, or a bad day cannot be read.
+#
+# Carb ceiling arithmetic: 2:48 is 2.8 h, and 60-90 g/hr is 170-250 g. His
+# gels are 40 g carb AND 100 mg caffeine, so the load cannot come from them
+# alone - six would be 600 mg of caffeine against a sane bound near 400 mg at
+# 69.5 kg. CAFFEINATED GELS ARE CAPPED AT TWO IN EVERY SESSION BELOW, taken
+# pre-start and at ~90 min; everything else is caffeine-free gel, chews, or a
+# carb drink at 60-70 g/L (isotonic - do not mix it stronger, a hypertonic
+# drink slows gastric emptying and is itself a stitch trigger).
+#
+# Fluid ceiling: measured 0.87-1.03 L/hr in cool dry air on 14 Dec, so ~500
+# ml/hr drunk keeps him inside 2%. 150 ml PER DRINK, never more, head level.
+#
+# Every session in the ladder is measured the same way - see MEASURE below.
+# ---------------------------------------------------------------------------
+MEASURE = ("MEASURE IT: weigh naked AND POST-VOID both ends (the 14 Dec pre-weigh included a pee and a "
+           "bowel movement and cost the cleanest number of the block); carry a known volume and measure "
+           "what comes back, so intake is carried minus returned rather than a guess; write down every "
+           "gel with the clock time, the grams of carb and the mg of caffeine; record temperature and "
+           "relative humidity at the start, by hand, because the watch records neither; and score the "
+           "gut 1-5 every 30 min, noting the km if anything bites")
+
+FUEL = {
+    23: ("CONSOLIDATE THE DRINKING, add nothing. 500 ml/hr in 150 ml doses from km 1, which over ~1.7 h "
+         "is about five drinks. Carbs stay at two caffeine-free 40 g gels, ~47 g/hr. The only question "
+         "this session answers is whether the 150 ml rule holds when nothing else is new"),
+    24: ("FIRST OUTING FOR THE CARB DRINK, which is the real fix for 14 Dec: if the fluid carries the "
+         "carbohydrate he is not swallowing a gel AND water separately. 60 g/L, so 500 ml/hr is 30 g/hr "
+         "from the bottle, plus one caffeinated gel pre-start. ~45 g/hr total over ~2.1 h, i.e. the "
+         "same rate as wk 23 from a different delivery - the variable is the vehicle, not the load"),
+    25: ("FIRST 60 g/hr AND THE FIRST CARBS EVER TAKEN AT MARATHON PACE. ~2.7 h, so ~160 g: drink at "
+         "60-70 g/L through the easy 22 km, then one gel entering the MP block and one inside it. This "
+         "is the session the whole ladder exists for - 3:59/km is where gut blood flow is lowest and "
+         "nothing has ever been tested there. If it fails, it fails here with ten weeks to fix it"),
+    # 26 lives in DAY_OVERRIDE (the 10K race), so its brief is written there, not here
+    27: ("THE BIGGEST ABSOLUTE LOAD OF THE BLOCK: ~3.4 h at 70 g/hr is ~240 g, more carbohydrate than "
+         "race day asks for, taken at easy pace where a bad outcome costs nothing. Two caffeinated "
+         "gels maximum (pre-start and ~90 min); the other ~160 g comes from drink and caffeine-free "
+         "gels. Fluid holds at 500 ml/hr - do not move both ladders"),
+    28: ("REPEAT 70 g/hr at easy pace and change nothing. A rate is not established until it has worked "
+         "twice; wk 27 is the attempt and this is the confirmation. If wk 27 went badly, this is where "
+         "the retry happens rather than at 80 g/hr"),
+    29: ("DRESS REHEARSAL - EVERYTHING EXACTLY AS TOKYO. Race-morning clock, race breakfast at the "
+         "3 h gap, race kit, race shoes, 80 g/hr for 3 h (~240 g), 550 ml/hr, two caffeinated gels and "
+         "no more, and the last 12 km at 3:59/km with the fuelling still going in. This is the only "
+         "session all block that tests the whole system at once, and nothing new may appear after it"),
+    30: ("HOLD, DO NOT PUSH. 70 g/hr and 500 ml/hr, both already proven twice. The taper is not where a "
+         "rate goes up; it is where the proven one gets rehearsed until it is boring"),
+    31: ("RACE MORNING IN MINIATURE: the Tokyo breakfast at the Tokyo gap, one gel 15 min out, one at "
+         "~45 min, 500 ml/hr, and 8 km at MP on top of it. Short enough to cost nothing, complete "
+         "enough to catch anything the dress rehearsal missed"),
+    32: ("FINAL CHECK, minimum load. Race breakfast, one caffeinated gel pre-start, 500 ml/hr, nothing "
+         "else. Confirming the routine still sits well six days out, not training anything"),
+}
+
 def sun(w):
     # via lr_for so the text can't drift from target_km when a week overrides its long run
     d=lr_for(w)
@@ -1349,6 +1420,10 @@ def sun(w):
         31:"21 km, last 8 km @ MP",32:"18 km easy w/ 4×1 km @ MP",
         33:"RACE DAY — Tokyo Marathon · 2:48 target · 3:59/km · 6:24/mi · halfway 1:24:00"}
     t = txt.get(w, f"{d:g} km easy" + (" + last 4 km relaxed @ MP" if w == 12 else ""))
+    # the fuelling ladder rides on the long run; no "<space>+" in this prose, it would
+    # split the session string at _ADDON_SPLIT and read as a separate add-on
+    if w in FUEL:
+        t = f"{t} · FUEL: {FUEL[w]}. {MEASURE}"
     return t, ("race" if w in (21,33) else "long")
 
 def sat(w):
