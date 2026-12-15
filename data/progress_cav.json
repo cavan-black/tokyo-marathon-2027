@@ -76813,25 +76813,32 @@
       "week": 21,
       "dow": "Sat",
       "type": "easy",
-      "session": "Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed by Saturday. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing  +M1/M2 ankle mobility (daily)",
+      "session": "Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing. RUN A DAY LATE, ON SUN 13 DEC (6.41 km at 5:19) - he confirmed on 15 Dec that Sunday was THIS session shifted, not a second one. An earlier version of this plan carried a shakeout on both days, which double-counted 6 km; Sunday is now rest and this is the only shakeout of the week  +M1/M2 ankle mobility (daily)",
       "target_km": 6,
       "actual_km": 0,
-      "status": "Missed",
+      "status": "Replaced",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
       "max_hr": null,
       "activities": [],
-      "cross_activities": []
+      "cross_activities": [],
+      "replaced_by": {
+        "date": "2026-12-13",
+        "dow": "Sun",
+        "actual_km": 6.41,
+        "pace_str": "5:19",
+        "pace_min_km": 5.313
+      }
     },
     "2026-12-13": {
       "week": 21,
       "dow": "Sun",
-      "type": "easy",
-      "session": "Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Metaspeeds. MOVED FROM SATURDAY, 13 Dec - Saturday's shakeout did not happen and neither did Sunday morning's half, so today takes the shakeout and the time trial moves to Monday 14 Dec. Structurally that is better rather than worse: the shakeout now sits ~18 h out instead of 24. Strides finish and he stops - 400 m of fast running, about 90 seconds, no sixth one because the fourth felt good. The Metaspeeds stay in the box until tomorrow; they have had their three outings and a fourth easy one teaches nothing  +M1/M2 ankle mobility (daily)",
-      "target_km": 6,
+      "type": "rest",
+      "session": "Rest - the half did not happen this morning and moves to Mon 14 Dec. Saturday’s shakeout was run today instead (6.41 km at 5:19), which puts it ~18 h before the time trial rather than 24 - structurally better, not worse. There was no separate session today: an earlier version of this plan listed a shakeout on both Saturday and Sunday and he corrected it on 15 Dec  +M1/M2 ankle mobility (daily)",
+      "target_km": 0,
       "actual_km": 6.41,
-      "status": "Done",
+      "status": "Rest",
       "pace_min_km": 5.313,
       "pace_str": "5:19",
       "avg_hr": 121.1,
@@ -76851,7 +76858,14 @@
           "route": []
         }
       ],
-      "cross_activities": []
+      "cross_activities": [],
+      "replaces": {
+        "date": "2026-12-12",
+        "dow": "Sat",
+        "session": "Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing. RUN A DAY LATE, ON SUN 13 DEC (6.41 km at 5:19) - he confirmed on 15 Dec that Sunday was THIS session shifted, not a second one. An earlier version of this plan carried a shakeout on both days, which double-counted 6 km; Sunday is now rest and this is the only shakeout of the week  +M1/M2 ankle mobility (daily)",
+        "type": "easy",
+        "target_km": 6
+      }
     },
     "2026-12-14": {
       "week": 22,
@@ -79573,16 +79587,16 @@
       "flag": "✓ On track"
     },
     "21": {
-      "planned_km": 53,
-      "planned_km_due": 53,
+      "planned_km": 47,
+      "planned_km_due": 47,
       "actual_km": 27.8,
       "substituted_km": 0,
-      "replaced_km": 0,
+      "replaced_km": 0.0,
       "done": 3,
       "partial": 0,
-      "missed": 3,
+      "missed": 2,
       "substituted": 0,
-      "replaced": 0,
+      "replaced": 1,
       "quality_hit": 1,
       "quality_planned": 1,
       "long_done": null,
@@ -79781,7 +79795,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-15T00:58:11+00:00",
+  "last_sync": "2026-12-15T09:16:50+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
