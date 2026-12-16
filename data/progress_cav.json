@@ -78022,11 +78022,11 @@
     "2026-12-15": {
       "week": 22,
       "dow": "Tue",
-      "type": "recovery",
-      "session": "Recovery 6 km easy - 5:35-6:05/km, 24 h after the mock half. THIS WAS 5×1000 m at 3:26 (VO2) and it is deleted rather than moved. VO2 pace 24 h after an all-out half is poor-quality work, and relocating it to Thursday would compromise Sunday's 30 km, which is the more valuable of the two by a distance. The week now has NO quality at all: the half on Monday and the 30 km on Sunday are already two hard days, and the week after a tune-up is for absorbing it  +BAR light  +M1/M2 ankle mobility (daily)",
-      "target_km": 6,
+      "type": "rest",
+      "session": "REST - HE TOOK IT, AND HE WAS RIGHT TO. This was a recovery 6 km 24 h after the mock half; he rested instead and told me on 16 Dec. Deleted, not moved: 6 km of recovery jogging has no training value worth chasing, and the day after an all-out half with a ten-kilometre stitch is exactly where an easy day should become a rest day. The 6 km is NOT redistributed - the week drops from 80 to 74 km and absorbs the loss, which is the honest response to a week that already carried a 27.5 km race on the Monday. For the record this slot originally held 5×1000 m at 3:26 (VO2), deleted on 13 Dec for the same reason. The week now has no quality and one fewer run: the half behind it and the 30 km on Sunday are the two hard days, and everything between them is absorption  +BAR light  +M1/M2 ankle mobility (daily)",
+      "target_km": 0,
       "actual_km": 0,
-      "status": "Missed",
+      "status": "Rest",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -79603,20 +79603,20 @@
       "flag": "⚠ Under-target — consider holding volume / repeating the week"
     },
     "22": {
-      "planned_km": 80,
-      "planned_km_due": 6,
+      "planned_km": 74,
+      "planned_km_due": 0,
       "actual_km": 0.0,
       "substituted_km": 0,
       "replaced_km": -23.2,
       "done": 0,
       "partial": 0,
-      "missed": 2,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
       "quality_planned": 0,
       "long_done": false,
-      "flag": "⚠ Under-target — consider holding volume / repeating the week"
+      "flag": "✓ On track"
     },
     "23": {
       "planned_km": 76.0,
@@ -79795,7 +79795,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-16T02:02:03+00:00",
+  "last_sync": "2026-12-16T08:35:47+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",

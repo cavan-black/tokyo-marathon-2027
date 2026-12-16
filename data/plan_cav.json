@@ -1388,7 +1388,7 @@
       "week": 22,
       "start": "2026-12-14",
       "phase": "Marathon-Specific I",
-      "target_km": 80,
+      "target_km": 74,
       "focus": "",
       "days": [
         {
@@ -1402,10 +1402,10 @@
         {
           "date": "2026-12-15",
           "dow": "Tue",
-          "type": "recovery",
-          "session": "Recovery 6 km easy - 5:35-6:05/km, 24 h after the mock half. THIS WAS 5×1000 m at 3:26 (VO2) and it is deleted rather than moved. VO2 pace 24 h after an all-out half is poor-quality work, and relocating it to Thursday would compromise Sunday's 30 km, which is the more valuable of the two by a distance. The week now has NO quality at all: the half on Monday and the 30 km on Sunday are already two hard days, and the week after a tune-up is for absorbing it  +BAR light  +M1/M2 ankle mobility (daily)",
-          "target_km": 6,
-          "shoe": "Clifton 9"
+          "type": "rest",
+          "session": "REST - HE TOOK IT, AND HE WAS RIGHT TO. This was a recovery 6 km 24 h after the mock half; he rested instead and told me on 16 Dec. Deleted, not moved: 6 km of recovery jogging has no training value worth chasing, and the day after an all-out half with a ten-kilometre stitch is exactly where an easy day should become a rest day. The 6 km is NOT redistributed - the week drops from 80 to 74 km and absorbs the loss, which is the honest response to a week that already carried a 27.5 km race on the Monday. For the record this slot originally held 5×1000 m at 3:26 (VO2), deleted on 13 Dec for the same reason. The week now has no quality and one fewer run: the half behind it and the 30 km on Sunday are the two hard days, and everything between them is absorption  +BAR light  +M1/M2 ankle mobility (daily)",
+          "target_km": 0,
+          "shoe": null
         },
         {
           "date": "2026-12-16",
@@ -2228,8 +2228,8 @@
         [
           "Clifton 9",
           "Easy + recovery until it runs out",
-          "147",
-          "594",
+          "141",
+          "588",
           "Owned — 487 km. Retire around 600, which lands in Wk 25."
         ],
         [
