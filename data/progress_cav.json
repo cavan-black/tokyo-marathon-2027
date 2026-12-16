@@ -78038,8 +78038,8 @@
       "week": 22,
       "dow": "Wed",
       "type": "easy",
-      "session": "Easy 10 km - 48 h after the mock half, genuinely easy  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
-      "target_km": 10,
+      "session": "Easy 13 km - 48 h after the mock half, genuinely easy. LENGTHENED FROM 10 KM on 16 Dec: he asked for a 100 km week, and with the half’s 23.16 km falling on Monday the calendar week was already projecting 97.16, so the whole ask is 2.84 km. IT GOES HERE AND NOWHERE ELSE - today is the day furthest from Sunday, which protects both Saturday (the day before the rehearsal) and the 30 km itself. Note what the arithmetic really says: the week became a 97 km week when the half moved to Monday, because the plan books that 23.16 km to wk 21. The decision was made then; this is a 3% addition to it  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
+      "target_km": 13,
       "actual_km": 0,
       "status": "Missed",
       "pace_min_km": null,
@@ -79603,7 +79603,7 @@
       "flag": "⚠ Under-target — consider holding volume / repeating the week"
     },
     "22": {
-      "planned_km": 74,
+      "planned_km": 77,
       "planned_km_due": 0,
       "actual_km": 0.0,
       "substituted_km": 0,
@@ -79795,7 +79795,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-16T08:35:47+00:00",
+  "last_sync": "2026-12-16T16:51:49+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
