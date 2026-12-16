@@ -1388,7 +1388,7 @@
       "week": 22,
       "start": "2026-12-14",
       "phase": "Marathon-Specific I",
-      "target_km": 74,
+      "target_km": 77,
       "focus": "",
       "days": [
         {
@@ -1411,8 +1411,8 @@
           "date": "2026-12-16",
           "dow": "Wed",
           "type": "easy",
-          "session": "Easy 10 km - 48 h after the mock half, genuinely easy  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
-          "target_km": 10,
+          "session": "Easy 13 km - 48 h after the mock half, genuinely easy. LENGTHENED FROM 10 KM on 16 Dec: he asked for a 100 km week, and with the half’s 23.16 km falling on Monday the calendar week was already projecting 97.16, so the whole ask is 2.84 km. IT GOES HERE AND NOWHERE ELSE - today is the day furthest from Sunday, which protects both Saturday (the day before the rehearsal) and the 30 km itself. Note what the arithmetic really says: the week became a 97 km week when the half moved to Monday, because the plan books that 23.16 km to wk 21. The decision was made then; this is a 3% addition to it  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
+          "target_km": 13,
           "shoe": "GT-2000 15",
           "reminders": [
             "🏅 THE MAJORS APPLICATION CALENDAR IS NOW IN THE SIX STAR TAB, first table — every door into all eight Majors, dated, Sydney and Cape Town included. NOTHING OPENS TODAY and nothing is being missed, so this is a read, not a job. Two findings worth having now. SYDNEY 2027 AND CAPE TOWN 2027 ARE BOTH GONE: Sydney balloted 29 Sep – 19 Oct 2026, Cape Town 10–24 Jun 2026, both while you were mid-block. 2028 is the first available edition of either, and Cape Town has moved to MAY, which puts it eleven weeks after Tokyo and three weeks after London. And SYDNEY HAS A TIME DOOR AT SUB-2:45 FOR M18-34, the same number Berlin wants — so the 2:45 Valencia exists to produce buys two races, not one. Neither counts toward Six Star; they feed the future Nine Star.",
@@ -2221,8 +2221,8 @@
         [
           "GT-2000 15",
           "Easy + recovery, and the comeback runs",
-          "385",
-          "385",
+          "388",
+          "388",
           "Owned — new on 30 Oct, 0 km"
         ],
         [
