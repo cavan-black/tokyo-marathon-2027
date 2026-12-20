@@ -81954,7 +81954,7 @@
       "session": "30 km easy (post-race - keep it genuinely easy). THIS IS NOW THE DRINKING REHEARSAL FIRST AND THE CARB-RATE REHEARSAL SECOND, rewritten 14 Dec off the mock half. The half was not limited by his legs - he finished it saying there was more in them - it was limited by a side stitch that arrived with the first fluid at 7 km and never cleared. The chain behind it: jam sandwich and coffee at 07:45, roughly 90 min before the gun; a 100 mg caffeine gel mid-warm-up on top of that; then ~300 ml of water swallowed between 7 and 9 km at 3:53/km, which is exactly where gastric emptying is at its worst. The stomach was already full before the water arrived. So the most valuable thing this 30 km can produce is proof he can take fluid on the move without the stitch. PROTOCOL: 150 ml maximum per drink and never more, every 4-5 km starting from the FIRST one, sipped over 20-30 s with the head level - tipping the head back is what makes him swallow air. Drinking from km 1 while the stomach is calm is the entire point; waiting until he is thirsty repeats 14 Dec. Target 400-500 ml/hr, which at 150 ml a go is one roughly every 20 min. Carry 2 x 500 ml or run a loop past a stash. BREAKFAST 2.5-3 h BEFORE, not 90 min, and no coffee inside 3 h: the gel already carries 100 mg and coffee only adds gastric acid. CARBS, second priority on purpose: his gels are 40 g carb and 100 mg caffeine each, so one at 40 min and one at 100 min is 80 g in 2.6 h, about 31 g/hr. Modest by design, because the drinking is what is on trial. THE CAFFEINE CEILING IS NOW A REAL PROBLEM AND HAS TO BE SOLVED BEFORE WK 25: 2:48 is 2.8 h and 60-90 g/hr means 170-250 g of carbohydrate, which in 40 g gels is four to six of them and 400-600 mg of caffeine, against a sane upper bound near 400 mg at 69.5 kg. The rate Tokyo needs cannot be reached on these gels alone. He needs a caffeine-free carbohydrate source for most of the load - plain gels, chews or a carb drink - with the caffeinated ones held to two, pre-start and around 90 min. Weigh naked both ends and write the temperature and humidity down by hand.  +M1/M2 ankle mobility (daily)",
       "target_km": 30,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -83463,7 +83463,7 @@
       "replaced_km": -23.2,
       "done": 2,
       "partial": 2,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
@@ -83648,7 +83648,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-19T23:46:07+00:00",
+  "last_sync": "2026-12-20T11:48:16+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
