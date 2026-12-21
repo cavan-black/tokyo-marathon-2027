@@ -76816,13 +76816,20 @@
       "session": "Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing. RUN A DAY LATE, ON SUN 13 DEC (6.41 km at 5:19) - he confirmed on 15 Dec that Sunday was THIS session shifted, not a second one. An earlier version of this plan carried a shakeout on both days, which double-counted 6 km; Sunday is now rest and this is the only shakeout of the week  +M1/M2 ankle mobility (daily)",
       "target_km": 6,
       "actual_km": 0,
-      "status": "Missed",
+      "status": "Replaced",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
       "max_hr": null,
       "activities": [],
-      "cross_activities": []
+      "cross_activities": [],
+      "replaced_by": {
+        "date": "2026-12-13",
+        "dow": "Sun",
+        "actual_km": 6.41,
+        "pace_str": "5:19",
+        "pace_min_km": 5.313
+      }
     },
     "2026-12-13": {
       "week": 21,
@@ -76858,6 +76865,13 @@
         "actual_km": 23.16,
         "pace_str": "3:55",
         "pace_min_km": 3.91
+      },
+      "replaces": {
+        "date": "2026-12-12",
+        "dow": "Sat",
+        "session": "Shakeout: easy 6 km + 4×100 m strides at race pace. MACH X 3, not the Clifton. He is racing in the Metaspeeds, so this is the CONTINGENCY outing: four strides in the Mach X3 keeps it a live option if anything about the arch has changed. Do not put the Metaspeeds on - they have had their three outings and a fourth easy one teaches nothing. RUN A DAY LATE, ON SUN 13 DEC (6.41 km at 5:19) - he confirmed on 15 Dec that Sunday was THIS session shifted, not a second one. An earlier version of this plan carried a shakeout on both days, which double-counted 6 km; Sunday is now rest and this is the only shakeout of the week  +M1/M2 ankle mobility (daily)",
+        "type": "easy",
+        "target_km": 6
       }
     },
     "2026-12-14": {
@@ -78041,7 +78055,7 @@
       "session": "Easy 13 km - 48 h after the mock half, genuinely easy. LENGTHENED FROM 10 KM on 16 Dec: he asked for a 100 km week, and with the half’s 23.16 km falling on Monday the calendar week was already projecting 97.16, so the whole ask is 2.84 km. IT GOES HERE AND NOWHERE ELSE - today is the day furthest from Sunday, which protects both Saturday (the day before the rehearsal) and the 30 km itself. Note what the arithmetic really says: the week became a 97 km week when the half moved to Monday, because the plan books that 23.16 km to wk 21. The decision was made then; this is a 3% addition to it  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
       "target_km": 13,
       "actual_km": 10.01,
-      "status": "Partial",
+      "status": "Done",
       "pace_min_km": 5.207,
       "pace_str": "5:12",
       "avg_hr": 137.8,
@@ -78061,7 +78075,12 @@
           "route": []
         }
       ],
-      "cross_activities": []
+      "cross_activities": [],
+      "swapped_with": {
+        "date": "2026-12-18",
+        "dow": "Fri",
+        "target_km": 10
+      }
     },
     "2026-12-17": {
       "week": 22,
@@ -78070,7 +78089,7 @@
       "session": "Medium-long 16 km easy — 3 days after the mock half. KEPT AT 16 KM at his request, 13 Dec, where I had proposed cutting it to 12; the days either side are easy enough to carry it  +BAR maintenance  +M1/M2 ankle mobility (daily)",
       "target_km": 16,
       "actual_km": 13.02,
-      "status": "Partial",
+      "status": "Done",
       "pace_min_km": 5.047,
       "pace_str": "5:03",
       "avg_hr": 142.9,
@@ -79123,7 +79142,12 @@
           ]
         }
       ],
-      "cross_activities": []
+      "cross_activities": [],
+      "swapped_with": {
+        "date": "2026-12-16",
+        "dow": "Wed",
+        "target_km": 13
+      }
     },
     "2026-12-18": {
       "week": 22,
@@ -81099,7 +81123,12 @@
           ]
         }
       ],
-      "cross_activities": []
+      "cross_activities": [],
+      "swapped_with": {
+        "date": "2026-12-17",
+        "dow": "Thu",
+        "target_km": 16
+      }
     },
     "2026-12-19": {
       "week": 22,
@@ -84460,11 +84489,11 @@
       "actual_km": 50.9,
       "substituted_km": 0,
       "replaced_km": 23.2,
-      "done": 3,
+      "done": 4,
       "partial": 0,
-      "missed": 3,
+      "missed": 2,
       "substituted": 0,
-      "replaced": 1,
+      "replaced": 2,
       "quality_hit": 1,
       "quality_planned": 1,
       "long_done": true,
@@ -84476,8 +84505,8 @@
       "actual_km": 78.1,
       "substituted_km": 0,
       "replaced_km": -23.2,
-      "done": 3,
-      "partial": 2,
+      "done": 5,
+      "partial": 0,
       "missed": 0,
       "substituted": 0,
       "replaced": 0,

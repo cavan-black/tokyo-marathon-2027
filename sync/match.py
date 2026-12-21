@@ -1,6 +1,7 @@
 """Match synced Strava runs to planned sessions and build the progress structure."""
 from collections import defaultdict
 from datetime import date, timedelta
+from itertools import permutations
 
 # pace targets (min/km) used only to annotate quality/long efforts
 MP = 4.017          # 4:01/km
@@ -38,6 +39,7 @@ def classify(target_km, actual_km, typ):
 
 
 REPLACEMENT_WINDOW_DAYS = 3  # how far a missed session's real make-up day can be searched
+SWAP_TOLERANCE = 0.15  # how closely a run must fit the easy session it was swapped with
 
 # Bar a day-shifted CROSS-TRAINING make-up has to clear before it covers a missed run
 # (e.g. Sunday's long run walked on Monday's rest day with a loaded pack). Same-day
@@ -96,6 +98,67 @@ def _reconcile_replacements(all_days, today_iso):
                                     "pace_str": sd["pace_str"], "pace_min_km": sd["pace_min_km"]}
             sd["replaces"] = {"date": best["date"], "dow": best["dow"], "session": best["session"],
                                "type": best["type"], "target_km": best["target_km"]}
+
+
+def _reconcile_displaced_runs(all_days, today_iso):
+    """Finish a chain of shifted sessions: Saturday's shakeout run on Sunday because
+    Sunday's race moved to Monday. _reconcile_replacements only lets REST days host a
+    make-up, so it resolves Sunday but leaves Saturday "Missed" with its run sitting on
+    Sunday. Once a day's own session is "Replaced", whatever was run on that day is free
+    to cover a neighbour, under the same window and size test. Must run after
+    _reconcile_replacements. Mutates all_days in place."""
+    for host in all_days:
+        if host["status"] != "Replaced" or host["actual_km"] <= 0.5 or host.get("replaces"):
+            continue
+        host_date = date.fromisoformat(host["date"])
+        candidates = []
+        for md in all_days:
+            if (md["type"] == "rest" or md["status"] != "Missed" or md["target_km"] <= 0
+                    or md["date"] >= today_iso):
+                continue
+            gap = abs((date.fromisoformat(md["date"]) - host_date).days)
+            ratio = host["actual_km"] / md["target_km"]
+            if gap <= REPLACEMENT_WINDOW_DAYS and 0.6 <= ratio <= 1.6:
+                candidates.append((gap, abs(ratio - 1.0), md["date"], md))
+        if not candidates:
+            continue
+        best = min(candidates, key=lambda c: c[:3])[3]
+        best["status"] = "Replaced"
+        best["replaced_by"] = {k: host[k] for k in ("date", "dow", "actual_km", "pace_str", "pace_min_km")}
+        host["replaces"] = {k: best[k] for k in ("date", "dow", "session", "type", "target_km")}
+
+
+def _reconcile_swaps(all_days):
+    """Recognise easy sessions run in a different order within their week.
+
+    Planned 13/16/10 and run 10/13/17 is the same three sessions shuffled, but judged day
+    by day it reads as two "Partial"s. When a week has a Partial easy/recovery day, look
+    for the reordering of that week's easy runs that resolves the most of them, moving as
+    few days as possible. Every moved run must land within SWAP_TOLERANCE of the session
+    it is credited to, so a genuinely short run stays "Partial". Quality and long runs are
+    never swapped: matching distance does not make an easy run one of those. The km stay
+    on the day they were run. Mutates all_days in place."""
+    by_week = defaultdict(list)
+    for dd in all_days:
+        if (dd["type"] in ("easy", "recovery") and dd["target_km"] > 0
+                and dd["actual_km"] > 0.5 and not dd.get("replaces")):
+            by_week[dd["week"]].append(dd)
+    for ran in by_week.values():
+        if not any(dd["status"] == "Partial" for dd in ran):
+            continue
+        best = None
+        for order in permutations(ran):
+            moved = [(dd, s) for dd, s in zip(ran, order) if dd is not s]
+            errors = [abs(dd["actual_km"] / s["target_km"] - 1.0) for dd, s in moved]
+            if not moved or max(errors) > SWAP_TOLERANCE:
+                continue
+            resolved = sum(dd["status"] == "Partial" for dd, _ in moved)
+            score = (-resolved, len(moved), sum(errors))
+            if resolved and (best is None or score < best[0]):
+                best = (score, moved)
+        for dd, s in (best[1] if best else []):
+            dd["status"] = "Done"
+            dd["swapped_with"] = {k: s[k] for k in ("date", "dow", "target_km")}
 
 
 def _cardio_cross(day):
@@ -249,7 +312,9 @@ def match(plan, runs, cross_runs=None):
             })
     # runs first: a real make-up run always beats a cross-training one for the same day
     _reconcile_replacements(all_days, today_iso)
+    _reconcile_displaced_runs(all_days, today_iso)
     _reconcile_shifted_substitutions(all_days, today_iso)
+    _reconcile_swaps(all_days)
 
     # Pass 2: regroup by week and aggregate.
     by_week = defaultdict(list)

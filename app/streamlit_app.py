@@ -1055,6 +1055,9 @@ def day_html(d, pd_, today_iso):
     elif status == "Replaced" and replaced_by:
         km = replaced_by.get("actual_km", 0)
         tags += f'<span class="tag rep">↔ Ran {esc(replaced_by["dow"])} instead ({km:.1f}k)</span>'
+        if replaces:  # a chain: this day's session moved on, and its run covered another day
+            tags += (f'<span class="tag rep">↔ Covered {esc(replaces["dow"])}\'s session '
+                     f'({actual:.1f}k)</span>')
     elif replaces:
         tags += f'<span class="tag rep">↔ Covered {esc(replaces["dow"])}\'s session ({actual:.1f}k)</span>'
     elif substitutes:
@@ -1062,6 +1065,10 @@ def day_html(d, pd_, today_iso):
                  f'{esc(_shifted_sub_text(_cross_summary(cross)))}</span>')
     elif actual:
         tags += f'<span class="tag act">✓ {actual:.1f}k{(" · " + pace) if pace else ""}</span>'
+        swapped = pd_.get("swapped_with")
+        if swapped:
+            tags += (f'<span class="tag rep">↔ Swapped: {esc(swapped["dow"])}\'s '
+                     f'{swapped["target_km"]:g}k</span>')
     elif non_sub and typ != "rest":
         # e.g. a gym session logged on a run day — say why it didn't cover the run rather
         # than showing a bare "Missed" with no explanation for the activity sitting there.
