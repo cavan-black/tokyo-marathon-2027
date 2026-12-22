@@ -66,7 +66,12 @@ DAY_SWAPS = {8: (("Tue", "Wed"),), 9: (("Tue", "Wed"), ("Thu", "Fri")), 11: (("T
              # quality sessions, but a day of easy running between them. Matters more than
              # usual this week: the missed wk 14 long run was run on Mon 26, so wk 15 lands
              # near 108 km on a four-week average of 64.
-             15: (("Tue", "Wed"), ("Thu", "Fri"))}
+             15: (("Tue", "Wed"), ("Thu", "Fri")),
+             # Wk 23 asked for on Tue 22 Dec: easy 11 km today, the 16 km MP medium-long
+             # tomorrow, threshold Thursday, recovery Friday. Three pair swaps make that
+             # rotation (Tue<-Fri, Wed<-Thu, Thu<-Tue, Fri<-Wed). His call, and it puts the
+             # two quality days back to back, Wed then Thu.
+             23: (("Tue", "Fri"), ("Wed", "Thu"), ("Thu", "Fri"))}
 # Individual days rewritten wholesale, applied after the week is otherwise built. Wk 10:
 # Ibiza 24-26 Sep, so the 5K test moves to Wednesday the 23rd — the last clear day. The
 # days that remain carry as much volume as they can without wrecking the test: Monday takes

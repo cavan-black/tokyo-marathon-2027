@@ -506,8 +506,15 @@ def push_secrets_to_env():
 
 def refresh_runner(runner_id):
     push_secrets_to_env()
-    from sync.run_sync import sync_runner
-    return sync_runner(runner_id, write=True)
+    # Reload the sync package before every sync. Streamlit only re-executes this script
+    # when the repo updates; the sync/ modules it imported stay cached in the running
+    # process. So after a push that changed the matching rules, every page load re-synced
+    # with the OLD rules and overwrote the freshly committed progress file with old results.
+    import importlib
+    import sync.strava, sync.manual, sync.match, sync.run_sync
+    for mod in (sync.strava, sync.manual, sync.match, sync.run_sync):
+        importlib.reload(mod)
+    return sync.run_sync.sync_runner(runner_id, write=True)
 
 
 GITHUB_REPO = "cavan-black/tokyo-marathon-2027"
