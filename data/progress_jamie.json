@@ -29163,7 +29163,22 @@
       "avg_hr": null,
       "max_hr": null,
       "activities": [],
-      "cross_activities": []
+      "cross_activities": [
+        {
+          "id": 21421792270,
+          "date": "2026-12-21",
+          "name": "Night Padel",
+          "activity_type": "Workout",
+          "distance_km": 0.0,
+          "moving_time_s": 4674,
+          "pace_min_km": null,
+          "avg_hr": 113.4,
+          "max_hr": 147.0,
+          "elev_gain_m": 0,
+          "route": [],
+          "counts_as_substitute": false
+        }
+      ]
     },
     "2026-12-22": {
       "week": 23,
@@ -29172,7 +29187,7 @@
       "session": "Tempo: 2×3 km @ 5:00/km, 3 min jog · w/u 2 km · c/d 1.1 km  +S&C (hard-day session)",
       "target_km": 10,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -30667,11 +30682,11 @@
       "replaced_km": 0,
       "done": 0,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
-      "quality_planned": 0,
+      "quality_planned": 1,
       "long_done": false,
       "flag": "✓ On track"
     },
@@ -30836,7 +30851,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-21T14:35:43+00:00",
+  "last_sync": "2026-12-22T02:35:37+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-17",
