@@ -66,12 +66,7 @@ DAY_SWAPS = {8: (("Tue", "Wed"),), 9: (("Tue", "Wed"), ("Thu", "Fri")), 11: (("T
              # quality sessions, but a day of easy running between them. Matters more than
              # usual this week: the missed wk 14 long run was run on Mon 26, so wk 15 lands
              # near 108 km on a four-week average of 64.
-             15: (("Tue", "Wed"), ("Thu", "Fri")),
-             # Wk 23 asked for on Tue 22 Dec: easy 11 km today, the 16 km MP medium-long
-             # tomorrow, threshold Thursday, recovery Friday. Three pair swaps make that
-             # rotation (Tue<-Fri, Wed<-Thu, Thu<-Tue, Fri<-Wed). His call, and it puts the
-             # two quality days back to back, Wed then Thu.
-             23: (("Tue", "Fri"), ("Wed", "Thu"), ("Thu", "Fri"))}
+             15: (("Tue", "Wed"), ("Thu", "Fri"))}
 # Individual days rewritten wholesale, applied after the week is otherwise built. Wk 10:
 # Ibiza 24-26 Sep, so the 5K test moves to Wednesday the 23rd — the last clear day. The
 # days that remain carry as much volume as they can without wrecking the test: Monday takes
@@ -558,6 +553,17 @@ DAY_OVERRIDE = {
                      "Wed": ("Easy 13 km - 48 h after the mock half, genuinely easy. LENGTHENED FROM 10 KM on 16 Dec: he asked for a 100 km week, and with the half’s 23.16 km falling on Monday the calendar week was already projecting 97.16, so the whole ask is 2.84 km. IT GOES HERE AND NOWHERE ELSE - today is the day furthest from Sunday, which protects both Saturday (the day before the rehearsal) and the 30 km itself. Note what the arithmetic really says: the week became a 97 km week when the half moved to Monday, because the plan books that 23.16 km to wk 21. The decision was made then; this is a 3% addition to it", "easy", 13),
                      "Fri": ("Easy 10 km + 6×20s strides - cut from 15 km; the race added 27.5 km to a week that had budgeted a rest day", "easy", 10),
                      "Sat": ("Easy 8 km - cut from 12.2 km to keep Sunday's 30 km intact", "easy", 8)},
+                # Wk 23, rewritten on Tue 22 Dec at his request (an earlier same-day version
+                # rotated Tue-Fri). Today's easy 11 km moves to Friday and today rests; the
+                # 7 km recovery run is dropped and its km spread over the week so the total
+                # stays at 76: +3 on Wednesday's medium-long, +2 Friday, +2 Saturday. Sunday's
+                # 20 km is untouched. The MP medium-long and the threshold now fall on
+                # consecutive days, Wed then Thu - his call, flagged when it was made.
+                23: {"Tue": ("Rest - today's easy 11 km moved to Friday (asked for on 22 Dec)", "rest", 0),
+                     "Wed": ("Medium-long 19 km w/ middle 8 km @ MP - lengthened from 16 km with 3 km of the dropped Wednesday recovery run; the extra 3 km is easy, before or after the MP block", "quality", 19),
+                     "Thu": ("Threshold: 4×2 km @ 3:50/km, 90s jog @ 6:00/km · w/u 3.5 km · jogs 1.0 km · c/d 1.2 km - 24 h after the MP medium-long, so if the legs are heavy hold the slow end of the band", "quality", 13.7),
+                     "Fri": ("Easy 13 km - Tuesday's 11 km moved here, plus 2 km of the dropped recovery run  +BJJ (drills only — no live rounds)", "easy", 13),
+                     "Sat": ("Easy 10.3 km + strides - 8.3 km plus 2 km of the dropped recovery run", "easy", 10.3)},
                 30: {"Tue": ("Easy 15 km + 6×20s strides — Thursday's test is the week's "
                             "priority; arriving at it with 9 km of threshold in the legs "
                             "would measure your Tuesday, not your fitness", "easy", 15)},
