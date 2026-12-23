@@ -557,11 +557,14 @@ DAY_OVERRIDE = {
                 # rotated Tue-Fri). Today's easy 11 km moves to Friday and today rests; the
                 # 7 km recovery run is dropped and its km spread over the week so the total
                 # stays at 76: +3 on Wednesday's medium-long, +2 Friday, +2 Saturday. Sunday's
-                # 20 km is untouched. The MP medium-long and the threshold now fall on
-                # consecutive days, Wed then Thu - his call, flagged when it was made.
+                # 20 km is untouched. The threshold and the MP medium-long fall on consecutive
+                # days (Wed then Thu after the 23 Dec swap) - his call, flagged when it was made.
                 23: {"Tue": ("Rest - today's easy 11 km moved to Friday (asked for on 22 Dec)", "rest", 0),
-                     "Wed": ("Medium-long 19 km w/ middle 8 km @ MP - lengthened from 16 km with 3 km of the dropped Wednesday recovery run; the extra 3 km is easy, before or after the MP block", "quality", 19),
-                     "Thu": ("Threshold: 4×2 km @ 3:50/km, 90s jog @ 6:00/km · w/u 3.5 km · jogs 1.0 km · c/d 1.2 km - 24 h after the MP medium-long, so if the legs are heavy hold the slow end of the band", "quality", 13.7),
+                     # SWAPPED on Wed 23 Dec: he ran the threshold today instead, into a
+                     # 33 km/h wind, through traffic and over hills, and it felt very hard.
+                     # Pace is not a fair read of fitness off a day like that - judge it on effort.
+                     "Wed": ("Threshold: 4×2 km @ 3:50/km, 90s jog @ 6:00/km · w/u 3.5 km · jogs 1.0 km · c/d 1.2 km - RUN TODAY, a day early, swapped with Thursday's medium-long. 33 km/h wind, traffic and hills made it feel very hard, so the splits say more about the conditions than the fitness", "quality", 13.7),
+                     "Thu": ("Medium-long 19 km w/ middle 8 km @ MP - swapped here from Wednesday, 24 h after the threshold. Lengthened from 16 km with 3 km of the dropped recovery run; the extra 3 km is easy, before or after the MP block. If the legs are still heavy from yesterday, run the MP block at the slow end or cut it to 6 km and run the rest easy", "quality", 19),
                      "Fri": ("Easy 13 km - Tuesday's 11 km moved here, plus 2 km of the dropped recovery run  +BJJ (drills only — no live rounds)", "easy", 13),
                      "Sat": ("Easy 10.3 km + strides - 8.3 km plus 2 km of the dropped recovery run", "easy", 10.3)},
                 30: {"Tue": ("Easy 15 km + 6×20s strides — Thursday's test is the week's "

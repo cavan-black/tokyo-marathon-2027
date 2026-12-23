@@ -1480,16 +1480,16 @@
           "date": "2026-12-23",
           "dow": "Wed",
           "type": "quality",
-          "session": "Medium-long 19 km w/ middle 8 km @ MP - lengthened from 16 km with 3 km of the dropped Wednesday recovery run; the extra 3 km is easy, before or after the MP block  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
-          "target_km": 19,
+          "session": "Threshold: 4×2 km @ 3:50/km, 90s jog @ 6:00/km · w/u 3.5 km · jogs 1.0 km · c/d 1.2 km - RUN TODAY, a day early, swapped with Thursday's medium-long. 33 km/h wind, traffic and hills made it feel very hard, so the splits say more about the conditions than the fitness  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
+          "target_km": 13.7,
           "shoe": "Quality trainer #2"
         },
         {
           "date": "2026-12-24",
           "dow": "Thu",
           "type": "quality",
-          "session": "Threshold: 4×2 km @ 3:50/km, 90s jog @ 6:00/km · w/u 3.5 km · jogs 1.0 km · c/d 1.2 km - 24 h after the MP medium-long, so if the legs are heavy hold the slow end of the band  +BAR maintenance  +M1/M2 ankle mobility (daily)",
-          "target_km": 13.7,
+          "session": "Medium-long 19 km w/ middle 8 km @ MP - swapped here from Wednesday, 24 h after the threshold. Lengthened from 16 km with 3 km of the dropped recovery run; the extra 3 km is easy, before or after the MP block. If the legs are still heavy from yesterday, run the MP block at the slow end or cut it to 6 km and run the rest easy  +BAR maintenance  +M1/M2 ankle mobility (daily)",
+          "target_km": 19,
           "shoe": "Quality trainer #2"
         },
         {
