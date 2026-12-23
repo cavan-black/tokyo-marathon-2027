@@ -83043,7 +83043,7 @@
       "session": "Medium-long 19 km w/ middle 8 km @ MP - lengthened from 16 km with 3 km of the dropped Wednesday recovery run; the extra 3 km is easy, before or after the MP block  +GYM G1-G6  +BAR pull  +M1/M2 ankle mobility (daily)",
       "target_km": 19,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -84523,11 +84523,11 @@
       "replaced_km": 0,
       "done": 0,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
-      "quality_planned": 0,
+      "quality_planned": 1,
       "long_done": false,
       "flag": "✓ On track"
     },
@@ -84692,7 +84692,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-22T13:41:31+00:00",
+  "last_sync": "2026-12-23T01:07:45+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-11-24",
