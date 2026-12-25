@@ -85443,7 +85443,7 @@
       "session": "Easy 13 km - Tuesday's 11 km moved here, plus 2 km of the dropped recovery run  +BJJ (drills only — no live rounds)  +GYM G1-G6  +BAR posture  +M1/M2 ankle mobility (daily)",
       "target_km": 13,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -86893,7 +86893,7 @@
       "replaced_km": 0,
       "done": 2,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 2,
@@ -87062,7 +87062,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-24T13:29:17+00:00",
+  "last_sync": "2026-12-25T01:08:30+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-23",
