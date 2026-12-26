@@ -31287,22 +31287,7 @@
           ]
         }
       ],
-      "cross_activities": [
-        {
-          "id": 21466554454,
-          "date": "2026-12-25",
-          "name": "Morning Workout",
-          "activity_type": "Workout",
-          "distance_km": 0.0,
-          "moving_time_s": 1799,
-          "pace_min_km": null,
-          "avg_hr": 115.8,
-          "max_hr": 132.0,
-          "elev_gain_m": 0,
-          "route": [],
-          "counts_as_substitute": false
-        }
-      ]
+      "cross_activities": []
     },
     "2026-12-26": {
       "week": 23,
@@ -32915,7 +32900,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-26T12:39:15+00:00",
+  "last_sync": "2026-12-26T17:57:04+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-22",
