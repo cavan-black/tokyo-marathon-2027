@@ -85452,7 +85452,7 @@
         {
           "id": 21461579930,
           "date": "2026-12-25",
-          "name": "Morning Run",
+          "name": "12 laps o Christmas",
           "activity_type": "Run",
           "distance_km": 12.1,
           "moving_time_s": 3727,
@@ -86553,7 +86553,7 @@
       "session": "Easy 10.3 km + strides - 8.3 km plus 2 km of the dropped recovery run  +M1/M2 ankle mobility (daily)",
       "target_km": 10.3,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -87988,7 +87988,7 @@
       "replaced_km": 0,
       "done": 3,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 2,
@@ -88157,7 +88157,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-25T13:18:46+00:00",
+  "last_sync": "2026-12-26T00:58:38+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-23",

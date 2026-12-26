@@ -31287,7 +31287,22 @@
           ]
         }
       ],
-      "cross_activities": []
+      "cross_activities": [
+        {
+          "id": 21466554454,
+          "date": "2026-12-25",
+          "name": "Morning Workout",
+          "activity_type": "Workout",
+          "distance_km": 0.0,
+          "moving_time_s": 1799,
+          "pace_min_km": null,
+          "avg_hr": 115.8,
+          "max_hr": 132.0,
+          "elev_gain_m": 0,
+          "route": [],
+          "counts_as_substitute": false
+        }
+      ]
     },
     "2026-12-26": {
       "week": 23,
@@ -31296,7 +31311,7 @@
       "session": "Easy 5 km + strides",
       "target_km": 5,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -32731,7 +32746,7 @@
       "replaced_km": 0,
       "done": 3,
       "partial": 0,
-      "missed": 1,
+      "missed": 2,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 1,
@@ -32900,7 +32915,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-25T13:18:48+00:00",
+  "last_sync": "2026-12-26T00:58:41+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-22",
