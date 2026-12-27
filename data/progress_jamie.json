@@ -31311,7 +31311,7 @@
       "session": "28 km, last 6 km @ 5:41/km",
       "target_km": 28,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -32725,19 +32725,19 @@
     },
     "23": {
       "planned_km": 64,
-      "planned_km_due": 31,
+      "planned_km_due": 36,
       "actual_km": 25.0,
       "substituted_km": 0,
       "replaced_km": 0,
       "done": 3,
       "partial": 0,
-      "missed": 2,
+      "missed": 3,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 1,
       "quality_planned": 2,
       "long_done": false,
-      "flag": "✓ On track"
+      "flag": "⚠ Under-target — consider holding volume / repeating the week"
     },
     "24": {
       "planned_km": 54,
@@ -32900,7 +32900,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-26T17:57:04+00:00",
+  "last_sync": "2026-12-27T00:26:00+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-22",

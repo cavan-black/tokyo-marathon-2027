@@ -86568,7 +86568,7 @@
       "session": "20 km easy — Christmas week, keep it light · FUEL: CONSOLIDATE THE DRINKING, add nothing. 500 ml/hr in 150 ml doses from km 1, which over ~1.7 h is about five drinks. Carbs stay at two caffeine-free 40 g gels, ~47 g/hr. The only question this session answers is whether the 150 ml rule holds when nothing else is new. MEASURE IT: weigh naked AND POST-VOID both ends (the 14 Dec pre-weigh included a pee and a bowel movement and cost the cleanest number of the block); carry a known volume and measure what comes back, so intake is carried minus returned rather than a guess; write down every gel with the clock time, the grams of carb and the mg of caffeine; record temperature and relative humidity at the start, by hand, because the watch records neither; and score the gut 1-5 every 30 min, noting the km if anything bites  +M1/M2 ankle mobility (daily)",
       "target_km": 20,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -87982,13 +87982,13 @@
     },
     "23": {
       "planned_km": 76.0,
-      "planned_km_due": 45.7,
+      "planned_km_due": 56.0,
       "actual_km": 45.4,
       "substituted_km": 0,
       "replaced_km": 0,
       "done": 3,
       "partial": 0,
-      "missed": 1,
+      "missed": 2,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 2,
@@ -88157,7 +88157,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-26T17:57:01+00:00",
+  "last_sync": "2026-12-27T00:25:58+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-23",
