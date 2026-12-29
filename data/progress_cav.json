@@ -87657,7 +87657,7 @@
       "session": "Threshold: 6×1.5 km @ 3:48/km, 60s jog @ 6:00/km · w/u 3.5 km · jogs 1.0 km · c/d 1.2 km  +BAR light  +M1/M2 ankle mobility (daily)",
       "target_km": 14.7,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -89063,11 +89063,11 @@
       "replaced_km": 0,
       "done": 0,
       "partial": 0,
-      "missed": 0,
+      "missed": 1,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
-      "quality_planned": 0,
+      "quality_planned": 1,
       "long_done": false,
       "flag": "✓ On track"
     },
@@ -89216,7 +89216,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-28T15:52:56+00:00",
+  "last_sync": "2026-12-29T03:31:32+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-23",
