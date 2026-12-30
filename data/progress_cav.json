@@ -87672,7 +87672,7 @@
       "session": "Recovery 7 km easy — 5:35-6:05/km, 24 h after quality  +BAR pull  +M1/M2 ankle mobility (daily)",
       "target_km": 7,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -89057,19 +89057,19 @@
     },
     "24": {
       "planned_km": 88.0,
-      "planned_km_due": 0,
+      "planned_km_due": 14.7,
       "actual_km": 0,
       "substituted_km": 0,
       "replaced_km": 0,
       "done": 0,
       "partial": 0,
-      "missed": 1,
+      "missed": 2,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
       "quality_planned": 1,
       "long_done": false,
-      "flag": "✓ On track"
+      "flag": "⚠ Under-target — consider holding volume / repeating the week"
     },
     "25": {
       "planned_km": 107,
@@ -89216,7 +89216,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-29T14:44:11+00:00",
+  "last_sync": "2026-12-30T01:47:49+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-23",
