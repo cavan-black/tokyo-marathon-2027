@@ -88594,7 +88594,7 @@
       "session": "MP: 3×6 km @ 3:59/km, 3 min jog @ 6:00/km · w/u 3.5 km · jogs 1.5 km · c/d 1.2 km  +BAR maintenance  +M1/M2 ankle mobility (daily)",
       "target_km": 24.2,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -89970,11 +89970,11 @@
       "replaced_km": 0,
       "done": 1,
       "partial": 0,
-      "missed": 1,
+      "missed": 2,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
-      "quality_planned": 1,
+      "quality_planned": 2,
       "long_done": false,
       "flag": "⚠ Under-target — consider holding volume / repeating the week"
     },
@@ -90123,7 +90123,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-30T13:51:26+00:00",
+  "last_sync": "2026-12-31T01:31:57+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-23",
