@@ -31847,6 +31847,20 @@
           "elev_gain_m": 0,
           "route": [],
           "counts_as_substitute": false
+        },
+        {
+          "id": 21529227794,
+          "date": "2026-12-30",
+          "name": "Morning Workout",
+          "activity_type": "Workout",
+          "distance_km": 0.0,
+          "moving_time_s": 6059,
+          "pace_min_km": null,
+          "avg_hr": 124.9,
+          "max_hr": 154.0,
+          "elev_gain_m": 0,
+          "route": [],
+          "counts_as_substitute": false
         }
       ]
     },
@@ -33386,7 +33400,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-31T01:32:00+00:00",
+  "last_sync": "2026-12-31T14:03:30+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-22",
