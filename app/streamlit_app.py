@@ -553,6 +553,19 @@ STYLE = """<style>
 # controls on the phone home view, so they get a thumb-sized target. Tabs get horizontal
 # scrolling rather than wrapping, because 13 wrapped tabs ate half a phone screen.
 CHROME = """<style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+/* The masthead. st.title() rendered a stock Streamlit heading with an emoji in front of
+   it, which is the one thing on the page that did not belong to the design. It is now
+   hand-set HTML, and the font is imported HERE rather than only in STYLE, because CHROME
+   is injected before the title paints - otherwise the first frame is Georgia. */
+.mast{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 14px;margin:0 0 2px;}
+.mast .m1{font-family:"Instrument Serif",Iowan Old Style,Georgia,serif;font-style:italic;
+  font-weight:400;font-size:46px;line-height:1.04;letter-spacing:-.005em;color:#f2f6ff;}
+.mast .m2{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:#8a9ab8;}
+.mast-rule{height:1px;border:0;margin:14px 0 18px;
+  background:linear-gradient(90deg,rgba(96,140,220,.42),rgba(96,140,220,0));}
+@media (max-width:820px){.mast .m1{font-size:31px;}.mast .m2{font-size:11px;}}
 div.stButton>button{min-height:52px;font-weight:700;font-size:15px;border-radius:13px;}
 div.stButton>button p{font-size:15px;font-weight:700;}
 @media (max-width:820px){
@@ -2343,7 +2356,9 @@ def render_runner(runner_id):
 
 # ---------------- page ----------------
 st.markdown(CHROME, unsafe_allow_html=True)
-st.title("🏃 Tokyo Marathon 2027 — Team dashboard")
+st.markdown('<div class="mast"><span class="m1">Tokyo Marathon 2027</span>'
+            '<span class="m2">Team dashboard</span></div><hr class="mast-rule">',
+            unsafe_allow_html=True)
 runners = load_json("runners.json", [])
 trip = load_json("trip.json")
 if not runners:
