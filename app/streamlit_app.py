@@ -139,6 +139,50 @@ STYLE = """<style>
 .stApp .stButton>button:hover{background:rgba(59,130,246,.26);border-color:#3b82f6;color:#fff;}
 .stApp [data-baseweb="tab-list"]{gap:2px;}
 .stApp [data-baseweb="tab-highlight"]{background:#3b82f6;}
+/* ---- SCROLLABLE PANEL CARDS, 1 Jan 2027 ----------------------------------
+   Everything that used to hide behind thirteen tabs is now on one page as a
+   card, and each card scrolls inside itself so the page stays one screen tall
+   instead of a kilometre of stacked reference. The header never scrolls - it is
+   the handle you find the card by when six of them are open at once. */
+.sv .pcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);margin-bottom:16px;
+  box-shadow:0 1px 0 rgba(255,255,255,.05) inset, 0 16px 40px -22px rgba(0,0,0,.9);
+  display:flex;flex-direction:column;overflow:hidden;}
+.sv .pcard>.ph{padding:15px 20px 12px;border-bottom:1px solid var(--line);flex:0 0 auto;
+  background:linear-gradient(180deg,rgba(59,130,246,.07),transparent);}
+.sv .pcard>.ph h3{margin:0 0 1px;}
+.sv .pcard>.ph .sub{font-size:13px;margin:0;color:var(--muted);}
+.sv .pcard>.pb{padding:16px 20px 18px;overflow-y:auto;overscroll-behavior:auto;flex:1 1 auto;}
+.sv .pcard>.pb>.sec:first-child{padding-top:0;border-top:0;margin-top:0;}
+/* the scrollbar is part of the design here, not an afterthought - six of these are
+   visible at once and a default grey bar would be the loudest thing on the page */
+.sv .pb{scrollbar-width:thin;scrollbar-color:rgba(96,140,220,.38) transparent;}
+.sv .pb::-webkit-scrollbar{width:10px;}
+.sv .pb::-webkit-scrollbar-track{background:transparent;}
+.sv .pb::-webkit-scrollbar-thumb{background:rgba(96,140,220,.32);border-radius:10px;
+  border:3px solid transparent;background-clip:content-box;}
+.sv .pcard:hover .pb::-webkit-scrollbar-thumb{background:rgba(124,176,255,.58);background-clip:content-box;}
+/* the plan column tracks the viewport and stays put while the left column scrolls */
+.stApp [data-testid="stColumn"]:has(.plan-col){position:sticky;top:14px;align-self:flex-start;}
+.sv .pcard.tall>.pb{max-height:calc(100vh - 168px);min-height:420px;}
+/* a nested scroll box is miserable on a phone: below the breakpoint the columns
+   stack and every panel reverts to flowing at its natural height */
+@media (max-width:1100px){
+  .sv .pcard>.pb{max-height:none!important;min-height:0;}
+  .stApp [data-testid="stColumn"]:has(.plan-col){position:static;}
+}
+/* A panel is half the page wide, so the inner grids have to respond to the CARD,
+   not the viewport: the 820px media query never fires in a 460px column and the
+   columns end up three words wide. auto-fit against a real minimum does it on
+   container width instead, which is what was actually meant all along. */
+.sv .pcard .grid2,.sv .pcard .grid3{grid-template-columns:repeat(auto-fit,minmax(215px,1fr));}
+.sv .pcard .facts{grid-template-columns:repeat(auto-fit,minmax(118px,1fr));}
+.sv .pcard table.data{font-size:13px;}
+.sv .pcard table.data th,.sv .pcard table.data td{padding:6px 6px;}
+.sv .pcard table.data td:first-child{min-width:74px;}
+.sv .pcard .gate{grid-template-columns:54px 1fr;row-gap:5px;align-items:start;}
+.sv .pcard .gate .target{grid-column:2;text-align:left;}
+.sv .pcard .gate .id{padding-top:1px;}
 .sv{color:var(--ink);font-size:15px;line-height:1.5;}
 .sv .mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums;}
 .sv .eyebrow{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent-ink);}
@@ -969,6 +1013,21 @@ def facts_html(plan, wk_rows):
 def section(title, sub, body):
     return (f'<div class="sec"><div class="sec-head"><h2>{esc(title)}</h2>'
             f'{f"<p class=sub>{esc(sub)}</p>" if sub else ""}</div>{body}</div>')
+
+
+def panel(title, sub, body, height=420, tall=False):
+    """One card on the single-page dashboard, scrolling inside itself.
+
+    height is the pixel cap on the BODY, not the card: the header stays put so a
+    half-scrolled card still says what it is. tall=True instead sticks the card to
+    the viewport and lets it run the full column, which is what the plan wants.
+    Both caps are lifted under 1100px - see the media query in STYLE.
+    """
+    cap = "" if tall else f"max-height:{height}px;"
+    return (f'<div class="pcard{" tall" if tall else ""}">'
+            f'<div class="ph"><h3>{esc(title)}</h3>'
+            f'{f"<p class=sub>{esc(sub)}</p>" if sub else ""}</div>'
+            f'<div class="pb" style="{cap}">{body}</div></div>')
 
 
 def approach_html(plan):
@@ -2191,8 +2250,76 @@ def render_runner(runner_id):
                 glam_row_html(plan, progress, cur) +
                 blocks_strip_html(plan, wk_rows) + "</div>", unsafe_allow_html=True)
 
-    # Strava controls, moved under the fold. This is a thing you press occasionally, not
-    # a thing you need in front of you every morning.
+    # ---- ONE PAGE, 1 Jan 2027. ------------------------------------------------
+    # This used to be an expander wrapping thirteen tabs. Tabs hid twelve things to
+    # show one, and the cost was that nothing could be read against anything else:
+    # you could not have the paces open while reading the week. Now every reference
+    # section is a card on the same page, each scrolling inside itself so the page
+    # stays navigable, with the plan held in a sticky full-height column on the
+    # right - it is the thing you look across at while reading everything else.
+    has_diet = bool(content.get("diet"))
+    has_warmup = bool(content.get("warmup"))
+    has_layover = bool(content.get("layover"))
+
+    left, right = st.columns([1.12, 1], gap="medium")
+
+    with right:
+        st.markdown(STYLE + '<div class="sv plan-col">' +
+                    panel("The 33-week plan", "Grouped by phase — open any week for the day-by-day.",
+                          LEGEND + weeks_html(plan, progress, cur), tall=True) +
+                    "</div>", unsafe_allow_html=True)
+
+    with left:
+        cards = [("The approach", "Why the plan is shaped the way it is.", approach_html(plan), 380),
+                 ("Pace zones",
+                  f'Anchored on {plan["meta"]["goal"]} (MP {plan["meta"]["mp_per_km"]}/km).',
+                  paces_html(plan), 360),
+                 ("Decision gates", "Checkpoints that confirm the plan is on track.",
+                  gates_html(plan), 380),
+                 ("Strength & conditioning", "", strength_html(plan), 380)]
+        if has_warmup:
+            cards.append(("Pre-gym warm-up", "Every session, before anything else — ~8 minutes.",
+                          warmup_html(plan), 340))
+        cards.append(("Fuel & life", "Fuelling, sweat rates and the shoe rotation.",
+                      fuel_html(plan) + shoes_html(plan), 420))
+        if has_diet:
+            cards.append(("Diet plan — building a surplus",
+                          "Meals, add-ins and targets to gain weight safely as volume climbs.",
+                          diet_html(plan), 400))
+        if has_layover:
+            cards.append(("Beijing layover — long run + city",
+                          "17 Aug, 04:00-18:50 connecting through Beijing (PEK) to Seoul.",
+                          layover_html(plan), 360))
+        if content.get("majors"):
+            cards.append(("Six Star Majors",
+                          "The long game — and most of it is bought with a time, not won in a lottery.",
+                          majors_html(plan), 440))
+        cards += [("Tips", "", tips_html(plan), 320),
+                  ("Research & rationale",
+                   "Why the plan is shaped this way, and what we've looked at.",
+                   research_html(plan), 380)]
+        st.markdown(STYLE + '<div class="sv">'
+                    + "".join(panel(t, sb, b, h) for t, sb, b, h in cards)
+                    + "</div>", unsafe_allow_html=True)
+
+    # Charts are Streamlit's own elements, not HTML, so they cannot live inside one of
+    # the cards above. They get the full width underneath instead, which suits them —
+    # a 33-week bar chart in a half-width column is unreadable.
+    st.markdown(STYLE + '<div class="sv"><div class="sec"><div class="sec-head">'
+                '<h2>Weekly volume</h2><p class="sub">Planned vs actual (Strava).</p>'
+                '</div></div></div>', unsafe_allow_html=True)
+    if wk_rows:
+        rows = [{"Week": wk["week"], "Planned": wk["target_km"],
+                 "Actual": wk_rows.get(str(wk["week"]), {}).get("actual_km", 0)}
+                for wk in plan["weeks"]]
+        st.bar_chart(pd.DataFrame(rows).set_index("Week"), color=["#6aa6e8", "#34d3a6"], height=220)
+    else:
+        st.caption("No synced weeks yet.")
+
+    render_analytics(plan, progress)
+
+    # Strava controls, last. This is a thing you press occasionally, not a thing you
+    # need in front of you every morning.
     a, b = st.columns([3, 1])
     a.caption(f"Last Strava sync: {progress.get('last_sync') or 'never — connect Strava or hit refresh'}")
     if b.button("🔄 Refresh from Strava", key=f"r_{runner_id}", use_container_width=True):
@@ -2212,87 +2339,6 @@ def render_runner(runner_id):
                 st.rerun()
         except Exception as e:
             st.error(f"Sync failed: {e}")
-
-    # The thirteen reference tabs are everything this dashboard used to open on.
-    # They are not wrong, they are just not what 6 a.m. needs, so they start
-    # collapsed: one tap away on the phone, and no scrolling cost when ignored.
-    with st.expander("📚  Full plan & reference", expanded=False):
-        # ---- everything else lives in subtabs (Warm-up/Diet Plan/Layover only show up if a runner has one) ----
-        has_diet = bool(content.get("diet"))
-        has_warmup = bool(content.get("warmup"))
-        has_layover = bool(content.get("layover"))
-        labels = (["📋 Plan", "🧭 Approach", "🎯 Paces", "🚦 Gates", "📈 Volume", "📊 Analytics", "💪 Strength"]
-                  + (["🔥 Warm-up"] if has_warmup else [])
-                  + ["🥗 Fuel & life"] + (["🍽️ Diet Plan"] if has_diet else [])
-                  + (["✈️ Beijing layover"] if has_layover else [])
-              + (["🏅 Six Star"] if content.get("majors") else [])
-              + ["💡 Tips", "🔬 Research"])
-        sub = st.tabs(labels)
-        i = iter(range(len(labels)))
-
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv">' +
-                        section("The 33-week plan", "Grouped by phase — open any week for the day-by-day.",
-                                LEGEND + weeks_html(plan, progress, cur)) + "</div>", unsafe_allow_html=True)
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv">' +
-                        section("The approach", "Why the plan is shaped the way it is.", approach_html(plan))
-                        + "</div>", unsafe_allow_html=True)
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv">' +
-                        section("Pace zones", f'Anchored on {plan["meta"]["goal"]} (MP {plan["meta"]["mp_per_km"]}/km).',
-                                paces_html(plan)) + "</div>", unsafe_allow_html=True)
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv">' +
-                        section("Decision gates", "Checkpoints that confirm the plan is on track.", gates_html(plan))
-                        + "</div>", unsafe_allow_html=True)
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv"><div class="sec"><div class="sec-head"><h2>Weekly volume</h2>'
-                        '<p class="sub">Planned vs actual (Strava).</p></div></div></div>', unsafe_allow_html=True)
-            if wk_rows:
-                rows = [{"Week": wk["week"], "Planned": wk["target_km"],
-                         "Actual": wk_rows.get(str(wk["week"]), {}).get("actual_km", 0)} for wk in plan["weeks"]]
-                st.bar_chart(pd.DataFrame(rows).set_index("Week"), color=["#c7d2e0", "#2f8f7e"], height=200)
-            else:
-                st.caption("No synced weeks yet.")
-        with sub[next(i)]:
-            render_analytics(plan, progress)
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv">' +
-                        section("Strength & conditioning", "", strength_html(plan)) + "</div>", unsafe_allow_html=True)
-        if has_warmup:
-            with sub[next(i)]:
-                st.markdown(STYLE + '<div class="sv">' +
-                            section("Pre-gym warm-up", "Every session, before anything else — ~8 minutes.",
-                                    warmup_html(plan)) + "</div>", unsafe_allow_html=True)
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv">' +
-                        section("Fuel & life", "", fuel_html(plan)) +
-                        section("Shoes", "", shoes_html(plan)) + "</div>", unsafe_allow_html=True)
-        if has_diet:
-            with sub[next(i)]:
-                st.markdown(STYLE + '<div class="sv">' +
-                            section("Diet plan — building a surplus", "Meals, add-ins and targets to gain weight safely as volume climbs.",
-                                    diet_html(plan)) + "</div>", unsafe_allow_html=True)
-        if has_layover:
-            with sub[next(i)]:
-                st.markdown(STYLE + '<div class="sv">' +
-                            section("Beijing layover — long run + city", "17 Aug, 04:00-18:50 connecting through Beijing (PEK) to Seoul.",
-                                    layover_html(plan)) + "</div>", unsafe_allow_html=True)
-        if content.get("majors"):
-            with sub[next(i)]:
-                st.markdown(STYLE + '<div class="sv">' +
-                            section("Six Star Majors",
-                                    "The long game — and most of it is bought with a time, "
-                                    "not won in a lottery.",
-                                    majors_html(plan)) + "</div>", unsafe_allow_html=True)
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv">' +
-                        section("Tips", "", tips_html(plan)) + "</div>", unsafe_allow_html=True)
-        with sub[next(i)]:
-            st.markdown(STYLE + '<div class="sv">' +
-                        section("Research & rationale", "Why the plan is shaped this way, and what we've looked at.",
-                                research_html(plan)) + "</div>", unsafe_allow_html=True)
 
 
 # ---------------- page ----------------
