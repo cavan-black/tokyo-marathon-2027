@@ -88609,7 +88609,7 @@
       "session": "Easy 10 km  +BJJ (drills only — no live rounds)  +GYM G1-G6 maintenance — 3x5 heavy, low volume  +BAR posture  +M1/M2 ankle mobility (daily)",
       "target_km": 10,
       "actual_km": 0,
-      "status": "Upcoming",
+      "status": "Missed",
       "pace_min_km": null,
       "pace_str": null,
       "avg_hr": null,
@@ -89964,13 +89964,13 @@
     },
     "24": {
       "planned_km": 88.0,
-      "planned_km_due": 21.7,
+      "planned_km_due": 45.9,
       "actual_km": 14.7,
       "substituted_km": 0,
       "replaced_km": 0,
       "done": 1,
       "partial": 0,
-      "missed": 2,
+      "missed": 3,
       "substituted": 0,
       "replaced": 0,
       "quality_hit": 0,
@@ -90123,7 +90123,7 @@
       "flag": "✓ On track"
     }
   },
-  "last_sync": "2026-12-31T14:03:27+00:00",
+  "last_sync": "2027-01-01T01:49:11+00:00",
   "tracker": {
     "threshold_latest": [
       "2026-12-23",
