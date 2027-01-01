@@ -12,7 +12,8 @@ DATA = os.path.join(ROOT, "data")
 STATIC = os.path.join(os.path.dirname(__file__), "static")
 sys.path.insert(0, ROOT)
 
-st.set_page_config(page_title="Tokyo 2027 · Team dashboard", page_icon="🏃", layout="wide")
+st.set_page_config(page_title="Tokyo 2027 · Team dashboard", page_icon="🏃",
+                   layout="wide", initial_sidebar_state="expanded")
 
 # Custom "Add to Home Screen" icon for iOS/Android. Streamlit's own frontend already ships a
 # real apple-touch-icon link in the true document <head> (pointing at their logo), and
@@ -68,18 +69,22 @@ st.components.v1.html(
     height=0,
 )
 
-# Wide layout stretches full browser width — cap it so there's breathing room on both sides.
-# Streamlit renames/nests this container across versions, so target every known selector + !important.
+# FILL THE SCREEN, 1 Jan 2027. This used to cap the page at 1180px and centre it, which
+# made sense when everything was stacked in one column. It does not now: the reference is
+# behind a left-hand menu, so a section gets the whole width to lay its cards out across,
+# and the 33-week plan in particular is a table that was being squeezed into half of a
+# 27-inch monitor. Streamlit renames/nests this container across versions, so every known
+# selector is targeted, with !important.
 st.markdown(
     """<style>
     .block-container, .stMainBlockContainer,
     div[data-testid="stAppViewContainer"] .main .block-container,
     div[data-testid="stMainBlockContainer"] {
-        max-width: 1180px !important;
-        margin-left: auto !important;
-        margin-right: auto !important;
-        padding-left: 2.5rem !important;
-        padding-right: 2.5rem !important;
+        max-width: none !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding-left: 2rem !important;
+        padding-right: 2rem !important;
     }
     </style>""",
     unsafe_allow_html=True,
@@ -162,14 +167,11 @@ STYLE = """<style>
 .sv .pb::-webkit-scrollbar-thumb{background:rgba(96,140,220,.32);border-radius:10px;
   border:3px solid transparent;background-clip:content-box;}
 .sv .pcard:hover .pb::-webkit-scrollbar-thumb{background:rgba(124,176,255,.58);background-clip:content-box;}
-/* the plan column tracks the viewport and stays put while the left column scrolls */
-.stApp [data-testid="stColumn"]:has(.plan-col){position:sticky;top:14px;align-self:flex-start;}
 .sv .pcard.tall>.pb{max-height:calc(100vh - 168px);min-height:420px;}
 /* a nested scroll box is miserable on a phone: below the breakpoint the columns
    stack and every panel reverts to flowing at its natural height */
 @media (max-width:1100px){
   .sv .pcard>.pb{max-height:none!important;min-height:0;}
-  .stApp [data-testid="stColumn"]:has(.plan-col){position:static;}
 }
 /* A panel is half the page wide, so the inner grids have to respond to the CARD,
    not the viewport: the 820px media query never fires in a 460px column and the
@@ -177,6 +179,11 @@ STYLE = """<style>
    container width instead, which is what was actually meant all along. */
 .sv .pcard .grid2,.sv .pcard .grid3{grid-template-columns:repeat(auto-fit,minmax(215px,1fr));}
 .sv .pcard .facts{grid-template-columns:repeat(auto-fit,minmax(118px,1fr));}
+/* Filling the screen costs something: a paragraph set across 1500px is unreadable
+   however good the type is. Running prose keeps a sane measure; tables, grids and
+   the day rows still take the full width, because width is what they wanted. */
+.sv p.sub{max-width:96ch;}
+.sv .pcard p.sub{max-width:none;}
 .sv .pcard table.data{font-size:13px;}
 .sv .pcard table.data th,.sv .pcard table.data td{padding:6px 6px;}
 .sv .pcard table.data td:first-child{min-width:74px;}
@@ -566,6 +573,34 @@ CHROME = """<style>
 .mast-rule{height:1px;border:0;margin:14px 0 18px;
   background:linear-gradient(90deg,rgba(96,140,220,.42),rgba(96,140,220,0));}
 @media (max-width:820px){.mast .m1{font-size:31px;}.mast .m2{font-size:11px;}}
+/* ---- THE LEFT-HAND MENU, 1 Jan 2027 -------------------------------------
+   The page used to put every reference section on one scroll. That is the right
+   answer for two or three things and the wrong one for twelve: the useful part -
+   today's session, this week, whether the load is safe - was buried under a
+   kilometre of material you consult once a month. The home view now carries only
+   what you open the page to find out, and everything else is one click away in
+   this menu. It is plain <a href="?s=..."> links, not st.button, so the browser's
+   back button works and a section can be bookmarked. */
+[data-testid="stSidebar"]{background:#070b17;border-right:1px solid rgba(96,140,220,.18);}
+[data-testid="stSidebar"]>div{padding-top:1.1rem;}
+.navwrap{display:flex;flex-direction:column;gap:2px;}
+.navwrap .nh{font-size:10px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;
+  color:#5d6a86;margin:14px 0 6px 11px;}
+.navwrap .nh:first-child{margin-top:0;}
+.navwrap a{display:flex;align-items:baseline;gap:9px;text-decoration:none;
+  padding:9px 11px;border-radius:10px;color:#a8b8d4;font-size:14.5px;font-weight:500;
+  border:1px solid transparent;transition:background .12s ease,color .12s ease;}
+.navwrap a:hover{background:rgba(59,130,246,.10);color:#dce8ff;}
+.navwrap a.on{background:rgba(59,130,246,.16);border-color:rgba(96,140,220,.34);
+  color:#ffffff;font-weight:600;}
+.navwrap a .nk{font-size:11px;color:#5d6a86;margin-left:auto;font-weight:500;}
+.navwrap a.on .nk{color:#7cb0ff;}
+.navnote{margin:16px 11px 0;font-size:11.5px;line-height:1.5;color:#5d6a86;}
+/* A section page is its own screen, so its heading gets room the home view can't spare. */
+.sv .pagehead{margin:0 0 18px;}
+.sv .pagehead h2{font-family:"Instrument Serif",Iowan Old Style,Georgia,serif;font-style:italic;
+  font-weight:400;font-size:32px;color:#f2f6ff;margin:0;}
+.sv .pagehead p{margin:5px 0 0;font-size:13.5px;color:#8a9ab8;max-width:72ch;}
 div.stButton>button{min-height:52px;font-weight:700;font-size:15px;border-radius:13px;}
 div.stButton>button p{font-size:15px;font-weight:700;}
 @media (max-width:820px){
@@ -1041,6 +1076,90 @@ def panel(title, sub, body, height=420, tall=False):
             f'<div class="ph"><h3>{esc(title)}</h3>'
             f'{f"<p class=sub>{esc(sub)}</p>" if sub else ""}</div>'
             f'<div class="pb" style="{cap}">{body}</div></div>')
+
+
+# ---- NAVIGATION ------------------------------------------------------------------
+# What belongs on the home view and what belongs behind the menu is a question about
+# WHEN you look at a thing, not how important it is. The paces matter enormously and
+# you read them once a month; today's session matters and you read it every morning.
+# So the home view carries only what changes day to day and what you'd act on this
+# morning; anything you consult rather than check is one click away.
+NAV_GROUPS = [
+    ("Every day", [("today", "Today")]),
+    ("The plan", [("plan", "All 33 weeks"),
+                  ("paces", "Paces & gates"),
+                  ("training", "Training & gym")]),
+    ("Numbers", [("load", "Analytics")]),
+    ("Reference", [("fuel", "Fuel, diet & kit"),
+                   ("majors", "Six Star Majors"),
+                   ("ref", "Tips & research")]),
+]
+SECTION_KEYS = {k for _, items in NAV_GROUPS for k, _ in items}
+
+
+def current_section():
+    """Which section the menu has selected. Lives in the URL, not session_state, so the
+    browser's back button works and a section can be bookmarked or sent to someone."""
+    try:
+        s = st.query_params.get("s", "")
+    except Exception:
+        return "today"
+    return s if s in SECTION_KEYS else "today"
+
+
+def nav_html(active):
+    out = '<div class="navwrap">'
+    for head, items in NAV_GROUPS:
+        out += f'<div class="nh">{esc(head)}</div>'
+        for key, label in items:
+            href = "?" if key == "today" else f"?s={key}"
+            on = ' class="on"' if key == active else ""
+            out += f'<a href="{href}" target="_self"{on}>{esc(label)}</a>'
+    return out + "</div>"
+
+
+def page_head(title, sub=""):
+    return (f'<div class="sv"><div class="pagehead"><h2>{esc(title)}</h2>'
+            f'{f"<p>{esc(sub)}</p>" if sub else ""}</div></div>')
+
+
+def render_cards(cards):
+    """Lay reference cards across the full width — two columns, tallest-first balanced
+    only by alternating, which is good enough and keeps the order readable."""
+    if len(cards) == 1:
+        st.markdown(STYLE + '<div class="sv">' + panel(*cards[0]) + "</div>",
+                    unsafe_allow_html=True)
+        return
+    for col, grp in zip(st.columns(2, gap="medium"), [cards[0::2], cards[1::2]]):
+        with col:
+            st.markdown(STYLE + '<div class="sv">' + "".join(panel(*c) for c in grp)
+                        + "</div>", unsafe_allow_html=True)
+
+
+def this_week_html(plan, progress, cur):
+    """The current week, day by day, on the home view.
+
+    The 33-week plan answers "what is the shape of the build"; this answers "what is
+    left between now and Sunday", which is the question you actually have standing in
+    the kitchen. Same day cards as the full plan, so nothing has to be learned twice.
+    """
+    wk = next((w for w in plan["weeks"] if w["week"] == cur), None)
+    if not wk:
+        return ""
+    days_map = progress.get("days", {})
+    today_iso = date.today().isoformat()
+    wsum = (progress.get("weeks", {}) or {}).get(str(cur), {})
+    line = ""
+    if wsum:
+        flag = wsum.get("flag", "")
+        fcolor = "var(--good)" if flag.startswith("\u2713") else "var(--warn)"
+        line = (f'<div class="wsum"><span>Planned <b>{wsum["planned_km"]:.0f}k</b></span>'
+                f'<span>Actual <b>{wsum["actual_km"]:.0f}k</b></span>'
+                f'<span>Quality <b>{wsum["quality_hit"]}/{wsum["quality_planned"]}</b></span>'
+                f'<span>Done <b>{wsum["done"]}</b></span>'
+                f'{f"<span class=flag style=color:{fcolor}>{esc(flag)}</span>" if flag else ""}</div>')
+    days = "".join(day_html(d, days_map.get(d["date"], {}), today_iso) for d in wk["days"])
+    return line + f'<div class="days">{days}</div>'
 
 
 def approach_html(plan):
@@ -2209,6 +2328,21 @@ def gym_detail_html(plan, day, wk):
     return body
 
 
+def standing_html(plan, progress):
+    """Two numbers that answer "is this going to plan" without reading anything else:
+    whether the load is in a safe place right now, and what the logged efforts say the
+    race is currently worth. Both already exist under Analytics — they are repeated
+    here because they are the only two analytics figures that are actionable TODAY."""
+    _, ratio = acwr_series(plan, progress)
+    acwr = (acwr_band_html(ratio) if ratio is not None
+            else '<p class="sub">Not enough logged history yet.</p>')
+    pred = predict_html(predict_race_time(progress), plan["meta"].get("goal_note", ""))
+    return ('<div class="grid2">'
+            f'<div><h3>Training load (ACWR)</h3>{acwr}</div>'
+            f'<div><h3>Projected finish</h3>{pred}</div>'
+            '</div>')
+
+
 def render_runner(runner_id):
     plan = load_json(f"plan_{runner_id}.json")
     if not plan:
@@ -2253,109 +2387,185 @@ def render_runner(runner_id):
                     "</div>", unsafe_allow_html=True)
         return
 
-    st.markdown(STYLE + '<div class="sv">' +
-                today_hero_html(plan, tday, twk, tpd) +
-                today_tiles_html(plan, tday, tpd, runner_id) + "</div>", unsafe_allow_html=True)
+    # ---- A HOME VIEW AND A MENU, 1 Jan 2027. ----------------------------------
+    # Everything used to be on one scroll. That was right for the eleven reference
+    # cards as a set and wrong for the page as a whole: the things you open the
+    # dashboard TO FIND OUT - what am I running today, what's left this week, is the
+    # load safe, am I still on for 2:48 - sat above a kilometre of material you read
+    # once a month. Home now carries only those, and the rest is behind the menu.
+    sec = current_section()
+    content_has = {"diet": bool(content.get("diet")), "warmup": bool(content.get("warmup")),
+                   "layover": bool(content.get("layover")), "majors": bool(content.get("majors"))}
 
-    # ---- hero (facts strip + glam progress rings) now sits BELOW the two tiles ----
-    banner = f'<div class="banner">{esc(content["banner"])}</div>' if content.get("banner") else ""
-    st.markdown(STYLE + '<div class="sv">' + celebration_html(plan, progress, include_todo=False) + banner + facts_html(plan, wk_rows) +
-                glam_row_html(plan, progress, cur) +
-                blocks_strip_html(plan, wk_rows) + "</div>", unsafe_allow_html=True)
+    if sec == "today":
+        st.markdown(STYLE + '<div class="sv">' +
+                    today_hero_html(plan, tday, twk, tpd) +
+                    today_tiles_html(plan, tday, tpd, runner_id) + "</div>",
+                    unsafe_allow_html=True)
 
-    # ---- ONE PAGE, 1 Jan 2027. ------------------------------------------------
-    # This used to be an expander wrapping thirteen tabs. Tabs hid twelve things to
-    # show one, and the cost was that nothing could be read against anything else:
-    # you could not have the paces open while reading the week. Now every reference
-    # section is a card on the same page, each scrolling inside itself so the page
-    # stays navigable, with the plan held in a sticky full-height column on the
-    # right - it is the thing you look across at while reading everything else.
-    has_diet = bool(content.get("diet"))
-    has_warmup = bool(content.get("warmup"))
-    has_layover = bool(content.get("layover"))
+        banner = f'<div class="banner">{esc(content["banner"])}</div>' if content.get("banner") else ""
+        st.markdown(STYLE + '<div class="sv">' +
+                    celebration_html(plan, progress, include_todo=False) + banner +
+                    facts_html(plan, wk_rows) +
+                    glam_row_html(plan, progress, cur) +
+                    blocks_strip_html(plan, wk_rows) + "</div>", unsafe_allow_html=True)
 
-    left, right = st.columns([1.12, 1], gap="medium")
+        # This week beside where you stand. Those are the two remaining questions a
+        # morning actually raises, and they fit side by side now the page is full width.
+        wcol, scol = st.columns([1.35, 1], gap="medium")
+        with wcol:
+            st.markdown(STYLE + '<div class="sv">' +
+                        panel(f"This week — week {cur} of {len(plan['weeks'])}",
+                              "What is left between now and Sunday.",
+                              this_week_html(plan, progress, cur), height=560) +
+                        "</div>", unsafe_allow_html=True)
+        with scol:
+            st.markdown(STYLE + '<div class="sv">' +
+                        panel("Where you stand",
+                              "The only two analytics figures you'd act on today.",
+                              standing_html(plan, progress), height=560) +
+                        "</div>", unsafe_allow_html=True)
 
-    with right:
-        st.markdown(STYLE + '<div class="sv plan-col">' +
-                    panel("The 33-week plan", "Grouped by phase — open any week for the day-by-day.",
-                          LEGEND + weeks_html(plan, progress, cur), tall=True) +
-                    "</div>", unsafe_allow_html=True)
+        # Charts are Streamlit's own elements, not HTML, so they cannot live inside a
+        # card. Full width underneath suits a 33-week bar chart anyway.
+        st.markdown(STYLE + '<div class="sv"><div class="sec"><div class="sec-head">'
+                    '<h2>Weekly volume</h2><p class="sub">Planned vs actual (Strava) — '
+                    'the whole build in one line.</p></div></div></div>', unsafe_allow_html=True)
+        if wk_rows:
+            rows = [{"Week": wk["week"], "Planned": wk["target_km"],
+                     "Actual": wk_rows.get(str(wk["week"]), {}).get("actual_km", 0)}
+                    for wk in plan["weeks"]]
+            st.bar_chart(pd.DataFrame(rows).set_index("Week"),
+                         color=["#6aa6e8", "#34d3a6"], height=240)
+        else:
+            st.caption("No synced weeks yet.")
 
-    with left:
-        cards = [("The approach", "Why the plan is shaped the way it is.", approach_html(plan), 380),
-                 ("Pace zones",
-                  f'Anchored on {plan["meta"]["goal"]} (MP {plan["meta"]["mp_per_km"]}/km).',
-                  paces_html(plan), 360),
-                 ("Decision gates", "Checkpoints that confirm the plan is on track.",
-                  gates_html(plan), 380),
-                 ("Strength & conditioning", "", strength_html(plan), 380)]
-        if has_warmup:
+        # Strava controls, last. Something you press occasionally, not something you
+        # need in front of you every morning — but it belongs with the data it refreshes,
+        # so it stays on the home view rather than moving to the menu.
+        a, b = st.columns([3, 1])
+        a.caption(f"Last Strava sync: {progress.get('last_sync') or 'never — connect Strava or hit refresh'}")
+        if b.button("Refresh from Strava", key=f"r_{runner_id}", use_container_width=True):
+            try:
+                with st.spinner("Pulling from Strava…"):
+                    res = refresh_runner(runner_id)
+                if res is None:
+                    st.warning("No Strava creds for this runner (see README).")
+                else:
+                    saved, err = commit_progress_to_github(runner_id, res)
+                    if saved:
+                        st.success("Synced and saved!")
+                    else:
+                        st.success("Synced!")
+                        st.caption(f"⚠ Not saved permanently ({err}) — this'll be overwritten by the "
+                                   f"next redeploy. Add a GH_PAT secret to persist manual refreshes.")
+                    st.rerun()
+            except Exception as e:
+                st.error(f"Sync failed: {e}")
+        return
+
+    if sec == "plan":
+        # The plan gets the whole screen and scrolls with the page rather than inside a
+        # card: it is a table you read down, and a scroll box within a scroll is misery.
+        st.markdown(page_head("The 33-week plan",
+                              "Grouped by phase — open any week for the day-by-day. "
+                              "This week is open already."), unsafe_allow_html=True)
+        st.markdown(STYLE + '<div class="sv">' + LEGEND +
+                    weeks_html(plan, progress, cur) + "</div>", unsafe_allow_html=True)
+        return
+
+    if sec == "load":
+        st.markdown(page_head("Analytics",
+                              "Everything logged so far, and what it implies."),
+                    unsafe_allow_html=True)
+        render_analytics(plan, progress)
+        return
+
+    if sec == "paces":
+        st.markdown(page_head("Paces & gates",
+                              "The numbers every session is prescribed against, and the "
+                              "checkpoints that confirm they are still the right numbers."),
+                    unsafe_allow_html=True)
+        render_cards([
+            ("Pace zones",
+             f'Anchored on {plan["meta"]["goal"]} (MP {plan["meta"]["mp_per_km"]}/km).',
+             paces_html(plan), 700),
+            ("Decision gates", "Checkpoints that confirm the plan is on track.",
+             gates_html(plan), 700),
+        ])
+        return
+
+    if sec == "training":
+        st.markdown(page_head("Training & gym",
+                              "Why the plan is shaped the way it is, and what happens "
+                              "away from the road."), unsafe_allow_html=True)
+        cards = [("The approach", "Why the plan is shaped the way it is.",
+                  approach_html(plan), 620),
+                 ("Strength & conditioning", "", strength_html(plan), 620)]
+        if content_has["warmup"]:
             cards.append(("Pre-gym warm-up", "Every session, before anything else — ~8 minutes.",
-                          warmup_html(plan), 340))
-        cards.append(("Fuel & life", "Fuelling, sweat rates and the shoe rotation.",
-                      fuel_html(plan) + shoes_html(plan), 420))
-        if has_diet:
+                          warmup_html(plan), 620))
+        render_cards(cards)
+        return
+
+    if sec == "fuel":
+        st.markdown(page_head("Fuel, diet & kit",
+                              "Fuelling, sweat rates, the surplus, and what goes on your feet."),
+                    unsafe_allow_html=True)
+        cards = [("Fuelling & sweat", "Carbohydrate, fluid and sodium, by session.",
+                  fuel_html(plan), 620)]
+        # An empty card is worse than a missing one: it says the data should be there.
+        if shoes_html(plan):
+            cards.append(("Shoe rotation", "What each pair is for, and how far it has gone.",
+                          shoes_html(plan), 620))
+        if content_has["diet"]:
             cards.append(("Diet plan — building a surplus",
                           "Meals, add-ins and targets to gain weight safely as volume climbs.",
-                          diet_html(plan), 400))
-        if has_layover:
-            cards.append(("Beijing layover — long run + city",
-                          "17 Aug, 04:00-18:50 connecting through Beijing (PEK) to Seoul.",
-                          layover_html(plan), 360))
-        if content.get("majors"):
-            cards.append(("Six Star Majors",
-                          "The long game — and most of it is bought with a time, not won in a lottery.",
-                          majors_html(plan), 440))
-        cards += [("Tips", "", tips_html(plan), 320),
-                  ("Research & rationale",
-                   "Why the plan is shaped this way, and what we've looked at.",
-                   research_html(plan), 380)]
-        st.markdown(STYLE + '<div class="sv">'
-                    + "".join(panel(t, sb, b, h) for t, sb, b, h in cards)
-                    + "</div>", unsafe_allow_html=True)
+                          diet_html(plan), 620))
+        render_cards(cards)
+        return
 
-    # Charts are Streamlit's own elements, not HTML, so they cannot live inside one of
-    # the cards above. They get the full width underneath instead, which suits them —
-    # a 33-week bar chart in a half-width column is unreadable.
-    st.markdown(STYLE + '<div class="sv"><div class="sec"><div class="sec-head">'
-                '<h2>Weekly volume</h2><p class="sub">Planned vs actual (Strava).</p>'
-                '</div></div></div>', unsafe_allow_html=True)
-    if wk_rows:
-        rows = [{"Week": wk["week"], "Planned": wk["target_km"],
-                 "Actual": wk_rows.get(str(wk["week"]), {}).get("actual_km", 0)}
-                for wk in plan["weeks"]]
-        st.bar_chart(pd.DataFrame(rows).set_index("Week"), color=["#6aa6e8", "#34d3a6"], height=220)
-    else:
-        st.caption("No synced weeks yet.")
+    if sec == "majors":
+        st.markdown(page_head("Six Star Majors",
+                              "The long game — and most of it is bought with a time, "
+                              "not won in a lottery."), unsafe_allow_html=True)
+        if content_has["majors"]:
+            st.markdown(STYLE + '<div class="sv">' + majors_html(plan) + "</div>",
+                        unsafe_allow_html=True)
+        else:
+            st.caption("No Majors plan for this runner.")
+        return
 
-    render_analytics(plan, progress)
-
-    # Strava controls, last. This is a thing you press occasionally, not a thing you
-    # need in front of you every morning.
-    a, b = st.columns([3, 1])
-    a.caption(f"Last Strava sync: {progress.get('last_sync') or 'never — connect Strava or hit refresh'}")
-    if b.button("🔄 Refresh from Strava", key=f"r_{runner_id}", use_container_width=True):
-        try:
-            with st.spinner("Pulling from Strava…"):
-                res = refresh_runner(runner_id)
-            if res is None:
-                st.warning("No Strava creds for this runner (see README).")
-            else:
-                saved, err = commit_progress_to_github(runner_id, res)
-                if saved:
-                    st.success("Synced and saved!")
-                else:
-                    st.success("Synced!")
-                    st.caption(f"⚠ Not saved permanently ({err}) — this'll be overwritten by the "
-                               f"next redeploy. Add a GH_PAT secret to persist manual refreshes.")
-                st.rerun()
-        except Exception as e:
-            st.error(f"Sync failed: {e}")
+    # ref
+    st.markdown(page_head("Tips & research",
+                          "The material behind the plan, and the small things that "
+                          "are easy to forget."), unsafe_allow_html=True)
+    cards = [("Tips", "", tips_html(plan), 620),
+             ("Research & rationale",
+              "Why the plan is shaped this way, and what we've looked at.",
+              research_html(plan), 620)]
+    if content_has["layover"]:
+        cards.append(("Beijing layover — long run + city",
+                      "17 Aug, 04:00-18:50 connecting through Beijing (PEK) to Seoul.",
+                      layover_html(plan), 620))
+    render_cards(cards)
 
 
 # ---------------- page ----------------
 st.markdown(CHROME, unsafe_allow_html=True)
+
+# The menu is rendered once, at page level, not inside each runner tab — the section
+# is an axis of its own, crossed with whichever runner's tab is open, so switching
+# runner keeps you on the section you were reading.
+_sec = current_section()
+with st.sidebar:
+    st.markdown('<div class="mast" style="margin-bottom:14px">'
+                '<span class="m1" style="font-size:26px">Tokyo 2027</span></div>'
+                + nav_html(_sec), unsafe_allow_html=True)
+    st.markdown('<p class="navnote">The section stays put when you switch runner. '
+                'Every section has its own URL, so the back button works.</p>',
+                unsafe_allow_html=True)
+
 st.markdown('<div class="mast"><span class="m1">Tokyo Marathon 2027</span>'
             '<span class="m2">Team dashboard</span></div><hr class="mast-rule">',
             unsafe_allow_html=True)
