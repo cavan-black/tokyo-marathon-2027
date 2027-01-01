@@ -94,7 +94,7 @@ TYPE_CLASS = {"rest": "t-rest", "recovery": "t-recovery", "easy": "t-easy", "lon
 # session, e.g. football, that satisfied the day counts as full consistency, not a lesser
 # outcome — see sync/match.py)
 STATUS_COLOR = {"Done": "var(--good)", "Substituted": "var(--pA)", "Replaced": "var(--pD)",
-                 "Partial": "var(--warn)", "Missed": "var(--accent)"}
+                 "Partial": "var(--warn)", "Missed": "var(--bad)"}
 # Strava's activity type is "Soccer" (API-level, used for matching in sync/strava.py) —
 # never shown to the user as that. Display label + emoji for cross-training substitutions.
 CROSS_LABEL = {"Soccer": "Football", "WeightTraining": "Weight training", "Workout": "Workout",
@@ -104,31 +104,66 @@ CROSS_EMOJI = {"Soccer": "⚽", "WeightTraining": "🏋️", "Workout": "💪", 
                "Walk": "🚶", "Ride": "🚴", "Swim": "🏊", "MartialArts": "🥋"}
 
 STYLE = """<style>
-.sv{--paper:#f6f5f2;--surface:#fff;--surface-2:#faf9f6;--ink:#191b21;--muted:#6b6e77;--faint:#9a9ca3;
-  --line:#e5e3dc;--line-strong:#d6d3ca;--accent:#ce2e3b;--accent-ink:#ce2e3b;--accent-soft:rgba(206,46,59,.09);
-  --pA:#4f7391;--pB:#2f8f7e;--pC:#bd7a2a;--pD:#8663ad;--good:#2f8f7e;--warn:#bd7a2a;--radius:13px;
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+/* Restyled 1 Jan 2027 to match the reel he sent: near-black navy ground, large soft
+   electric-blue glows, translucent hairline-bordered cards, and high-contrast serif
+   italic headings against a plain sans body. Dark only - see .streamlit/config.toml. */
+.sv{--paper:#05070f;--surface:rgba(14,22,43,.72);--surface-2:rgba(10,17,36,.82);--ink:#e4ebf8;
+  --muted:#8a9ab8;--faint:#5d6a86;--line:rgba(96,140,220,.18);--line-strong:rgba(96,140,220,.34);
+  --accent:#3b82f6;--accent-ink:#7cb0ff;--accent-soft:rgba(59,130,246,.14);--bad:#f2545b;
+  --pA:#6aa6e8;--pB:#34d3a6;--pC:#e0a848;--pD:#a98bf0;--good:#34d3a6;--warn:#e0a848;--radius:16px;
+  --font-serif:"Instrument Serif",Iowan Old Style,Georgia,serif;
   --font-mono:"Cascadia Code",ui-monospace,"SF Mono","Segoe UI Mono",Menlo,Consolas,monospace;}
-@media (prefers-color-scheme:dark){.sv{--paper:#0e1014;--surface:#171a20;--surface-2:#14161b;--ink:#ecedf0;
-  --muted:#9aa0ab;--faint:#6c7079;--line:#262a33;--line-strong:#333844;--accent:#f2545b;--accent-ink:#f97077;
-  --accent-soft:rgba(242,84,91,.13);--pA:#7aa0bd;--pB:#4fb7a3;--pC:#d99a4e;--pD:#ac8bd0;--good:#4fb7a3;--warn:#d99a4e;}}
+/* the glow. fixed, behind everything, never scrolls - it is a light source, not a texture */
+.stApp::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(1100px 680px at 18% -8%, rgba(37,99,235,.40), transparent 62%),
+    radial-gradient(900px 560px at 88% 6%, rgba(59,130,246,.26), transparent 60%),
+    radial-gradient(760px 520px at 62% 102%, rgba(120,60,180,.16), transparent 64%);}
+.stApp{background:var(--paper);}
+.sv{position:relative;z-index:1;}
+/* Streamlit's own chrome - the page title, the expander, the refresh button - is not
+   inside .sv, so it keeps its default look unless it is styled here too. Without this the
+   page reads as two designs stacked: a serif dashboard under a stock Streamlit heading. */
+.stApp h1{font-family:"Instrument Serif",Iowan Old Style,Georgia,serif!important;
+  font-style:italic!important;font-weight:400!important;letter-spacing:0!important;
+  font-size:42px!important;color:#f2f6ff!important;}
+.stApp [data-testid="stExpander"] details{background:rgba(14,22,43,.72);
+  border:1px solid rgba(96,140,220,.18);border-radius:16px;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 16px 40px -22px rgba(0,0,0,.9);}
+.stApp [data-testid="stExpander"] summary:hover{color:#7cb0ff;}
+.stApp .stButton>button{background:rgba(59,130,246,.14);color:#cfe1ff;
+  border:1px solid rgba(96,140,220,.34);border-radius:12px;font-weight:600;
+  transition:background .15s ease,border-color .15s ease;}
+.stApp .stButton>button:hover{background:rgba(59,130,246,.26);border-color:#3b82f6;color:#fff;}
+.stApp [data-baseweb="tab-list"]{gap:2px;}
+.stApp [data-baseweb="tab-highlight"]{background:#3b82f6;}
 .sv{color:var(--ink);font-size:15px;line-height:1.5;}
 .sv .mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums;}
 .sv .eyebrow{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent-ink);}
-.sv h2{font-size:20px;font-weight:750;letter-spacing:-.01em;margin:0;}
-.sv h3{font-size:15px;font-weight:700;margin:0 0 10px;}
+/* the signature of the reference: a high-contrast serif ITALIC heading over sans body */
+.sv h2{font-family:var(--font-serif);font-style:italic;font-size:30px;font-weight:400;
+  letter-spacing:0;margin:0;color:#f2f6ff;text-wrap:balance;}
+.sv h3{font-family:var(--font-serif);font-style:italic;font-size:21px;font-weight:400;
+  margin:0 0 12px;color:#eaf1ff;letter-spacing:0;}
 .sv .sub{color:var(--muted);font-size:14.5px;margin:2px 0 0;}
-.sv .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--line);
-  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:14px 0 4px;}
-.sv .fact{background:var(--surface);padding:13px 16px;}
+.sv .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;margin:16px 0 4px;box-shadow:0 16px 40px -24px rgba(0,0,0,.9);}
+.sv .fact{background:var(--surface);padding:15px 17px;backdrop-filter:blur(14px);}
 .sv .fact .k{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);}
-.sv .fact .v{font-size:20px;font-weight:700;margin-top:3px;letter-spacing:-.01em;}
-.sv .fact .v small{font-size:12px;font-weight:500;color:var(--muted);}
+.sv .fact .v{font-size:27px;font-weight:300;margin-top:4px;letter-spacing:-.02em;color:#f2f6ff;
+  font-variant-numeric:tabular-nums;}
+.sv .fact .v small{font-size:12px;font-weight:400;color:var(--muted);margin-left:2px;}
 .sv .sec{padding:22px 0 6px;border-top:1px solid var(--line);margin-top:18px;}
 .sv .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;flex-wrap:wrap;}
 .sv .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
 .sv .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
 @media (max-width:820px){.sv .grid2,.sv .grid3{grid-template-columns:1fr;}}
-.sv .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;}
+.sv .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 1px 0 rgba(255,255,255,.05) inset, 0 16px 40px -22px rgba(0,0,0,.9);}
 .sv .card p{margin:0;font-size:14px;}
 .sv table.data{width:100%;border-collapse:collapse;}
 .sv table.data th,.sv table.data td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);}

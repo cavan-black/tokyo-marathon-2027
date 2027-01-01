@@ -1,0 +1,9 @@
+# Pinned dark theme, 1 Jan 2027. The dashboard used to follow the OS light/dark
+# setting; it now commits to one look, because a translucent card over a glow
+# only works on a dark ground and a half-dark page reads as broken.
+[theme]
+base = "dark"
+primaryColor = "#3b82f6"
+backgroundColor = "#05070f"
+secondaryBackgroundColor = "#0a1124"
+textColor = "#e4ebf8"
